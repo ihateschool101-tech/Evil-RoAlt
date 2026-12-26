@@ -1,8 +1,28 @@
+diff --git a/src-tauri/src/commands.rs b/src-tauri/src/commands.rs
+index 71df268..a845f65 100644
+--- a/src-tauri/src/commands.rs
++++ b/src-tauri/src/commands.rs
+@@ -1553,6 +1553,15 @@ pub async fn roblox_client(app: AppHandle) -> Result<RobloxClient> {
+     blocking(move || crate::launcher::update::publish(&app)).await
+ }
+ 
++#[tauri::command]
++pub async fn roblox_pick(app: AppHandle, path: Option<String>) -> Result<RobloxClient> {
++    #[cfg(windows)]
++    crate::launcher::client::set_picked(path.as_deref())?;
++    #[cfg(not(windows))]
++    let _ = path;
++    blocking(move || crate::launcher::update::publish(&app)).await
++}
++
+ #[tauri::command]
+ pub async fn roblox_install(app: AppHandle) -> Result<RobloxClient> {
+     crate::launcher::update::install(&app).await
 diff --git a/src-tauri/src/launcher/client.rs b/src-tauri/src/launcher/client.rs
-index 3022bcb..55d8517 100644
+index 3022bcb..bb568b0 100644
 --- a/src-tauri/src/launcher/client.rs
 +++ b/src-tauri/src/launcher/client.rs
-@@ -41,7 +41,17 @@ mod win_impl {
+@@ -41,7 +41,36 @@ mod win_impl {
      ];
  
      // Roblox's registry can still name a version folder its updater deleted.
@@ -13,6 +33,25 @@ index 3022bcb..55d8517 100644
 +        (path.is_file() && !in_store(&path)).then_some(path)
 +    }
 +
++    pub fn set_picked(path: Option<&str>) -> Result<()> {
++        let fail = |why: String| AppError::Invalid(why);
++        let appdata = std::env::var_os("APPDATA").ok_or_else(|| fail("APPDATA is not set.".to_owned()))?;
++        let file = PathBuf::from(appdata).join("roalt-client.txt");
++        let Some(path) = path else {
++            return match std::fs::remove_file(file) {
++                Err(e) if e.kind() != std::io::ErrorKind::NotFound => Err(fail(e.to_string())),
++                _ => Ok(()),
++            };
++        };
++        let exe = Path::new(path);
++        let name = exe.file_name().map(|n| n.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
++        let known = is_player(exe) || BOOTSTRAPPERS.iter().any(|b| name == format!("{}.exe", b.to_ascii_lowercase()));
++        if !known || !exe.is_file() || in_store(exe) {
++            return Err(fail("Pick RobloxPlayerBeta.exe or a bootstrapper such as Fishstrap.exe.".to_owned()));
++        }
++        std::fs::write(file, path).map_err(|e| fail(e.to_string()))
++    }
++
      pub fn find() -> Result<ClientExe> {
 +        if let Some(path) = picked() {
 +            return Ok(ClientExe { bootstrapper: !is_player(&path), path });
@@ -20,7 +59,7 @@ index 3022bcb..55d8517 100644
          let own = ENVIRONMENTS.into_iter().filter_map(|(root, key)| reg_string(root, key, Some("clientExe")).map(unquote));
          let named = ENVIRONMENTS
              .into_iter()
-@@ -236,7 +246,7 @@ mod win_impl {
+@@ -236,7 +265,7 @@ mod win_impl {
  
      pub fn managed_by_bootstrapper(exe: &ClientExe) -> bool {
          let handler = handlers().find(|p| p.is_file());
@@ -29,3 +68,101 @@ index 3022bcb..55d8517 100644
      }
  
      pub fn channel() -> Option<String> {
+diff --git a/src-tauri/src/main.rs b/src-tauri/src/main.rs
+index 44d652e..38ed8dd 100644
+--- a/src-tauri/src/main.rs
++++ b/src-tauri/src/main.rs
+@@ -1026,6 +1026,7 @@ fn main() {
+             commands::target_place,
+             commands::roblox_client,
+             commands::roblox_install,
++            commands::roblox_pick,
+             commands::news,
+             commands::extras,
+             commands::online_ping,
+diff --git a/src/api.ts b/src/api.ts
+index 2d0bb74..17dcd0a 100644
+--- a/src/api.ts
++++ b/src/api.ts
+@@ -374,6 +374,7 @@ export const api = {
+   autoBackupTest: () => invoke<BackupCounts>("auto_backup_test"),
+ 
+   robloxClient: () => invoke<RobloxClient>("roblox_client"),
++  robloxPick: (path: string | null) => invoke<RobloxClient>("roblox_pick", { path }),
+   robloxInstall: () => invoke<RobloxClient>("roblox_install"),
+   news: () => invoke<News>("news"),
+   extras: () => invoke<Extras>("extras"),
+diff --git a/src/dev/mockIpc.ts b/src/dev/mockIpc.ts
+index 285c17a..74a4889 100644
+--- a/src/dev/mockIpc.ts
++++ b/src/dev/mockIpc.ts
+@@ -1883,6 +1883,8 @@ async function handle(cmd: string, args: Args): Promise<unknown> {
+       return new Promise(() => {});
+     case "roblox_client":
+       return { ...robloxClient };
++    case "roblox_pick":
++      return { ...robloxClient };
+     case "roblox_install": {
+       if (installing) return fail("invalid", "Roblox is already being installed.");
+       if (instances.some((i) => i.state !== "exited") || strangerRunning) return fail("invalid", "Close every Roblox client first: installing Roblox ends them.");
+diff --git a/src/features/settings/rows/launching.tsx b/src/features/settings/rows/launching.tsx
+index a0762c2..6552b31 100644
+--- a/src/features/settings/rows/launching.tsx
++++ b/src/features/settings/rows/launching.tsx
+@@ -1,5 +1,6 @@
+ import { useEffect, useId, useState, type ReactNode } from "react";
+ import { useQuery, useQueryClient, type UseQueryResult } from "@tanstack/react-query";
++import { open } from "@tauri-apps/plugin-dialog";
+ import { openUrl } from "@tauri-apps/plugin-opener";
+ import { usePlatformOs } from "../../../app/platform";
+ import { api, asError, events, type InstallProgress, type RobloxClient } from "../../../api";
+@@ -285,7 +286,35 @@ function Install({ client }: { client: RobloxClient }) {
+   );
+ }
+ 
++function PickClient({ current }: { current: string | null }) {
++  const row = useRow();
++  const qc = useQueryClient();
++
++  async function set(auto: boolean) {
++    row.setError(null);
++    try {
++      const path = auto ? null : await open({ defaultPath: current ?? undefined, filters: [{ name: "Roblox", extensions: ["exe"] }] });
++      if (!auto && typeof path !== "string") return;
++      qc.setQueryData(qk.client, await api.robloxPick(path as string | null));
++    } catch (e) {
++      row.fail(e);
++    }
++  }
++
++  return (
++    <>
++      <Button size="md" variant="secondary" onClick={() => void set(false)}>
++        Pick
++      </Button>
++      <Button size="md" variant="ghost" onClick={() => void set(true)}>
++        Auto
++      </Button>
++    </>
++  );
++}
++
+ export function ClientCard() {
++  const os = usePlatformOs();
+   const client = useQuery({ queryKey: qk.client, queryFn: api.robloxClient, staleTime: 0 });
+   const c = client.data;
+   const [tone, word] = c ? pill(c) : (["neutral", ""] as const);
+@@ -315,7 +344,12 @@ export function ClientCard() {
+         )
+       }
+     >
+-      {client.isError ? <Button size="md" onClick={() => void client.refetch()}>{t("common.tryAgain")}</Button> : c && !c.bootstrapper && <Install client={c} />}
++      {client.isError ? <Button size="md" onClick={() => void client.refetch()}>{t("common.tryAgain")}</Button> : c && (
++        <div className="flex items-center gap-2">
++          {os === "windows" && <PickClient current={c.path} />}
++          {!c.bootstrapper && <Install client={c} />}
++        </div>
++      )}
+     </SettingRow>
+   );
+ }
