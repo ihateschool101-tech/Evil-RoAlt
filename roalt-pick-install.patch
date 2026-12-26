@@ -105,15 +105,429 @@ index b2a205e..f17669e 100644
              path: Some(r"C:\x\RobloxPlayerBeta.exe".into()),
              bootstrapper,
              version: version.map(Into::into),
+diff --git a/src-tauri/src/macros.rs b/src-tauri/src/macros.rs
+new file mode 100644
+index 0000000..c40643e
+--- /dev/null
++++ b/src-tauri/src/macros.rs
+@@ -0,0 +1,398 @@
++//! Keyboard and mouse macros. Input is recorded and sent only while a Roblox window is focused.
++//! F7 starts and stops recording, F6 starts and stops playback.
++
++#[derive(Clone, Copy, serde::Serialize, serde::Deserialize)]
++pub struct Event {
++    /// Milliseconds since the macro started.
++    pub t: u32,
++    /// Windows virtual key code. 1, 2 and 4 are the mouse buttons.
++    pub vk: u16,
++    pub down: bool,
++    /// Mouse position inside the Roblox window; -1 means wherever the cursor is.
++    pub x: i32,
++    pub y: i32,
++}
++
++#[derive(Clone, serde::Serialize)]
++pub struct Status {
++    pub state: &'static str,
++    pub recorded: Vec<Event>,
++}
++
++#[cfg(windows)]
++mod imp {
++    use super::{Event, Status};
++    use std::sync::{Mutex, Once};
++    use std::time::{Duration, Instant};
++
++    const F6: u16 = 0x75;
++    const F7: u16 = 0x76;
++    const MAX_EVENTS: usize = 5000;
++    const TICK: Duration = Duration::from_millis(8);
++
++    #[repr(C)]
++    #[derive(Clone, Copy)]
++    struct Point {
++        x: i32,
++        y: i32,
++    }
++    #[repr(C)]
++    struct Rect {
++        left: i32,
++        top: i32,
++        right: i32,
++        bottom: i32,
++    }
++    #[repr(C)]
++    #[derive(Clone, Copy)]
++    struct MouseInput {
++        dx: i32,
++        dy: i32,
++        data: u32,
++        flags: u32,
++        time: u32,
++        extra: usize,
++    }
++    #[repr(C)]
++    #[derive(Clone, Copy)]
++    struct KeyInput {
++        vk: u16,
++        scan: u16,
++        flags: u32,
++        time: u32,
++        extra: usize,
++    }
++    #[repr(C)]
++    union Data {
++        mouse: MouseInput,
++        key: KeyInput,
++    }
++    #[repr(C)]
++    struct Input {
++        kind: u32,
++        data: Data,
++    }
++
++    #[link(name = "user32")]
++    unsafe extern "system" {
++        fn GetAsyncKeyState(vk: i32) -> i16;
++        fn GetForegroundWindow() -> isize;
++        fn GetWindowThreadProcessId(window: isize, pid: *mut u32) -> u32;
++        fn GetCursorPos(point: *mut Point) -> i32;
++        fn SetCursorPos(x: i32, y: i32) -> i32;
++        fn ScreenToClient(window: isize, point: *mut Point) -> i32;
++        fn ClientToScreen(window: isize, point: *mut Point) -> i32;
++        fn MapVirtualKeyW(code: u32, kind: u32) -> u32;
++        fn EnumWindows(callback: unsafe extern "system" fn(isize, isize) -> i32, data: isize) -> i32;
++        fn IsWindowVisible(window: isize) -> i32;
++        fn IsIconic(window: isize) -> i32;
++        fn ShowWindow(window: isize, command: i32) -> i32;
++        fn SetForegroundWindow(window: isize) -> i32;
++        fn GetClientRect(window: isize, rect: *mut Rect) -> i32;
++        fn SendInput(count: u32, inputs: *const Input, size: i32) -> u32;
++    }
++    #[link(name = "kernel32")]
++    unsafe extern "system" {
++        fn OpenProcess(access: u32, inherit: i32, pid: u32) -> isize;
++        fn CloseHandle(handle: isize) -> i32;
++        fn QueryFullProcessImageNameW(process: isize, flags: u32, name: *mut u16, size: *mut u32) -> i32;
++    }
++
++    struct Shared {
++        state: &'static str,
++        macro_: Vec<Event>,
++        repeat: u32,
++        all: bool,
++        recorded: Vec<Event>,
++    }
++    static SHARED: Mutex<Shared> = Mutex::new(Shared { state: "idle", macro_: Vec::new(), repeat: 1, all: false, recorded: Vec::new() });
++    static LISTENER: Once = Once::new();
++
++    fn shared() -> std::sync::MutexGuard<'static, Shared> {
++        SHARED.lock().unwrap_or_else(|e| e.into_inner())
++    }
++
++    fn pressed(vk: u16) -> bool {
++        unsafe { GetAsyncKeyState(i32::from(vk)) < 0 }
++    }
++
++    /// The focused window, if it belongs to Roblox.
++    fn roblox_window() -> Option<isize> {
++        let window = unsafe { GetForegroundWindow() };
++        is_roblox(window).then_some(window)
++    }
++
++    fn is_roblox(window: isize) -> bool {
++        unsafe {
++            let mut pid = 0;
++            GetWindowThreadProcessId(window, &mut pid);
++            let process = OpenProcess(0x1000, 0, pid);
++            if process == 0 {
++                return false;
++            }
++            let mut name = [0u16; 1024];
++            let mut len = name.len() as u32;
++            let ok = QueryFullProcessImageNameW(process, 0, name.as_mut_ptr(), &mut len);
++            CloseHandle(process);
++            let path = String::from_utf16_lossy(&name[..len as usize]).to_ascii_lowercase();
++            ok != 0 && path.ends_with("\\robloxplayerbeta.exe")
++        }
++    }
++
++    unsafe extern "system" fn collect(window: isize, data: isize) -> i32 {
++        if unsafe { IsWindowVisible(window) } != 0 && is_roblox(window) {
++            unsafe { (*(data as *mut Vec<isize>)).push(window) };
++        }
++        1
++    }
++
++    /// Every Roblox window, starting with the one in front.
++    fn roblox_windows(first: isize) -> Vec<isize> {
++        let mut found: Vec<isize> = Vec::new();
++        unsafe { EnumWindows(collect, std::ptr::from_mut(&mut found) as isize) };
++        found.sort_unstable();
++        if let Some(i) = found.iter().position(|w| *w == first) {
++            found.rotate_left(i);
++        }
++        found
++    }
++
++    fn key(vk: u16, down: bool) {
++        send(Event { t: 0, vk, down, x: -1, y: -1 }, 0);
++    }
++
++    /// Brings a Roblox window to the front. False if Windows refused.
++    fn focus(window: isize) -> bool {
++        if unsafe { GetForegroundWindow() } == window {
++            return true;
++        }
++        unsafe {
++            if IsIconic(window) != 0 {
++                ShowWindow(window, 9);
++            }
++        }
++        // Windows only lets the last app that sent input change the front window.
++        key(0xA4, true);
++        unsafe { SetForegroundWindow(window) };
++        key(0xA4, false);
++        std::thread::sleep(Duration::from_millis(100));
++        unsafe { GetForegroundWindow() == window }
++    }
++
++    fn send(e: Event, window: isize) {
++        let mouse_flags = match (e.vk, e.down) {
++            (1, true) => 0x0002,
++            (1, false) => 0x0004,
++            (2, true) => 0x0008,
++            (2, false) => 0x0010,
++            (4, true) => 0x0020,
++            (4, false) => 0x0040,
++            _ => 0,
++        };
++        let input = if mouse_flags != 0 {
++            if e.x >= 0 && e.y >= 0 {
++                let mut p = Point { x: e.x, y: e.y };
++                unsafe {
++                    ClientToScreen(window, &mut p);
++                    SetCursorPos(p.x, p.y);
++                }
++            }
++            Input { kind: 0, data: Data { mouse: MouseInput { dx: 0, dy: 0, data: 0, flags: mouse_flags, time: 0, extra: 0 } } }
++        } else {
++            let scan = unsafe { MapVirtualKeyW(u32::from(e.vk), 4) };
++            let extended = if scan >> 8 == 0xE0 { 0x0001 } else { 0 };
++            let flags = 0x0008 | extended | if e.down { 0 } else { 0x0002 };
++            Input { kind: 1, data: Data { key: KeyInput { vk: 0, scan: (scan & 0xFF) as u16, flags, time: 0, extra: 0 } } }
++        };
++        unsafe {
++            SendInput(1, &input, size_of::<Input>() as i32);
++        }
++    }
++
++    /// Waits for `until`. Returns false if playback must stop.
++    fn wait(until: Instant, window: isize, f6_was: &mut bool) -> bool {
++        loop {
++            let f6 = pressed(F6);
++            let stop = f6 && !*f6_was;
++            *f6_was = f6;
++            if stop || shared().state != "playing" || roblox_window() != Some(window) {
++                return false;
++            }
++            let now = Instant::now();
++            if now >= until {
++                return true;
++            }
++            std::thread::sleep(TICK.min(until - now));
++        }
++    }
++
++    /// Plays the macro once in the focused window. Returns false if playback must stop.
++    fn play_once(events: &[Event], window: isize, turns: bool, f6_was: &mut bool) -> bool {
++        let mut held: Vec<u16> = Vec::new();
++        let start = Instant::now();
++        let mut finished = true;
++        for e in events {
++            if !wait(start + Duration::from_millis(u64::from(e.t)), window, f6_was) {
++                finished = false;
++                break;
++            }
++            let mut e = *e;
++            // When taking turns the cursor may be over another window, so click the middle of this one.
++            if turns && e.x < 0 && e.down && matches!(e.vk, 1 | 2 | 4) {
++                let mut r = Rect { left: 0, top: 0, right: 0, bottom: 0 };
++                unsafe { GetClientRect(window, &mut r) };
++                (e.x, e.y) = (r.right / 2, r.bottom / 2);
++            }
++            send(e, window);
++            held.retain(|k| *k != e.vk);
++            if e.down {
++                held.push(e.vk);
++            }
++        }
++        // Never leave a key or button stuck down.
++        for vk in held {
++            key(vk, false);
++        }
++        // A short gap so a very short macro can't flood the window.
++        finished && wait(Instant::now() + Duration::from_millis(20), window, f6_was)
++    }
++
++    fn play(front: isize, f6_was: &mut bool) {
++        let (events, repeat, all) = {
++            let mut s = shared();
++            if s.macro_.is_empty() {
++                return;
++            }
++            s.state = "playing";
++            (s.macro_.clone(), s.repeat, s.all)
++        };
++        let mut round = 0;
++        'all: while repeat == 0 || round < repeat {
++            let windows = if all { roblox_windows(front) } else { vec![front] };
++            if windows.is_empty() {
++                break;
++            }
++            for window in windows {
++                // A window that closed or won't come forward is skipped.
++                if all && !focus(window) {
++                    continue;
++                }
++                if all && !wait(Instant::now() + Duration::from_millis(300), window, f6_was) {
++                    break 'all;
++                }
++                if !play_once(&events, window, all, f6_was) {
++                    break 'all;
++                }
++            }
++            // Keeps F6 working even if no window would come forward.
++            std::thread::sleep(TICK);
++            if pressed(F6) && !*f6_was || shared().state != "playing" {
++                break;
++            }
++            round += 1;
++        }
++        *f6_was = pressed(F6);
++        shared().state = "idle";
++    }
++
++    fn recordable() -> impl Iterator<Item = u16> {
++        // Mouse buttons, then keys. 16-18 are skipped because 160-165 report the same keys.
++        [1u16, 2, 4].into_iter().chain((8u16..=254).filter(|k| !matches!(k, 16..=18 | 0x75 | 0x76)))
++    }
++
++    fn listen() {
++        let (mut f6_was, mut f7_was) = (false, false);
++        let mut down = [false; 256];
++        let mut started = Instant::now();
++        loop {
++            std::thread::sleep(TICK);
++            let (f6, f7) = (pressed(F6), pressed(F7));
++            let (tap6, tap7) = (f6 && !f6_was, f7 && !f7_was);
++            f6_was = f6;
++            f7_was = f7;
++            let state = shared().state;
++            let window = roblox_window();
++
++            if state == "recording" {
++                let t = started.elapsed().as_millis().min(u128::from(u32::MAX)) as u32;
++                if let Some(window) = window {
++                    for vk in recordable() {
++                        let now = pressed(vk);
++                        if now == down[usize::from(vk)] {
++                            continue;
++                        }
++                        down[usize::from(vk)] = now;
++                        let mut p = Point { x: -1, y: -1 };
++                        if matches!(vk, 1 | 2 | 4) {
++                            unsafe {
++                                GetCursorPos(&mut p);
++                                ScreenToClient(window, &mut p);
++                            }
++                        }
++                        let mut s = shared();
++                        if s.recorded.len() < MAX_EVENTS {
++                            s.recorded.push(Event { t, vk, down: now, x: p.x, y: p.y });
++                        }
++                    }
++                }
++                if tap7 {
++                    let mut s = shared();
++                    // Release anything still held when recording ended.
++                    for vk in recordable().filter(|k| down[usize::from(*k)]) {
++                        s.recorded.push(Event { t, vk, down: false, x: -1, y: -1 });
++                    }
++                    s.state = "idle";
++                }
++            } else if tap7 && window.is_some() {
++                // Keys already held are not part of the recording.
++                for vk in recordable() {
++                    down[usize::from(vk)] = pressed(vk);
++                }
++                started = Instant::now();
++                let mut s = shared();
++                s.recorded.clear();
++                s.state = "recording";
++            } else if tap6 {
++                if let Some(window) = window {
++                    play(window, &mut f6_was);
++                }
++            }
++        }
++    }
++
++    pub fn load(events: Vec<Event>, repeat: u32, all: bool) {
++        {
++            let mut s = shared();
++            s.macro_ = events.into_iter().take(MAX_EVENTS).collect();
++            s.repeat = repeat;
++            s.all = all;
++            if s.state == "playing" {
++                s.state = "idle";
++            }
++        }
++        LISTENER.call_once(|| {
++            std::thread::spawn(listen);
++        });
++    }
++
++    pub fn status() -> Status {
++        let s = shared();
++        Status { state: s.state, recorded: s.recorded.clone() }
++    }
++}
++
++#[tauri::command]
++pub fn macro_load(events: Vec<Event>, repeat: u32, all: bool) {
++    #[cfg(windows)]
++    imp::load(events, repeat, all);
++    #[cfg(not(windows))]
++    let _ = (events, repeat, all);
++}
++
++#[tauri::command]
++pub fn macro_status() -> Status {
++    #[cfg(windows)]
++    return imp::status();
++    #[cfg(not(windows))]
++    Status { state: "idle", recorded: Vec::new() }
++}
 diff --git a/src-tauri/src/main.rs b/src-tauri/src/main.rs
-index 44d652e..f48a63d 100644
+index 44d652e..047b10b 100644
 --- a/src-tauri/src/main.rs
 +++ b/src-tauri/src/main.rs
-@@ -1026,6 +1026,8 @@ fn main() {
+@@ -6,6 +6,7 @@ static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
+ 
+ #[macro_use]
+ mod i18n;
++mod macros;
+ mod activity;
+ mod autobackup;
+ mod bench;
+@@ -1026,6 +1027,10 @@ fn main() {
              commands::target_place,
              commands::roblox_client,
              commands::roblox_install,
 +            commands::roblox_pick,
++            macros::macro_load,
++            macros::macro_status,
 +            commands::roblox_open_folder,
              commands::news,
              commands::extras,
@@ -144,34 +558,38 @@ index b06f3cd..f2d42e4 100644
    },
    "bundle": {
 diff --git a/src/App.tsx b/src/App.tsx
-index 3f4786f..c2f2dd1 100644
+index 3f4786f..8d688f6 100644
 --- a/src/App.tsx
 +++ b/src/App.tsx
-@@ -18,6 +18,7 @@ import { MotionRoot } from "./ui/motion";
+@@ -18,6 +18,8 @@ import { MotionRoot } from "./ui/motion";
  import { Dialog } from "./ui/Dialog";
  import { TitleBar, WindowEdge } from "./ui/TitleBar";
  import { LoadFailed, toast, toastError, Toaster } from "./ui/Toast";
 +import { ChatBox } from "./features/chat/ChatBox";
++import { MacroBox } from "./features/macros/MacroBox";
  import { TooltipHost } from "./ui/Tooltip";
  
  const shellChunk = import("./app/Shell");
-@@ -34,6 +35,7 @@ export default function App() {
+@@ -34,6 +36,8 @@ export default function App() {
        <MotionRoot>
          <Root />
          <Toaster />
 +        <ChatBox />
++        <MacroBox />
          <Splash />
          <WindowEdge />
          <TooltipHost />
 diff --git a/src/api.ts b/src/api.ts
-index 2d0bb74..76ef7b9 100644
+index 2d0bb74..bf398b9 100644
 --- a/src/api.ts
 +++ b/src/api.ts
-@@ -374,6 +374,8 @@ export const api = {
+@@ -374,6 +374,10 @@ export const api = {
    autoBackupTest: () => invoke<BackupCounts>("auto_backup_test"),
  
    robloxClient: () => invoke<RobloxClient>("roblox_client"),
 +  robloxOpenFolder: () => invoke<void>("roblox_open_folder"),
++  macroLoad: (events: unknown[], repeat: number, all: boolean) => invoke<void>("macro_load", { events, repeat, all }),
++  macroStatus: () => invoke<{ state: "idle" | "recording" | "playing"; recorded: { t: number; vk: number; down: boolean; x: number; y: number }[] }>("macro_status"),
 +  robloxPick: (path: string | null) => invoke<RobloxClient>("roblox_pick", { path }),
    robloxInstall: () => invoke<RobloxClient>("roblox_install"),
    news: () => invoke<News>("news"),
@@ -187,7 +605,7 @@ index d256873..ad73cb7 100644
 -export type RobloxClient = { path: string | null, bootstrapper: boolean, version: string | null, latest: string | null, outdated: boolean, build: string | null, multi: MultiHealth, };
 +export type RobloxClient = { path: string | null, bootstrapper: boolean, picked: boolean, version: string | null, latest: string | null, outdated: boolean, build: string | null, multi: MultiHealth, };
 diff --git a/src/dev/mockIpc.ts b/src/dev/mockIpc.ts
-index 285c17a..5dcba9b 100644
+index 285c17a..4b3a330 100644
 --- a/src/dev/mockIpc.ts
 +++ b/src/dev/mockIpc.ts
 @@ -112,6 +112,7 @@ let modsLast: ModsLast | null = null;
@@ -198,12 +616,16 @@ index 285c17a..5dcba9b 100644
    version: "version-5e1f0c9a7d3b4e21",
    latest: "version-9ac8595712b447a7",
    outdated: true,
-@@ -1883,6 +1884,10 @@ async function handle(cmd: string, args: Args): Promise<unknown> {
+@@ -1883,6 +1884,14 @@ async function handle(cmd: string, args: Args): Promise<unknown> {
        return new Promise(() => {});
      case "roblox_client":
        return { ...robloxClient };
 +    case "roblox_open_folder":
 +      return null;
++    case "macro_load":
++      return null;
++    case "macro_status":
++      return { state: "idle", recorded: [] };
 +    case "roblox_pick":
 +      return { ...robloxClient };
      case "roblox_install": {
@@ -211,10 +633,10 @@ index 285c17a..5dcba9b 100644
        if (instances.some((i) => i.state !== "exited") || strangerRunning) return fail("invalid", "Close every Roblox client first: installing Roblox ends them.");
 diff --git a/src/features/chat/ChatBox.tsx b/src/features/chat/ChatBox.tsx
 new file mode 100644
-index 0000000..1ff5b72
+index 0000000..904e618
 --- /dev/null
 +++ b/src/features/chat/ChatBox.tsx
-@@ -0,0 +1,169 @@
+@@ -0,0 +1,172 @@
 +import { useEffect, useRef, useState } from "react";
 +
 +const URL_BASE = (import.meta.env.VITE_CHAT_URL ?? "").replace(/\/+$/, "");
@@ -301,7 +723,10 @@ index 0000000..1ff5b72
 +    return () => clearInterval(timer);
 +  }, [shown, name]);
 +
-+  useEffect(() => end.current?.scrollIntoView({ block: "nearest" }), [msgs, shown]);
++  // Braces matter: newer WebView2 returns a value here, which React would treat as a cleanup function.
++  useEffect(() => {
++    end.current?.scrollIntoView({ block: "nearest" });
++  }, [msgs, shown]);
 +
 +  async function submit() {
 +    const text = draft.trim();
@@ -420,6 +845,158 @@ index c73aa15..9998aab 100644
  export const launchOne = (account: AccountSummary, where: Where, fpsCap?: number | null, moveFrom?: string) => runLocal([{ account, where, fpsCap, moveFrom }]);
  
  export const launchEach = (list: Job[]) => runLocal(list);
+diff --git a/src/features/macros/MacroBox.tsx b/src/features/macros/MacroBox.tsx
+new file mode 100644
+index 0000000..85ce2cc
+--- /dev/null
++++ b/src/features/macros/MacroBox.tsx
+@@ -0,0 +1,146 @@
++import { useEffect, useState } from "react";
++import { api } from "../../api";
++
++type Event = { t: number; vk: number; down: boolean; x: number; y: number };
++type Status = { state: "idle" | "recording" | "playing"; recorded: Event[] };
++type Macro = { name: string; events: Event[]; repeat: number };
++const STORE = "roalt-macros";
++
++const load = (): Macro[] => {
++  try {
++    return JSON.parse(localStorage.getItem(STORE) ?? "[]") as Macro[];
++  } catch {
++    return [];
++  }
++};
++
++// Letters, digits, Space and F-keys cover the usual repeat keys.
++function keyCode(text: string): number | null {
++  const k = text.trim().toUpperCase();
++  if (k === "SPACE") return 32;
++  if (/^[A-Z0-9]$/.test(k)) return k.charCodeAt(0);
++  const f = /^F([1-9]|1[0-2])$/.exec(k);
++  return f && k !== "F6" && k !== "F7" ? 111 + Number(f[1]) : null;
++}
++
++/** One press and release, then a pause. Played on repeat it is a clicker or key repeater. */
++const tap = (vk: number, everyMs: number): Event[] => {
++  const hold = Math.min(30, everyMs / 2);
++  return [
++    { t: 0, vk, down: true, x: -1, y: -1 },
++    { t: hold, vk, down: false, x: -1, y: -1 },
++    // A harmless second release marks the end of the interval.
++    { t: everyMs - 20, vk, down: false, x: -1, y: -1 },
++  ];
++};
++
++export function MacroBox() {
++  const [shown, setShown] = useState(false);
++  const [macros, setMacros] = useState(load);
++  const [picked, setPicked] = useState(-1);
++  const [status, setStatus] = useState<Status>({ state: "idle", recorded: [] });
++  const [key, setKey] = useState("E");
++  const [every, setEvery] = useState(500);
++  const [all, setAll] = useState(false);
++
++  function keep(list: Macro[], select: number) {
++    setMacros(list);
++    localStorage.setItem(STORE, JSON.stringify(list));
++    choose(list, select);
++  }
++
++  function choose(list: Macro[], i: number, turns = all) {
++    setPicked(i);
++    const m = list[i];
++    void api.macroLoad(m?.events ?? [], m?.repeat ?? 1, turns);
++  }
++
++  const add = (name: string, events: Event[], repeat: number) => keep([...macros, { name, events, repeat }], macros.length);
++
++  useEffect(() => {
++    if (!shown) return;
++    const timer = setInterval(() => void api.macroStatus().then(setStatus), 500);
++    return () => clearInterval(timer);
++  }, [shown]);
++
++  if (!navigator.userAgent.includes("Windows")) return null;
++
++  const box = { background: "#17171a", color: "#eee", border: "1px solid #444", borderRadius: 10 } as const;
++  const btn = { ...box, padding: "6px 10px", cursor: "pointer" } as const;
++  const input = { ...box, padding: 6 } as const;
++  const current = macros[picked];
++  const interval = Math.max(50, every || 0);
++
++  return (
++    <div style={{ position: "fixed", left: 16, bottom: 16, zIndex: 60, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8 }}>
++      {shown && (
++        <div style={{ ...box, width: 320, maxHeight: "75vh", overflowY: "auto", padding: 10, display: "flex", flexDirection: "column", gap: 8, fontSize: 13 }}>
++          <strong>Macros: {status.state}</strong>
++          <small style={{ color: "#aaa" }}>Click into Roblox, then F6 plays or stops. F7 records or stops. Many games ban macros.</small>
++
++          <select style={input} value={picked} onChange={(e) => choose(macros, Number(e.target.value))}>
++            <option value={-1}>Choose a macro</option>
++            {macros.map((m, i) => (
++              <option key={i} value={i}>
++                {m.name}
++              </option>
++            ))}
++          </select>
++          <label>
++            <input
++              type="checkbox"
++              checked={all}
++              onChange={(e) => {
++                setAll(e.target.checked);
++                choose(macros, picked, e.target.checked);
++              }}
++            />{" "}
++            Take turns on all alts
++          </label>
++          {current && (
++            <>
++              <label>
++                Times to play (0 = until stopped){" "}
++                <input
++                  style={{ ...input, width: 70 }}
++                  type="number"
++                  min={0}
++                  value={current.repeat}
++                  onChange={(e) => keep(macros.map((m, i) => (i === picked ? { ...m, repeat: Math.max(0, Math.floor(Number(e.target.value))) } : m)), picked)}
++                />
++              </label>
++              <button style={btn} onClick={() => keep(macros.filter((_, i) => i !== picked), -1)}>
++                Delete
++              </button>
++            </>
++          )}
++
++          <button style={btn} disabled={!status.recorded.length || status.state === "recording"} onClick={() => add(`Recording ${macros.length + 1}`, status.recorded, 1)}>
++            Save last recording ({status.recorded.length} inputs)
++          </button>
++
++          <label>
++            Every{" "}
++            <input style={{ ...input, width: 80 }} type="number" min={50} value={every} onChange={(e) => setEvery(Number(e.target.value))} /> ms
++          </label>
++          <button style={btn} onClick={() => add(`Click every ${interval} ms`, tap(1, interval), 0)}>
++            Add auto clicker
++          </button>
++          <div style={{ display: "flex", gap: 8 }}>
++            <input style={{ ...input, width: 70 }} value={key} onChange={(e) => setKey(e.target.value)} onKeyDown={(e) => e.stopPropagation()} />
++            <button
++              style={btn}
++              disabled={keyCode(key) === null}
++              onClick={() => add(`${key.trim().toUpperCase()} every ${interval} ms`, tap(keyCode(key)!, interval), 0)}
++            >
++              Add key repeat
++            </button>
++          </div>
++        </div>
++      )}
++      <button style={{ ...box, padding: "8px 14px", cursor: "pointer" }} onClick={() => setShown(!shown)}>
++        {shown ? "Close macros" : "Macros"}
++      </button>
++    </div>
++  );
++}
 diff --git a/src/features/settings/rows/launching.tsx b/src/features/settings/rows/launching.tsx
 index a0762c2..54be5ae 100644
 --- a/src/features/settings/rows/launching.tsx
