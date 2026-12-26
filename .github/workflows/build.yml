@@ -20,6 +20,9 @@ jobs:
         working-directory: RoALT
       - run: npm run tauri build -- --no-bundle
         working-directory: RoALT
+        env:
+          VITE_CHAT_URL: https://jsfejnelsmefdzicyrwx.supabase.co
+          VITE_CHAT_KEY: sb_publishable_-G3IOumVSHMkTc8gIvBQnw_v2cIwKNy
       - uses: actions/upload-artifact@v4
         with:
           name: roalt-patched
