@@ -1,11 +1,19 @@
 diff --git a/src-tauri/src/commands.rs b/src-tauri/src/commands.rs
-index 71df268..a845f65 100644
+index 71df268..31f0e9d 100644
 --- a/src-tauri/src/commands.rs
 +++ b/src-tauri/src/commands.rs
-@@ -1553,6 +1553,15 @@ pub async fn roblox_client(app: AppHandle) -> Result<RobloxClient> {
+@@ -1553,6 +1553,23 @@ pub async fn roblox_client(app: AppHandle) -> Result<RobloxClient> {
      blocking(move || crate::launcher::update::publish(&app)).await
  }
  
++#[tauri::command]
++pub fn roblox_open_folder(app: AppHandle) {
++    let found = crate::launcher::update::client(&app.state::<App>()).path;
++    if let Some(path) = found {
++        reveal(&app, std::path::Path::new(&path));
++    }
++}
++
 +#[tauri::command]
 +pub async fn roblox_pick(app: AppHandle, path: Option<String>) -> Result<RobloxClient> {
 +    #[cfg(windows)]
@@ -98,14 +106,15 @@ index b2a205e..f17669e 100644
              bootstrapper,
              version: version.map(Into::into),
 diff --git a/src-tauri/src/main.rs b/src-tauri/src/main.rs
-index 44d652e..38ed8dd 100644
+index 44d652e..f48a63d 100644
 --- a/src-tauri/src/main.rs
 +++ b/src-tauri/src/main.rs
-@@ -1026,6 +1026,7 @@ fn main() {
+@@ -1026,6 +1026,8 @@ fn main() {
              commands::target_place,
              commands::roblox_client,
              commands::roblox_install,
 +            commands::roblox_pick,
++            commands::roblox_open_folder,
              commands::news,
              commands::extras,
              commands::online_ping,
@@ -121,14 +130,48 @@ index e69ee65..3e6fe94 100644
      pub version: Option<String>,
      pub latest: Option<String>,
      pub outdated: bool,
+diff --git a/src-tauri/tauri.conf.json b/src-tauri/tauri.conf.json
+index b06f3cd..f2d42e4 100644
+--- a/src-tauri/tauri.conf.json
++++ b/src-tauri/tauri.conf.json
+@@ -12,7 +12,7 @@
+   "app": {
+     "windows": [],
+     "security": {
+-      "csp": "default-src 'self'; img-src 'self' data: blob: https://*.rbxcdn.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self'; connect-src ipc: http://ipc.localhost; frame-ancestors 'none'"
++      "csp": "default-src 'self'; img-src 'self' data: blob: https://*.rbxcdn.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self'; connect-src ipc: http://ipc.localhost https://*.supabase.co; frame-ancestors 'none'"
+     }
+   },
+   "bundle": {
+diff --git a/src/App.tsx b/src/App.tsx
+index 3f4786f..c2f2dd1 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -18,6 +18,7 @@ import { MotionRoot } from "./ui/motion";
+ import { Dialog } from "./ui/Dialog";
+ import { TitleBar, WindowEdge } from "./ui/TitleBar";
+ import { LoadFailed, toast, toastError, Toaster } from "./ui/Toast";
++import { ChatBox } from "./features/chat/ChatBox";
+ import { TooltipHost } from "./ui/Tooltip";
+ 
+ const shellChunk = import("./app/Shell");
+@@ -34,6 +35,7 @@ export default function App() {
+       <MotionRoot>
+         <Root />
+         <Toaster />
++        <ChatBox />
+         <Splash />
+         <WindowEdge />
+         <TooltipHost />
 diff --git a/src/api.ts b/src/api.ts
-index 2d0bb74..17dcd0a 100644
+index 2d0bb74..76ef7b9 100644
 --- a/src/api.ts
 +++ b/src/api.ts
-@@ -374,6 +374,7 @@ export const api = {
+@@ -374,6 +374,8 @@ export const api = {
    autoBackupTest: () => invoke<BackupCounts>("auto_backup_test"),
  
    robloxClient: () => invoke<RobloxClient>("roblox_client"),
++  robloxOpenFolder: () => invoke<void>("roblox_open_folder"),
 +  robloxPick: (path: string | null) => invoke<RobloxClient>("roblox_pick", { path }),
    robloxInstall: () => invoke<RobloxClient>("roblox_install"),
    news: () => invoke<News>("news"),
@@ -144,7 +187,7 @@ index d256873..ad73cb7 100644
 -export type RobloxClient = { path: string | null, bootstrapper: boolean, version: string | null, latest: string | null, outdated: boolean, build: string | null, multi: MultiHealth, };
 +export type RobloxClient = { path: string | null, bootstrapper: boolean, picked: boolean, version: string | null, latest: string | null, outdated: boolean, build: string | null, multi: MultiHealth, };
 diff --git a/src/dev/mockIpc.ts b/src/dev/mockIpc.ts
-index 285c17a..ddb143a 100644
+index 285c17a..5dcba9b 100644
 --- a/src/dev/mockIpc.ts
 +++ b/src/dev/mockIpc.ts
 @@ -112,6 +112,7 @@ let modsLast: ModsLast | null = null;
@@ -155,17 +198,230 @@ index 285c17a..ddb143a 100644
    version: "version-5e1f0c9a7d3b4e21",
    latest: "version-9ac8595712b447a7",
    outdated: true,
-@@ -1883,6 +1884,8 @@ async function handle(cmd: string, args: Args): Promise<unknown> {
+@@ -1883,6 +1884,10 @@ async function handle(cmd: string, args: Args): Promise<unknown> {
        return new Promise(() => {});
      case "roblox_client":
        return { ...robloxClient };
++    case "roblox_open_folder":
++      return null;
 +    case "roblox_pick":
 +      return { ...robloxClient };
      case "roblox_install": {
        if (installing) return fail("invalid", "Roblox is already being installed.");
        if (instances.some((i) => i.state !== "exited") || strangerRunning) return fail("invalid", "Close every Roblox client first: installing Roblox ends them.");
+diff --git a/src/features/chat/ChatBox.tsx b/src/features/chat/ChatBox.tsx
+new file mode 100644
+index 0000000..1ff5b72
+--- /dev/null
++++ b/src/features/chat/ChatBox.tsx
+@@ -0,0 +1,169 @@
++import { useEffect, useRef, useState } from "react";
++
++const URL_BASE = (import.meta.env.VITE_CHAT_URL ?? "").replace(/\/+$/, "");
++const KEY: string = import.meta.env.VITE_CHAT_KEY ?? "";
++const STORE = "roalt-chat";
++const POLL_MS = 15_000;
++
++type Session = { access: string; refresh: string; expires: number; name?: string };
++type Msg = { id: number; name: string; body: string };
++
++const load = (): Session | null => {
++  try {
++    return JSON.parse(localStorage.getItem(STORE) ?? "null") as Session | null;
++  } catch {
++    return null;
++  }
++};
++const save = (s: Session) => localStorage.setItem(STORE, JSON.stringify(s));
++
++async function post(path: string, body: unknown, token?: string) {
++  const res = await fetch(URL_BASE + path, {
++    method: "POST",
++    headers: { apikey: KEY, "Content-Type": "application/json", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
++    body: JSON.stringify(body),
++  });
++  const text = await res.text();
++  const data = text ? JSON.parse(text) : null;
++  if (!res.ok) throw new Error(data?.message ?? data?.msg ?? "Chat is unavailable right now.");
++  return data;
++}
++
++let pending: Promise<Session> | null = null;
++
++function session(): Promise<Session> {
++  const old = load();
++  if (old && old.expires > Date.now() + 60_000) return Promise.resolve(old);
++  pending ??= (async () => {
++    const d = old ? await post("/auth/v1/token?grant_type=refresh_token", { refresh_token: old.refresh }) : await post("/auth/v1/signup", {});
++    const s = { access: d.access_token, refresh: d.refresh_token, expires: Date.now() + d.expires_in * 1000, name: old?.name };
++    save(s);
++    return s;
++  })().finally(() => {
++    pending = null;
++  });
++  return pending;
++}
++
++const rpc = async (fn: string, args: unknown) => post(`/rest/v1/rpc/${fn}`, args, (await session()).access);
++
++export function ChatBox() {
++  const [shown, setShown] = useState(false);
++  const [name, setName] = useState(() => load()?.name ?? "");
++  const [draft, setDraft] = useState("");
++  const [msgs, setMsgs] = useState<Msg[]>([]);
++  const [hidden, setHidden] = useState<string[]>([]);
++  const [error, setError] = useState("");
++  const [busy, setBusy] = useState(false);
++  const last = useRef(0);
++  const loading = useRef(false);
++  const end = useRef<HTMLDivElement>(null);
++
++  async function refresh() {
++    if (loading.current || document.hidden) return;
++    loading.current = true;
++    try {
++      const fresh = (await rpc("chat_get", { p_after: last.current })) as Msg[];
++      const newest = fresh.at(-1);
++      if (newest) {
++        last.current = newest.id;
++        setMsgs((m) => [...m, ...fresh].slice(-50));
++      }
++    } catch (e) {
++      setError((e as Error).message);
++    } finally {
++      loading.current = false;
++    }
++  }
++
++  // Only uses data while the chat is open and the window is visible.
++  useEffect(() => {
++    if (!shown || !name) return;
++    void refresh();
++    const timer = setInterval(() => void refresh(), POLL_MS);
++    return () => clearInterval(timer);
++  }, [shown, name]);
++
++  useEffect(() => end.current?.scrollIntoView({ block: "nearest" }), [msgs, shown]);
++
++  async function submit() {
++    const text = draft.trim();
++    if (!text || busy) return;
++    setBusy(true);
++    setError("");
++    try {
++      if (name) {
++        await rpc("chat_send", { p_body: text });
++        await refresh();
++      } else {
++        await rpc("chat_set_name", { p_name: text });
++        save({ ...(await session()), name: text });
++        setName(text);
++      }
++      setDraft("");
++    } catch (e) {
++      setError((e as Error).message);
++    } finally {
++      setBusy(false);
++    }
++  }
++
++  if (!URL_BASE || !KEY) return null;
++
++  const box = { background: "#17171a", color: "#eee", border: "1px solid #444", borderRadius: 10 } as const;
++  const small = { background: "none", border: 0, color: "#888", cursor: "pointer", fontSize: 11 } as const;
++
++  return (
++    <div style={{ position: "fixed", right: 16, bottom: 16, zIndex: 60, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 8 }}>
++      {shown && (
++        <div style={{ ...box, width: 300, padding: 10, display: "flex", flexDirection: "column", gap: 8 }}>
++          <strong>Global chat</strong>
++          <small style={{ color: "#aaa" }}>Public. Never share passwords, cookies or personal info.</small>
++          {name && (
++            <div style={{ height: 260, overflowY: "auto", fontSize: 13, overflowWrap: "anywhere" }}>
++              {msgs
++                .filter((m) => !hidden.includes(m.name))
++                .map((m) => (
++                  <div key={m.id}>
++                    <b>{m.name}</b>: {m.body}
++                    {m.name !== name && (
++                      <>
++                        <button style={small} onClick={() => setHidden((h) => [...h, m.name])}>
++                          hide
++                        </button>
++                        <button
++                          style={small}
++                          onClick={() => {
++                            setMsgs((list) => list.filter((x) => x.id !== m.id));
++                            void rpc("chat_report", { p_id: m.id }).catch((e: Error) => setError(e.message));
++                          }}
++                        >
++                          report
++                        </button>
++                      </>
++                    )}
++                  </div>
++                ))}
++              <div ref={end} />
++            </div>
++          )}
++          {error && <small style={{ color: "#ff8080" }}>{error}</small>}
++          <input
++            style={{ ...box, padding: 8 }}
++            value={draft}
++            maxLength={name ? 150 : 16}
++            placeholder={name ? "Message, then Enter" : "Pick a chat name, then Enter"}
++            onChange={(e) => setDraft(e.target.value)}
++            onKeyDown={(e) => {
++              e.stopPropagation();
++              if (e.key === "Enter") void submit();
++            }}
++          />
++        </div>
++      )}
++      <button style={{ ...box, padding: "8px 14px", cursor: "pointer" }} onClick={() => setShown(!shown)}>
++        {shown ? "Close chat" : "Chat"}
++      </button>
++    </div>
++  );
++}
+diff --git a/src/features/launch/launchQueue.ts b/src/features/launch/launchQueue.ts
+index c73aa15..9998aab 100644
+--- a/src/features/launch/launchQueue.ts
++++ b/src/features/launch/launchQueue.ts
+@@ -4,7 +4,7 @@ import { dismissBulk, qk, queryClient, useBulk, useInstances, useRunAccounts } f
+ import { fmtNum, t, type Key } from "../../i18n";
+ import { signal } from "../../ui/signal";
+ import { readStored, writeStored } from "../../ui/stored";
+-import { friendly, toast, toastError } from "../../ui/Toast";
++import { friendly, toast, toastAction, toastError } from "../../ui/Toast";
+ import { accountName } from "../accounts/shared";
+ import { describeTarget, resolveTarget, type Draft } from "./target";
+ 
+@@ -120,6 +120,7 @@ async function runLocal(jobs: Job[]): Promise<boolean> {
+         if (!current()) return started;
+         launchFailed(e);
+         const { kind } = asError(e);
++        if (kind !== "cancelled" && kind !== "locked") void offerAuto();
+         const refused = asked && kind === "invalid";
+         setRow(id, n, { stage: kind === "cancelled" ? { kind: "cancelled" } : { kind: "failed", message: failText(e) } });
+         if (refused || kind === "cancelled" || kind === "locked") {
+@@ -139,6 +140,14 @@ async function runLocal(jobs: Job[]): Promise<boolean> {
+   return started;
+ }
+ 
++async function offerAuto() {
++  const client = await api.robloxClient().catch(() => null);
++  if (!client?.picked) return;
++  toastAction("Launch failed with your picked Roblox.", "Use Auto", () => {
++    void api.robloxPick(null).then((c) => queryClient.setQueryData(qk.client, c), toastError);
++  });
++}
++
+ export const launchOne = (account: AccountSummary, where: Where, fpsCap?: number | null, moveFrom?: string) => runLocal([{ account, where, fpsCap, moveFrom }]);
+ 
+ export const launchEach = (list: Job[]) => runLocal(list);
 diff --git a/src/features/settings/rows/launching.tsx b/src/features/settings/rows/launching.tsx
-index a0762c2..d3b9574 100644
+index a0762c2..54be5ae 100644
 --- a/src/features/settings/rows/launching.tsx
 +++ b/src/features/settings/rows/launching.tsx
 @@ -1,5 +1,6 @@
@@ -175,15 +431,22 @@ index a0762c2..d3b9574 100644
  import { openUrl } from "@tauri-apps/plugin-opener";
  import { usePlatformOs } from "../../../app/platform";
  import { api, asError, events, type InstallProgress, type RobloxClient } from "../../../api";
-@@ -206,6 +207,7 @@ const ROBLOX_DOWNLOAD = "https://www.roblox.com/download";
+@@ -204,8 +205,14 @@ export function CloseAtRow() {
  
+ const ROBLOX_DOWNLOAD = "https://www.roblox.com/download";
+ 
++function pickOutdated(c: RobloxClient) {
++  const picked = c.picked ? c.path?.match(/version-[0-9a-f]+/i)?.[0] : undefined;
++  return !!picked && !!c.latest && picked.toLowerCase() !== c.latest.toLowerCase();
++}
++
  function pill(c: RobloxClient): [Tone, string] {
    if (!c.path) return ["attention", t("settings.clientNotInstalled")];
-+  if (c.picked) return ["info", "Picked by you"];
++  if (c.picked) return pickOutdated(c) ? ["attention", "Picked version is not the latest"] : ["info", "Picked by you"];
    if (c.bootstrapper) return ["info", t("settings.clientBootstrapper")];
    return c.outdated ? ["attention", t("settings.clientOutdatedBadge")] : ["ok", t("settings.clientDetected")];
  }
-@@ -285,7 +287,35 @@ function Install({ client }: { client: RobloxClient }) {
+@@ -285,7 +292,38 @@ function Install({ client }: { client: RobloxClient }) {
    );
  }
  
@@ -210,6 +473,9 @@ index a0762c2..d3b9574 100644
 +      <Button size="md" variant="ghost" onClick={() => void set(true)}>
 +        Auto
 +      </Button>
++      <Button size="md" variant="ghost" onClick={() => void api.robloxOpenFolder().catch(row.fail)}>
++        Open folder
++      </Button>
 +    </>
 +  );
 +}
@@ -219,7 +485,7 @@ index a0762c2..d3b9574 100644
    const client = useQuery({ queryKey: qk.client, queryFn: api.robloxClient, staleTime: 0 });
    const c = client.data;
    const [tone, word] = c ? pill(c) : (["neutral", ""] as const);
-@@ -315,7 +345,12 @@ export function ClientCard() {
+@@ -315,7 +353,12 @@ export function ClientCard() {
          )
        }
      >
@@ -232,4 +498,19 @@ index a0762c2..d3b9574 100644
 +      )}
      </SettingRow>
    );
+ }
+diff --git a/src/ui/Toast.tsx b/src/ui/Toast.tsx
+index aca9f1f..6eccfc5 100644
+--- a/src/ui/Toast.tsx
++++ b/src/ui/Toast.tsx
+@@ -40,6 +40,10 @@ export function toast(text: string, tone: Tone = "ok", sticky = false, sound?: S
+   push({ text, tone }, sticky ? null : tone === "error" ? 7000 : 4000, sound);
+ }
+ 
++export function toastAction(text: string, label: string, run: () => void) {
++  push({ text, tone: "error", action: { label, run } }, 12000);
++}
++
+ export function toastUndo(text: string, onUndo: () => void, onGone: () => void) {
+   push({ text, tone: "ok", action: { label: t("common.undo"), run: onUndo }, onGone }, 8000);
  }
