@@ -1,0 +1,31 @@
+diff --git a/src-tauri/src/launcher/client.rs b/src-tauri/src/launcher/client.rs
+index 3022bcb..55d8517 100644
+--- a/src-tauri/src/launcher/client.rs
++++ b/src-tauri/src/launcher/client.rs
+@@ -41,7 +41,17 @@ mod win_impl {
+     ];
+ 
+     // Roblox's registry can still name a version folder its updater deleted.
++    // The install chosen in %APPDATA%\roalt-client.txt, if that file still exists.
++    fn picked() -> Option<PathBuf> {
++        let file = PathBuf::from(std::env::var_os("APPDATA")?).join("roalt-client.txt");
++        let path = unquote(std::fs::read_to_string(file).ok()?.trim_start_matches('\u{feff}').to_owned());
++        (path.is_file() && !in_store(&path)).then_some(path)
++    }
++
+     pub fn find() -> Result<ClientExe> {
++        if let Some(path) = picked() {
++            return Ok(ClientExe { bootstrapper: !is_player(&path), path });
++        }
+         let own = ENVIRONMENTS.into_iter().filter_map(|(root, key)| reg_string(root, key, Some("clientExe")).map(unquote));
+         let named = ENVIRONMENTS
+             .into_iter()
+@@ -236,7 +246,7 @@ mod win_impl {
+ 
+     pub fn managed_by_bootstrapper(exe: &ClientExe) -> bool {
+         let handler = handlers().find(|p| p.is_file());
+-        exe.bootstrapper || in_bootstrapper_folder(&exe.path) || handler.is_some_and(|h| !is_player(&h))
++        picked().is_some() || exe.bootstrapper || in_bootstrapper_folder(&exe.path) || handler.is_some_and(|h| !is_player(&h))
+     }
+ 
+     pub fn channel() -> Option<String> {
