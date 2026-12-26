@@ -42,19 +42,4 @@ See the original project for the full list.
 - The chat link filter and bans can be got around.
 - An official RoALT update will probably remove these additions.
 
-## Build
 
-1. The repo needs `roalt-pick-install.patch` and `.github/workflows/build.yml`.
-2. For chat, run `chat-setup.sql` in Supabase, turn on anonymous sign-ins, and set `VITE_CHAT_URL` and `VITE_CHAT_KEY` in `build.yml`. Never use the secret key.
-3. Go to **Actions → Build RoALT → Run workflow**.
-4. Download `roalt-patched` and run `roalt.exe`.
-
-The build uses the newest RoALT source, so a future RoALT change could stop the patch from applying.
-
-## Moderating chat
-
-Run this in the Supabase SQL Editor:
-
-```sql
-update public.chat_users set banned = true where name = 'TheirName';
-```
