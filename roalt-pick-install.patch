@@ -31865,7 +31865,7 @@ zodva?-g+p(cjOdcb%nr}!pfoj%$jetpE=ycLyzxeNouc2tm!`l_cQ@_XzR|{y!yHI
 Zh@#owzP%KlnFz`hxTmarw@Aq{=znvX=Z63Q
 
 diff --git a/src-tauri/locales/ar.json b/src-tauri/locales/ar.json
-index b3e215c..3449d58 100644
+index b3e215c..d2b95b8 100644
 --- a/src-tauri/locales/ar.json
 +++ b/src-tauri/locales/ar.json
 @@ -1,15 +1,15 @@
@@ -32016,13 +32016,13 @@ index b3e215c..3449d58 100644
    "A server page holds 10, 25, 50 or 100 servers.": "تضم صفحة الخوادم 10 أو 25 أو 50 أو 100 خادم.",
    "HTTP client unavailable: {why}": "عميل HTTP غير متاح: {why}",
    "Roblox's answer was too large.": "كانت إجابة Roblox كبيرة جدًا.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "خامل",
    "Playing {game}": "يلعب {game}",
    "Playing a Roblox game": "يلعب لعبة Roblox",
 -  "Get RoALT": "احصل على RoALT",
+-  "Join Discord": "انضم إلى Discord",
 +  "Get EvilRoAlt": "احصل على EvilRoAlt",
-   "Join Discord": "انضم إلى Discord",
    "GitHub's answer couldn't be read.": "تعذّرت قراءة إجابة GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "صدر RoALT {version}، لكن دون مثبّت موقَّع. احصل عليه من GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "لم يُشغَّل مثبّت RoALT الذي تم تنزيله: فشل التحقق من توقيعه.",
@@ -32051,7 +32051,7 @@ index b3e215c..3449d58 100644
    "Favourite names need 1 to 60 characters.": "يجب أن يكون اسم المفضلة من 1 إلى 60 حرفًا.",
    "Colour must look like #a1b2c3.": "يجب أن يكون اللون مثل #a1b2c3.",
    "Alias can be at most {max} characters.": "يمكن أن يكون الاسم المستعار {max} حرف كحد أقصى.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "توجد بالفعل مجموعة باسم \"{name}\".",
    "Favourites": "المفضلة",
    "No favourites": "لا مفضلة",
@@ -32072,7 +32072,7 @@ index b3e215c..3449d58 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "لم تبدأ \"{name}\": عميل آخر قيد التشغيل وتعدد النسخ معطّل.",
    "Could not encode the backup.": "تعذّر ترميز النسخة الاحتياطية.",
    "Windows Hello is busy. Try again.": "Windows Hello مشغول. حاول مجددًا.",
-@@ -336,17 +336,17 @@
+@@ -336,17 +335,17 @@
    "Windows Hello couldn't verify you.": "تعذّر على Windows Hello التحقق منك.",
    "Windows Hello failed: {why}": "فشل Windows Hello: {why}",
    "Use at least {min} characters for the master password.": "أدخل {min} أحرف على الأقل لكلمة المرور الرئيسية.",
@@ -32098,7 +32098,7 @@ index b3e215c..3449d58 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "zero": "لا عملاء قيد التشغيل · {ram} MB RAM{cpu}.",
-@@ -372,13 +372,13 @@
+@@ -372,13 +371,13 @@
      "many": "توقف بعد {n} إعادة انضمام",
      "other": "توقف بعد {n} إعادة انضمام"
    },
@@ -32119,7 +32119,7 @@ index b3e215c..3449d58 100644
    },
    "Gave up after {n} restarts": {
      "zero": "توقف دون إعادة تشغيل",
-@@ -388,13 +388,13 @@
+@@ -388,13 +387,13 @@
      "many": "توقف بعد {n} إعادة تشغيل",
      "other": "توقف بعد {n} إعادة تشغيل"
    },
@@ -32140,7 +32140,7 @@ index b3e215c..3449d58 100644
    },
    "No server had room for all {n} accounts": {
      "zero": "لا خادم فيه مكان",
-@@ -443,19 +443,19 @@
+@@ -443,19 +442,19 @@
    "The password must be 1 to 256 characters.": "يجب أن تتكون كلمة المرور من 1 إلى 256 حرفًا.",
    "That page isn't available in Browse.": "هذه الصفحة غير متاحة في التصفح.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "حزمة المودات هذه كبيرة جدًا: الحد الأقصى 1 GB، و20,000 ملف، و256 MB للملف الواحد.",
@@ -32165,7 +32165,7 @@ index b3e215c..3449d58 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows مقفل، لذا لا يستطيع Anti-AFK ضغط المفاتيح: سيُقطع اتصال العملاء الموجودين في لعبة بسبب الخمول بعد 20 دقيقة. افتح قفل الجهاز لإبقائهم فيها.",
    "Line {n}": "السطر {n}",
    "0 clients running.": "لا يوجد عملاء قيد التشغيل.",
-@@ -467,8 +467,8 @@
+@@ -467,8 +466,8 @@
    "gave up after {minutes} minutes: {why}": "توقف بعد {minutes} دقيقة: {why}",
    "its old client didn't close": "لم يُغلق عميله القديم",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "للبحث عن لعبة بالاسم، استخدم تصفح الألعاب. للانضمام إلى لاعب، ضع @ قبل اسم المستخدم.",
@@ -32176,7 +32176,7 @@ index b3e215c..3449d58 100644
    "{version} — no mod files matched this Roblox version": "{version} — لم يطابق أي ملف تعديل هذا الإصدار من Roblox",
    "Locked": "مقفل",
    "Every account of \"{name}\" is already running.": "كل حسابات \"{name}\" قيد التشغيل بالفعل.",
-@@ -481,16 +481,16 @@
+@@ -481,16 +480,16 @@
      "many": "{version} ({n} ملفاً لم يطابق هذا الإصدار من Roblox)",
      "other": "{version} ({n} ملفات لم تطابق هذا الإصدار من Roblox)"
    },
@@ -32197,7 +32197,7 @@ index b3e215c..3449d58 100644
    "There's no automatic backup in that folder yet.": "لا توجد نسخة احتياطية تلقائية في ذلك المجلد بعد.",
    "Close Browse and the Roblox sign-in window first.": "أغلق التصفح ونافذة تسجيل الدخول إلى Roblox أولاً.",
    "Roblox banned this account until {date}": "حظرت Roblox هذا الحساب حتى {date}",
-@@ -519,7 +519,7 @@
+@@ -519,7 +518,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "أبلغ Roblox عن العميل. تنتظر إعادة الانضمام التلقائية مدة أطول قبل الانضمام مجددًا. أغلق أي أداة تغيّر عميل Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "أُغلق الخادم. تنضم إعادة الانضمام التلقائية إلى اللعبة على خادم آخر.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "أغلق Roblox الخادم للصيانة. تنضم إعادة الانضمام التلقائية إلى اللعبة على خادم آخر.",
@@ -32206,7 +32206,7 @@ index b3e215c..3449d58 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "أصدر Roblox تحديثًا. تنتظر إعادة الانضمام التلقائية تثبيته ثم تنضم مجددًا.",
    "The player left the game, so auto-rejoin leaves it.": "غادر اللاعب اللعبة، لذا تتركه إعادة الانضمام التلقائية.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "لا يسمح هذا الخادم بدخول هذا الحساب، مثل خادم خاص أو حد عمري. انضم إلى الخوادم العامة للعبة بدلًا من ذلك.",
-@@ -536,11 +536,11 @@
+@@ -536,11 +535,11 @@
      "many": "نام الكمبيوتر {minutes} د. تجري إعادة تشغيل {relaunching} من {n} عميلًا.",
      "other": "نام الكمبيوتر {minutes} د. تجري إعادة تشغيل {relaunching} من {n} عميل."
    },
@@ -32220,7 +32220,7 @@ index b3e215c..3449d58 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "تم تحديث Roblox إلى {version}. العملاء الذين أعيد تشغيلهم: {started} من {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "أغلق Roblox {version} عميلًا عند تشغيل عميل آخر: قد لا يعمل تعدد النسخ على هذا الإصدار.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "تعذّر تحديث Roblox. العملاء الذين أعيد تشغيلهم: {started} من {total}.",
-@@ -587,23 +587,23 @@
+@@ -587,23 +586,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "تعذّر فتح خيارات الأداء. اضغط Win+R وشغّل SystemPropertiesPerformance، ثم خيارات متقدمة › الذاكرة الظاهرية › تغيير.",
    "Type 2 to 50 characters to search for a game.": "اكتب من 2 إلى 50 حرفًا للبحث عن لعبة.",
    "Pick a time 1 minute to 7 days from now.": "اختر وقتًا بعد دقيقة إلى 7 أيام من الآن.",
@@ -32248,7 +32248,7 @@ index b3e215c..3449d58 100644
    "Wait for the launches to finish first.": "انتظر حتى تنتهي عمليات التشغيل أولًا.",
    "Find my limit could not start.": "تعذّر بدء «اعثر على حدّي».",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "دع المُضبِط يتعلّم ما هو معتاد لـ MAIN أولًا، نحو 20 ثانية.",
-@@ -627,20 +627,20 @@
+@@ -627,20 +626,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "انتهى «اعثر على حدّي». الحسابات الإضافية التي عملت وMAIN سلس: {n}.",
    "{agent} used {action}": "استخدم {agent} {action}",
    "Your QA sign-in ended. Sign in again.": "انتهى تسجيل دخولك إلى QA. سجّل الدخول مرة أخرى.",
@@ -32276,7 +32276,7 @@ index b3e215c..3449d58 100644
    "The benchmark was stopped.": "تم إيقاف اختبار السعة.",
    "Too many benchmarks from this network in the last hour. Try again later.": "عدد كبير جدًا من اختبارات السعة من هذه الشبكة خلال الساعة الماضية. حاول مجددًا لاحقًا.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "تعذّر الوصول إلى خدمة اختبار السعة. شغّل دون رفع، أو حاول مجددًا لاحقًا.",
-@@ -655,10 +655,10 @@
+@@ -655,10 +654,10 @@
    "Invalid relay URL.": "عنوان المُرحّل غير صالح.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "يجب أن يستخدم عنوان المُرحّل wss:// (أو ws://localhost للاختبار المحلي).",
    "A custom relay's URL must end in /ws/remote.": "يجب أن ينتهي عنوان مُرحّلك الخاص بـ /ws/remote.",
@@ -32291,7 +32291,7 @@ index b3e215c..3449d58 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober غير مثبّت. ثبّته من Flathub (org.vinegarhq.Sober)، وافتحه مرة واحدة، ثم حاول مجددًا.",
    "Open Sober once so it can download Roblox, then launch again.": "افتح Sober مرة واحدة ليتمكن من تنزيل Roblox، ثم شغّل مجددًا.",
    "This account's last Sober window is still open. Close it, then launch again.": "نافذة Sober الأخيرة لهذا الحساب ما زالت مفتوحة. أغلقها، ثم شغّل مجددًا.",
-@@ -667,10 +667,10 @@
+@@ -667,10 +666,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "يسمح Sober بنافذة واحدة فقط في كل مرة ما لم تكن لكل نافذة شبكتها الخاصة، ولا يستطيع هذا الكمبيوتر توفيرها. ثبّت {package} عبر مدير الحزم، ثم شغّل مجددًا.",
    "FFlags weren't applied: {why}": "لم تُطبَّق FFlags: {why}",
    "Sober's config.json is damaged.": "ملف config.json الخاص بـ Sober تالف.",
@@ -32306,7 +32306,7 @@ index b3e215c..3449d58 100644
    "This key has no active Remote Plus subscription.": "لا يوجد اشتراك Remote Plus نشط لهذا المفتاح.",
    "This key is already in use on as many PCs as it allows.": "هذا المفتاح مستخدم بالفعل على أقصى عدد مسموح من الأجهزة.",
    "Too many tries. Wait a minute and try again.": "محاولات كثيرة جدًا. انتظر دقيقة ثم حاول مرة أخرى.",
-@@ -684,22 +684,22 @@
+@@ -684,22 +683,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "لدى هذا الكمبيوتر {n} من عمليات التشغيل المخطط لها بالفعل. ألغِ واحدة أولًا.",
    "This favourite has no accounts. Select accounts first.": "لا توجد حسابات في هذه المفضلة. حدد الحسابات أولًا.",
    "Select the accounts to launch first.": "حدد أولًا الحسابات المراد تشغيلها.",
@@ -32336,7 +32336,7 @@ index b3e215c..3449d58 100644
    "Pick at least one favourite.": "اختر مفضلة واحدة على الأقل.",
    "Pick a time.": "اختر وقتًا.",
 diff --git a/src-tauri/locales/bs.json b/src-tauri/locales/bs.json
-index a718797..0d2528c 100644
+index a718797..c703e51 100644
 --- a/src-tauri/locales/bs.json
 +++ b/src-tauri/locales/bs.json
 @@ -3,10 +3,10 @@
@@ -32464,13 +32464,13 @@ index a718797..0d2528c 100644
    "{why} Meanwhile the vault locked.": "{why} U međuvremenu se trezor zaključao.",
    "A server page holds 10, 25, 50 or 100 servers.": "Stranica servera sadrži 10, 25, 50 ili 100 servera.",
    "HTTP client unavailable: {why}": "HTTP klijent nije dostupan: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Neaktivan",
    "Playing {game}": "Igra {game}",
    "Playing a Roblox game": "Igra Roblox igru",
 -  "Get RoALT": "Preuzmi RoALT",
+-  "Join Discord": "Pridruži se Discordu",
 +  "Get EvilRoAlt": "Preuzmi EvilRoAlt",
-   "Join Discord": "Pridruži se Discordu",
    "GitHub's answer couldn't be read.": "GitHubov odgovor se nije mogao pročitati.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Izašao je RoALT {version}, ali bez potpisanog instalatera. Preuzmite ga s GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Preuzeti RoALT instalater nije pokrenut: njegov potpis nije prošao provjeru.",
@@ -32499,7 +32499,7 @@ index a718797..0d2528c 100644
    "Favourite names need 1 to 60 characters.": "Ime favorita mora imati 1 do 60 znakova.",
    "Colour must look like #a1b2c3.": "Boja mora izgledati kao #a1b2c3.",
    "Alias can be at most {max} characters.": "Nadimak može imati najviše {max} znakova.",
-@@ -303,33 +303,33 @@
+@@ -303,33 +302,33 @@
    "A group called \"{name}\" already exists.": "Grupa \"{name}\" već postoji.",
    "Favourites": "Favoriti",
    "No favourites": "Nema favorita",
@@ -32544,7 +32544,7 @@ index a718797..0d2528c 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} klijent radi · {ram} MB RAM{cpu}.",
-@@ -346,20 +346,20 @@
+@@ -346,20 +345,20 @@
      "few": "Odustao nakon {n} ponovna pridruživanja",
      "other": "Odustao nakon {n} ponovnih pridruživanja"
    },
@@ -32573,7 +32573,7 @@ index a718797..0d2528c 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Nijedan server nije imao mjesta za svih {n} račun",
-@@ -389,12 +389,12 @@
+@@ -389,12 +388,12 @@
    "Gave up after {minutes} minutes of trying": "Odustalo nakon {minutes} minuta pokušaja",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name} se nije ponovo pridružio nakon {minutes} minuta pokušaja: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name} nije ponovo pokrenut nakon {minutes} minuta pokušaja: {why}",
@@ -32588,7 +32588,7 @@ index a718797..0d2528c 100644
    "Make friends takes up to {max} accounts at a time.": "Sprijateljivanje prima najviše {max} računa odjednom.",
    "Pick Fit or Tiny to see where the windows go.": "Odaberi Uklopi ili Sitno da vidiš gdje idu prozori.",
    "Pick accounts to see where their windows go.": "Odaberi račune da vidiš gdje idu njihovi prozori.",
-@@ -410,19 +410,19 @@
+@@ -410,19 +409,19 @@
    "The password must be 1 to 256 characters.": "Lozinka mora imati 1 do 256 znakova.",
    "That page isn't available in Browse.": "Ta stranica nije dostupna u Pregledu.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Taj paket modova je prevelik: najviše 1 GB, 20.000 datoteka i 256 MB po datoteci.",
@@ -32613,7 +32613,7 @@ index a718797..0d2528c 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows je zaključan, pa Anti-AFK ne može pritiskati tipke: klijenti u igri bit će prekinuti zbog neaktivnosti nakon 20 minuta. Otključajte računar da ostanu u igri.",
    "Line {n}": "Linija {n}",
    "0 clients running.": "0 pokrenutih klijenata.",
-@@ -434,8 +434,8 @@
+@@ -434,8 +433,8 @@
    "gave up after {minutes} minutes: {why}": "odustao nakon {minutes} min: {why}",
    "its old client didn't close": "stari klijent se nije zatvorio",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Da biste tražili igru po nazivu, koristite Pregledaj igre. Za pridruživanje igraču stavite @ ispred korisničkog imena.",
@@ -32624,7 +32624,7 @@ index a718797..0d2528c 100644
    "{version} — no mod files matched this Roblox version": "{version} — nijedna datoteka moda ne odgovara ovoj verziji Robloxa",
    "Locked": "Zaključano",
    "Every account of \"{name}\" is already running.": "Svi računi iz \"{name}\" su već pokrenuti.",
-@@ -445,16 +445,16 @@
+@@ -445,16 +444,16 @@
      "one": "{version} ({n} datoteka ne odgovara ovoj verziji Robloxa)",
      "few": "{version} ({n} datoteke ne odgovaraju ovoj verziji Robloxa)"
    },
@@ -32645,7 +32645,7 @@ index a718797..0d2528c 100644
    "There's no automatic backup in that folder yet.": "U toj mapi još nema automatske sigurnosne kopije.",
    "Close Browse and the Roblox sign-in window first.": "Prvo zatvorite Pregled i prozor za prijavu u Roblox.",
    "Roblox banned this account until {date}": "Roblox je banovao ovaj račun do {date}",
-@@ -483,7 +483,7 @@
+@@ -483,7 +482,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox je označio klijenta. Automatsko ponovno pridruživanje čeka duže prije ponovnog pridruživanja. Zatvori svaki alat koji mijenja Roblox klijent.",
    "The server closed. Auto-rejoin joins the game on another server.": "Server je zatvoren. Automatsko ponovno pridruživanje ulazi u igru na drugom serveru.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox je ugasio server zbog održavanja. Automatsko ponovno pridruživanje ulazi u igru na drugom serveru.",
@@ -32654,7 +32654,7 @@ index a718797..0d2528c 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox je izdao ažuriranje. Automatsko ponovno pridruživanje čeka da se instalira, pa se ponovo pridružuje.",
    "The player left the game, so auto-rejoin leaves it.": "Igrač je napustio igru, pa ga automatsko ponovno pridruživanje ostavlja.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Ovaj server ne pušta ovaj račun, npr. privatni server ili dobno ograničenje. Umjesto toga se pridruži javnim serverima igre.",
-@@ -497,11 +497,11 @@
+@@ -497,11 +496,11 @@
      "few": "Računar je spavao {minutes} min. Ponovo se pokreće {relaunching} od {n} klijenta.",
      "other": "Računar je spavao {minutes} min. Ponovo se pokreće {relaunching} od {n} klijenata."
    },
@@ -32668,7 +32668,7 @@ index a718797..0d2528c 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox ažuriran na {version}. Ponovo pokrenuti klijenti: {started} od {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} je zatvorio klijent kad se pokrenuo drugi: više instanci možda ne radi na ovoj verziji.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox se nije mogao ažurirati. Ponovo pokrenuti klijenti: {started} od {total}.",
-@@ -536,23 +536,23 @@
+@@ -536,23 +535,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Opcije performansi se nisu otvorile. Pritisni Win+R, pokreni SystemPropertiesPerformance, pa Napredno › Virtuelna memorija › Promijeni.",
    "Type 2 to 50 characters to search for a game.": "Upiši od 2 do 50 znakova da potražiš igru.",
    "Pick a time 1 minute to 7 days from now.": "Izaberi vrijeme za 1 minutu do 7 dana od sada.",
@@ -32696,7 +32696,7 @@ index a718797..0d2528c 100644
    "Wait for the launches to finish first.": "Prvo sačekaj da se pokretanja završe.",
    "Find my limit could not start.": "Nađi moju granicu nije moglo početi.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Prvo pusti Tuner da nauči šta je uobičajeno za MAIN, oko 20 sekundi.",
-@@ -576,20 +576,20 @@
+@@ -576,20 +575,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Nađi moju granicu je gotov. Altova koji su radili uz glatki MAIN: {n}.",
    "{agent} used {action}": "{agent} je koristio {action}",
    "Your QA sign-in ended. Sign in again.": "Tvoja QA prijava je istekla. Prijavi se ponovo.",
@@ -32724,7 +32724,7 @@ index a718797..0d2528c 100644
    "The benchmark was stopped.": "Benchmark je zaustavljen.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Previše benchmarka s ove mreže u posljednjem satu. Pokušajte ponovo kasnije.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Servis za benchmark nije dostupan. Pokrenite bez otpremanja ili pokušajte ponovo kasnije.",
-@@ -604,10 +604,10 @@
+@@ -604,10 +603,10 @@
    "Invalid relay URL.": "Neispravan URL releja.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "URL releja mora koristiti wss:// (ili ws://localhost za lokalno testiranje).",
    "A custom relay's URL must end in /ws/remote.": "URL vlastitog releja mora završavati s /ws/remote.",
@@ -32739,7 +32739,7 @@ index a718797..0d2528c 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober nije instaliran. Instalirajte ga s Flathuba (org.vinegarhq.Sober), otvorite ga jednom, pa pokušajte ponovo.",
    "Open Sober once so it can download Roblox, then launch again.": "Otvorite Sober jednom da preuzme Roblox, pa pokrenite ponovo.",
    "This account's last Sober window is still open. Close it, then launch again.": "Posljednji Sober prozor ovog računa je još otvoren. Zatvorite ga, pa pokrenite ponovo.",
-@@ -616,10 +616,10 @@
+@@ -616,10 +615,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober dozvoljava samo jedan prozor istovremeno, osim ako svaki ima vlastitu mrežu, a ovaj računar mu je ne može dati. Instalirajte {package} pomoću upravitelja paketa, pa pokrenite ponovo.",
    "FFlags weren't applied: {why}": "FFlags nisu primijenjeni: {why}",
    "Sober's config.json is damaged.": "Soberov config.json je oštećen.",
@@ -32754,7 +32754,7 @@ index a718797..0d2528c 100644
    "This key has no active Remote Plus subscription.": "Ovaj ključ nema aktivnu Remote Plus pretplatu.",
    "This key is already in use on as many PCs as it allows.": "Ovaj ključ se već koristi na onoliko računara koliko dozvoljava.",
    "Too many tries. Wait a minute and try again.": "Previše pokušaja. Sačekajte minutu i pokušajte ponovo.",
-@@ -633,22 +633,22 @@
+@@ -633,22 +632,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Ovaj PC već ima {n} planiranih pokretanja. Prvo otkažite jedno.",
    "This favourite has no accounts. Select accounts first.": "Ovaj favorit nema računa. Prvo odaberite račune.",
    "Select the accounts to launch first.": "Prvo odaberite račune za pokretanje.",
@@ -32784,7 +32784,7 @@ index a718797..0d2528c 100644
    "Pick at least one favourite.": "Odaberite barem jedan favorit.",
    "Pick a time.": "Odaberite vrijeme.",
 diff --git a/src-tauri/locales/de.json b/src-tauri/locales/de.json
-index c2fcf44..ab72c35 100644
+index c2fcf44..b6353d0 100644
 --- a/src-tauri/locales/de.json
 +++ b/src-tauri/locales/de.json
 @@ -3,10 +3,10 @@
@@ -32912,13 +32912,13 @@ index c2fcf44..ab72c35 100644
    "{why} Meanwhile the vault locked.": "{why} Inzwischen wurde der Tresor gesperrt.",
    "A server page holds 10, 25, 50 or 100 servers.": "Eine Serverseite enthält 10, 25, 50 oder 100 Server.",
    "HTTP client unavailable: {why}": "HTTP-Client nicht verfügbar: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Untätig",
    "Playing {game}": "Spielt {game}",
    "Playing a Roblox game": "Spielt ein Roblox-Spiel",
 -  "Get RoALT": "RoALT holen",
+-  "Join Discord": "Discord beitreten",
 +  "Get EvilRoAlt": "EvilRoAlt holen",
-   "Join Discord": "Discord beitreten",
    "GitHub's answer couldn't be read.": "Die Antwort von GitHub konnte nicht gelesen werden.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} ist erschienen, aber ohne signierten Installer. Hol es dir von GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Der heruntergeladene RoALT-Installer wurde nicht ausgeführt: Seine Signatur ist nicht in Ordnung.",
@@ -32947,7 +32947,7 @@ index c2fcf44..ab72c35 100644
    "Favourite names need 1 to 60 characters.": "Favoritennamen brauchen 1 bis 60 Zeichen.",
    "Colour must look like #a1b2c3.": "Die Farbe muss wie #a1b2c3 aussehen.",
    "Alias can be at most {max} characters.": "Der Alias kann höchstens {max} Zeichen lang sein.",
-@@ -303,32 +303,32 @@
+@@ -303,32 +302,32 @@
    "A group called \"{name}\" already exists.": "Eine Gruppe namens „{name}“ gibt es bereits.",
    "Favourites": "Favoriten",
    "No favourites": "Keine Favoriten",
@@ -32990,7 +32990,7 @@ index c2fcf44..ab72c35 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} Client läuft · {ram} MB RAM{cpu}.",
-@@ -342,17 +342,17 @@
+@@ -342,17 +341,17 @@
      "one": "Nach {n} Rejoin aufgegeben",
      "other": "Nach {n} Rejoins aufgegeben"
    },
@@ -33014,7 +33014,7 @@ index c2fcf44..ab72c35 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Kein Server hatte Platz für alle {n} Konten",
-@@ -378,12 +378,12 @@
+@@ -378,12 +377,12 @@
    "Gave up after {minutes} minutes of trying": "Nach {minutes} Minuten Versuchen aufgegeben",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name} ist nach {minutes} Minuten Versuchen nicht neu beigetreten: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name} wurde nach {minutes} Minuten Versuchen nicht neu gestartet: {why}",
@@ -33029,7 +33029,7 @@ index c2fcf44..ab72c35 100644
    "Make friends takes up to {max} accounts at a time.": "Befreunden nimmt höchstens {max} Konten auf einmal.",
    "Pick Fit or Tiny to see where the windows go.": "Wähle Passend oder Winzig, um zu sehen, wohin die Fenster kommen.",
    "Pick accounts to see where their windows go.": "Wähle Konten, um zu sehen, wohin ihre Fenster kommen.",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "Das Passwort muss 1 bis 256 Zeichen lang sein.",
    "That page isn't available in Browse.": "Diese Seite ist in Durchsuchen nicht verfügbar.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Dieses Modpack ist zu groß: höchstens 1 GB, 20.000 Dateien und 256 MB pro Datei.",
@@ -33054,7 +33054,7 @@ index c2fcf44..ab72c35 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows ist gesperrt, daher kann Anti-AFK keine Tasten drücken: Clients in einem Spiel werden nach 20 Minuten wegen Inaktivität getrennt. Entsperre den PC, damit sie drinbleiben.",
    "Line {n}": "Zeile {n}",
    "0 clients running.": "0 Clients laufen.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "nach {minutes} Minuten aufgegeben: {why}",
    "its old client didn't close": "der alte Client wurde nicht geschlossen",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Um ein Spiel nach Namen zu suchen, nutze Spiele durchsuchen. Um einem Spieler beizutreten, stelle @ vor den Benutzernamen.",
@@ -33065,7 +33065,7 @@ index c2fcf44..ab72c35 100644
    "{version} — no mod files matched this Roblox version": "{version} — keine Mod-Dateien passten zu dieser Roblox-Version",
    "Locked": "Gesperrt",
    "Every account of \"{name}\" is already running.": "Alle Konten von \"{name}\" laufen bereits.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "other": "{version} ({n} Dateien passten nicht zu dieser Roblox-Version)",
      "one": "{version} ({n} Datei passte nicht zu dieser Roblox-Version)"
    },
@@ -33086,7 +33086,7 @@ index c2fcf44..ab72c35 100644
    "There's no automatic backup in that folder yet.": "In diesem Ordner gibt es noch kein automatisches Backup.",
    "Close Browse and the Roblox sign-in window first.": "Schließe zuerst Durchsuchen und das Roblox-Anmeldefenster.",
    "Roblox banned this account until {date}": "Roblox hat dieses Konto bis {date} gesperrt",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox hat den Client markiert. Auto-Rejoin wartet länger, bevor es erneut beitritt. Schließe jedes Tool, das den Roblox-Client verändert.",
    "The server closed. Auto-rejoin joins the game on another server.": "Der Server wurde geschlossen. Auto-Rejoin tritt dem Spiel auf einem anderen Server bei.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox hat den Server zur Wartung heruntergefahren. Auto-Rejoin tritt dem Spiel auf einem anderen Server bei.",
@@ -33095,7 +33095,7 @@ index c2fcf44..ab72c35 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox hat ein Update veröffentlicht. Auto-Rejoin wartet, bis es installiert ist, und tritt dann erneut bei.",
    "The player left the game, so auto-rejoin leaves it.": "Der Spieler hat das Spiel verlassen, deshalb lässt Auto-Rejoin es in Ruhe.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Dieser Server lässt das Konto nicht hinein, zum Beispiel ein privater Server oder eine Altersgrenze. Tritt stattdessen den öffentlichen Servern des Spiels bei.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "Der PC hat {minutes} Min. geschlafen. {relaunching} von {n} Client wird neu gestartet.",
      "other": "Der PC hat {minutes} Min. geschlafen. {relaunching} von {n} Clients werden neu gestartet."
    },
@@ -33109,7 +33109,7 @@ index c2fcf44..ab72c35 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox auf {version} aktualisiert. Wieder gestartete Clients: {started} von {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} hat einen Client geschlossen, als ein anderer startete: Multi-Instanz funktioniert auf diesem Build vielleicht nicht.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox konnte nicht aktualisiert werden. Wieder gestartete Clients: {started} von {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Die Leistungsoptionen ließen sich nicht öffnen. Drücke Win+R, führe SystemPropertiesPerformance aus, dann Erweitert › Virtueller Arbeitsspeicher › Ändern.",
    "Type 2 to 50 characters to search for a game.": "Gib 2 bis 50 Zeichen ein, um nach einem Spiel zu suchen.",
    "Pick a time 1 minute to 7 days from now.": "Wähle eine Zeit 1 Minute bis 7 Tage in der Zukunft.",
@@ -33137,7 +33137,7 @@ index c2fcf44..ab72c35 100644
    "Wait for the launches to finish first.": "Warte zuerst, bis die Starts fertig sind.",
    "Find my limit could not start.": "„Mein Limit finden“ konnte nicht starten.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Lass den Tuner zuerst lernen, was für MAIN üblich ist, etwa 20 Sekunden.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "„Mein Limit finden“ ist fertig. Alts, die mit flüssigem MAIN liefen: {n}.",
    "{agent} used {action}": "{agent} hat {action} verwendet",
    "Your QA sign-in ended. Sign in again.": "Deine QA-Anmeldung ist abgelaufen. Melde dich erneut an.",
@@ -33165,7 +33165,7 @@ index c2fcf44..ab72c35 100644
    "The benchmark was stopped.": "Der Benchmark wurde gestoppt.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Zu viele Benchmarks aus diesem Netzwerk in der letzten Stunde. Versuch es später noch einmal.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Der Benchmark-Dienst ist nicht erreichbar. Starte ohne Hochladen oder versuch es später noch einmal.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "Ungültige Relay-URL.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Die Relay-URL muss wss:// nutzen (oder ws://localhost zum lokalen Testen).",
    "A custom relay's URL must end in /ws/remote.": "Die URL eines eigenen Relays muss auf /ws/remote enden.",
@@ -33180,7 +33180,7 @@ index c2fcf44..ab72c35 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober ist nicht installiert. Installiere es von Flathub (org.vinegarhq.Sober), öffne es einmal und versuche es dann erneut.",
    "Open Sober once so it can download Roblox, then launch again.": "Öffne Sober einmal, damit es Roblox herunterladen kann, und starte dann erneut.",
    "This account's last Sober window is still open. Close it, then launch again.": "Das letzte Sober-Fenster dieses Kontos ist noch offen. Schließ es und starte dann erneut.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober lässt nur ein Fenster gleichzeitig zu, außer jedes hat sein eigenes Netzwerk, und dieser PC kann ihm keins geben. Installiere {package} mit deiner Paketverwaltung und starte dann erneut.",
    "FFlags weren't applied: {why}": "FFlags wurden nicht angewendet: {why}",
    "Sober's config.json is damaged.": "Die config.json von Sober ist beschädigt.",
@@ -33195,7 +33195,7 @@ index c2fcf44..ab72c35 100644
    "This key has no active Remote Plus subscription.": "Dieser Schlüssel hat kein aktives Remote-Plus-Abo.",
    "This key is already in use on as many PCs as it allows.": "Dieser Schlüssel wird schon auf so vielen PCs verwendet, wie er erlaubt.",
    "Too many tries. Wait a minute and try again.": "Zu viele Versuche. Warte eine Minute und versuch es noch einmal.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Dieser PC hat schon {n} geplante Starts. Brich zuerst einen ab.",
    "This favourite has no accounts. Select accounts first.": "Dieser Favorit hat keine Konten. Wähle zuerst Konten aus.",
    "Select the accounts to launch first.": "Wähle zuerst die Konten aus, die starten sollen.",
@@ -33225,7 +33225,7 @@ index c2fcf44..ab72c35 100644
    "Pick at least one favourite.": "Wähle mindestens einen Favoriten.",
    "Pick a time.": "Wähle eine Uhrzeit.",
 diff --git a/src-tauri/locales/es.json b/src-tauri/locales/es.json
-index 992b708..88ea3eb 100644
+index 992b708..f722512 100644
 --- a/src-tauri/locales/es.json
 +++ b/src-tauri/locales/es.json
 @@ -1,15 +1,15 @@
@@ -33376,13 +33376,13 @@ index 992b708..88ea3eb 100644
    "A server page holds 10, 25, 50 or 100 servers.": "Una página de servidores tiene 10, 25, 50 o 100 servidores.",
    "HTTP client unavailable: {why}": "Cliente HTTP no disponible: {why}",
    "Roblox's answer was too large.": "La respuesta de Roblox fue demasiado grande.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "Inactivo",
    "Playing {game}": "Jugando a {game}",
    "Playing a Roblox game": "Jugando a un juego de Roblox",
 -  "Get RoALT": "Obtener RoALT",
+-  "Join Discord": "Unirse a Discord",
 +  "Get EvilRoAlt": "Obtener EvilRoAlt",
-   "Join Discord": "Unirse a Discord",
    "GitHub's answer couldn't be read.": "No se pudo leer la respuesta de GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Ya salió RoALT {version}, pero sin instalador firmado. Descárgalo de GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "El instalador de RoALT descargado no se ejecutó: su firma no es válida.",
@@ -33411,7 +33411,7 @@ index 992b708..88ea3eb 100644
    "Favourite names need 1 to 60 characters.": "Los nombres de favoritos deben tener de 1 a 60 caracteres.",
    "Colour must look like #a1b2c3.": "El color debe tener la forma #a1b2c3.",
    "Alias can be at most {max} characters.": "El alias puede tener {max} caracteres como máximo.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "Ya existe un grupo llamado \"{name}\".",
    "Favourites": "Favoritos",
    "No favourites": "Sin favoritos",
@@ -33432,7 +33432,7 @@ index 992b708..88ea3eb 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "\"{name}\" no se inició: hay otro cliente en ejecución y Multiinstancia está desactivada.",
    "Could not encode the backup.": "No se pudo codificar la copia de seguridad.",
    "Windows Hello is busy. Try again.": "Windows Hello está ocupado. Inténtalo de nuevo.",
-@@ -336,13 +336,13 @@
+@@ -336,13 +335,13 @@
    "Windows Hello couldn't verify you.": "Windows Hello no pudo verificarte.",
    "Windows Hello failed: {why}": "Windows Hello falló: {why}",
    "Use at least {min} characters for the master password.": "Usa al menos {min} caracteres para la contraseña maestra.",
@@ -33450,7 +33450,7 @@ index 992b708..88ea3eb 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} cliente en ejecución · {ram} MB RAM{cpu}.",
-@@ -356,17 +356,17 @@
+@@ -356,17 +355,17 @@
      "one": "Se rindió tras {n} reingreso",
      "other": "Se rindió tras {n} reingresos"
    },
@@ -33474,7 +33474,7 @@ index 992b708..88ea3eb 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Ningún servidor tenía espacio para {n} cuenta",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "La contraseña debe tener de 1 a 256 caracteres.",
    "That page isn't available in Browse.": "Esa página no está disponible en Explorar.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Ese modpack es demasiado grande: como máximo 1 GB, 20 000 archivos y 256 MB por archivo.",
@@ -33499,7 +33499,7 @@ index 992b708..88ea3eb 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows está bloqueado, así que el Anti-AFK no puede pulsar teclas: los clientes en un juego se desconectarán por inactividad a los 20 minutos. Desbloquea el PC para que sigan dentro.",
    "Line {n}": "Línea {n}",
    "0 clients running.": "0 clientes en ejecución.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "se rindió tras {minutes} minutos: {why}",
    "its old client didn't close": "su cliente anterior no se cerró",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Para buscar un juego por nombre, usa Explorar juegos. Para unirte a un jugador, pon @ delante de su nombre de usuario.",
@@ -33510,7 +33510,7 @@ index 992b708..88ea3eb 100644
    "{version} — no mod files matched this Roblox version": "{version} — ningún archivo de mod coincidió con esta versión de Roblox",
    "Locked": "Bloqueado",
    "Every account of \"{name}\" is already running.": "Todas las cuentas de \"{name}\" ya están en ejecución.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "other": "{version} ({n} archivos no coincidieron con esta versión de Roblox)",
      "one": "{version} ({n} archivo no coincidió con esta versión de Roblox)"
    },
@@ -33531,7 +33531,7 @@ index 992b708..88ea3eb 100644
    "There's no automatic backup in that folder yet.": "Todavía no hay ninguna copia automática en esa carpeta.",
    "Close Browse and the Roblox sign-in window first.": "Cierra primero Explorar y la ventana de inicio de sesión de Roblox.",
    "Roblox banned this account until {date}": "Roblox baneó esta cuenta hasta el {date}",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox marcó el cliente. El reingreso automático espera más antes de volver a entrar. Cierra cualquier herramienta que modifique el cliente de Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "El servidor se cerró. El reingreso automático entra al juego en otro servidor.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox cerró el servidor por mantenimiento. El reingreso automático entra al juego en otro servidor.",
@@ -33540,7 +33540,7 @@ index 992b708..88ea3eb 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox publicó una actualización. El reingreso automático espera a que se instale y luego vuelve a entrar.",
    "The player left the game, so auto-rejoin leaves it.": "El jugador salió del juego, así que el reingreso automático lo deja.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Este servidor no deja entrar a esta cuenta, por ejemplo un servidor privado o un límite de edad. Únete en su lugar a los servidores públicos del juego.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "El PC estuvo suspendido {minutes} min. Se están relanzando {relaunching} de {n} cliente.",
      "other": "El PC estuvo suspendido {minutes} min. Se están relanzando {relaunching} de {n} clientes."
    },
@@ -33554,7 +33554,7 @@ index 992b708..88ea3eb 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox actualizado a {version}. Clientes abiertos de nuevo: {started} de {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} cerró un cliente al iniciarse otro: puede que Multiinstancia no funcione en esta versión.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "No se pudo actualizar Roblox. Clientes abiertos de nuevo: {started} de {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "No se pudo abrir Opciones de rendimiento. Pulsa Win+R, ejecuta SystemPropertiesPerformance y luego Opciones avanzadas › Memoria virtual › Cambiar.",
    "Type 2 to 50 characters to search for a game.": "Escribe de 2 a 50 caracteres para buscar un juego.",
    "Pick a time 1 minute to 7 days from now.": "Elige una hora entre 1 minuto y 7 días a partir de ahora.",
@@ -33582,7 +33582,7 @@ index 992b708..88ea3eb 100644
    "Wait for the launches to finish first.": "Espera primero a que terminen los lanzamientos.",
    "Find my limit could not start.": "No se pudo iniciar Encontrar mi límite.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Deja primero que el Ajustador aprenda lo habitual de MAIN, unos 20 segundos.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Encontrar mi límite terminó. Alts que funcionaron con el MAIN fluido: {n}.",
    "{agent} used {action}": "{agent} usó {action}",
    "Your QA sign-in ended. Sign in again.": "Tu sesión de QA terminó. Vuelve a iniciar sesión.",
@@ -33610,7 +33610,7 @@ index 992b708..88ea3eb 100644
    "The benchmark was stopped.": "Se detuvo el benchmark.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Demasiados benchmarks desde esta red en la última hora. Inténtalo más tarde.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "No se puede contactar con el servicio de benchmark. Ejecuta sin subir o inténtalo más tarde.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "URL de relé no válida.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "La URL del relé debe usar wss:// (o ws://localhost para pruebas locales).",
    "A custom relay's URL must end in /ws/remote.": "La URL de un relé propio debe terminar en /ws/remote.",
@@ -33625,7 +33625,7 @@ index 992b708..88ea3eb 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober no está instalado. Instálalo desde Flathub (org.vinegarhq.Sober), ábrelo una vez y vuelve a intentarlo.",
    "Open Sober once so it can download Roblox, then launch again.": "Abre Sober una vez para que descargue Roblox y vuelve a iniciar.",
    "This account's last Sober window is still open. Close it, then launch again.": "La última ventana de Sober de esta cuenta sigue abierta. Ciérrala y vuelve a iniciar.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober solo permite una ventana a la vez, salvo que cada una tenga su propia red, y este PC no puede darle una. Instala {package} con tu gestor de paquetes y vuelve a iniciar.",
    "FFlags weren't applied: {why}": "No se aplicaron los FFlags: {why}",
    "Sober's config.json is damaged.": "El config.json de Sober está dañado.",
@@ -33640,7 +33640,7 @@ index 992b708..88ea3eb 100644
    "This key has no active Remote Plus subscription.": "Esta clave no tiene una suscripción activa a Remote Plus.",
    "This key is already in use on as many PCs as it allows.": "Esta clave ya se usa en todos los PC que permite.",
    "Too many tries. Wait a minute and try again.": "Demasiados intentos. Espera un minuto y vuelve a intentarlo.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Este PC ya tiene {n} lanzamientos programados. Cancela uno primero.",
    "This favourite has no accounts. Select accounts first.": "Esta favorita no tiene cuentas. Selecciona cuentas primero.",
    "Select the accounts to launch first.": "Selecciona primero las cuentas que quieres lanzar.",
@@ -33670,7 +33670,7 @@ index 992b708..88ea3eb 100644
    "Pick at least one favourite.": "Elige al menos un favorito.",
    "Pick a time.": "Elige una hora.",
 diff --git a/src-tauri/locales/fil.json b/src-tauri/locales/fil.json
-index bd7edb3..790718a 100644
+index bd7edb3..2e74807 100644
 --- a/src-tauri/locales/fil.json
 +++ b/src-tauri/locales/fil.json
 @@ -1,15 +1,15 @@
@@ -33821,13 +33821,13 @@ index bd7edb3..790718a 100644
    "A server page holds 10, 25, 50 or 100 servers.": "May 10, 25, 50 o 100 server ang isang server page.",
    "HTTP client unavailable: {why}": "Hindi available ang HTTP client: {why}",
    "Roblox's answer was too large.": "Masyadong malaki ang sagot ng Roblox.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "Idle",
    "Playing {game}": "Naglalaro ng {game}",
    "Playing a Roblox game": "Naglalaro ng Roblox game",
 -  "Get RoALT": "Kunin ang RoALT",
+-  "Join Discord": "Sumali sa Discord",
 +  "Get EvilRoAlt": "Kunin ang EvilRoAlt",
-   "Join Discord": "Sumali sa Discord",
    "GitHub's answer couldn't be read.": "Hindi mabasa ang sagot ng GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Labas na ang RoALT {version}, pero walang signed installer. Kunin ito sa GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Hindi pinatakbo ang na-download na RoALT installer: hindi pumasa ang signature nito.",
@@ -33856,7 +33856,7 @@ index bd7edb3..790718a 100644
    "Favourite names need 1 to 60 characters.": "Kailangan ng 1 hanggang 60 character ang pangalan ng favourite.",
    "Colour must look like #a1b2c3.": "Dapat ganito ang format ng kulay: #a1b2c3.",
    "Alias can be at most {max} characters.": "Hanggang {max} character lang ang alias.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "May group na na \"{name}\" ang pangalan.",
    "Favourites": "Favourites",
    "No favourites": "Walang favourites",
@@ -33877,7 +33877,7 @@ index bd7edb3..790718a 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "Hindi nasimulan ang \"{name}\": may ibang tumatakbong client at off ang multi-instance.",
    "Could not encode the backup.": "Hindi ma-encode ang backup.",
    "Windows Hello is busy. Try again.": "Busy ang Windows Hello. Subukan ulit.",
-@@ -336,13 +336,13 @@
+@@ -336,13 +335,13 @@
    "Windows Hello couldn't verify you.": "Hindi ka ma-verify ng Windows Hello.",
    "Windows Hello failed: {why}": "Pumalya ang Windows Hello: {why}",
    "Use at least {min} characters for the master password.": "Gumamit ng hindi bababa sa {min} character para sa master password.",
@@ -33895,7 +33895,7 @@ index bd7edb3..790718a 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} client ang tumatakbo · {ram} MB RAM{cpu}.",
-@@ -356,17 +356,17 @@
+@@ -356,17 +355,17 @@
      "one": "Sumuko pagkatapos ng {n} rejoin",
      "other": "Sumuko pagkatapos ng {n} rejoin"
    },
@@ -33919,7 +33919,7 @@ index bd7edb3..790718a 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Walang server na may puwang para sa lahat ng {n} account",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "Dapat 1 hanggang 256 na character ang password.",
    "That page isn't available in Browse.": "Hindi available ang page na iyan sa Browse.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Masyadong malaki ang modpack na iyan: hanggang 1 GB, 20,000 file at 256 MB bawat file lang.",
@@ -33944,7 +33944,7 @@ index bd7edb3..790718a 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Naka-lock ang Windows, kaya hindi makakapindot ng key ang Anti-AFK: madi-disconnect ang mga client na nasa laro dahil sa pagka-idle pagkalipas ng 20 minuto. I-unlock ang PC para manatili sila.",
    "Line {n}": "Linya {n}",
    "0 clients running.": "0 kliyenteng tumatakbo.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "sumuko pagkatapos ng {minutes} minuto: {why}",
    "its old client didn't close": "hindi nagsara ang lumang kliyente nito",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Upang maghanap ng laro ayon sa pangalan, gamitin ang Mag-browse ng mga laro. Upang sumali sa manlalaro, maglagay ng @ bago ang kanilang username.",
@@ -33955,7 +33955,7 @@ index bd7edb3..790718a 100644
    "{version} — no mod files matched this Roblox version": "{version} — walang file ng mod ang tumugma sa bersyong ito ng Roblox",
    "Locked": "Naka-lock",
    "Every account of \"{name}\" is already running.": "Lahat ng account sa \"{name}\" ay tumatakbo na.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "one": "{version} ({n} file ang hindi tumugma sa bersyong ito ng Roblox)",
      "other": "{version} ({n} mga file ang hindi tumugma sa bersyong ito ng Roblox)"
    },
@@ -33976,7 +33976,7 @@ index bd7edb3..790718a 100644
    "There's no automatic backup in that folder yet.": "Wala pang awtomatikong backup sa folder na iyon.",
    "Close Browse and the Roblox sign-in window first.": "Isara muna ang Browse at ang Roblox sign-in window.",
    "Roblox banned this account until {date}": "Na-ban ng Roblox ang account na ito hanggang {date}",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Na-flag ng Roblox ang client. Mas matagal maghihintay ang Auto-rejoin bago sumali ulit. Isara ang anumang tool na nagbabago sa Roblox client.",
    "The server closed. Auto-rejoin joins the game on another server.": "Nagsara ang server. Sasali ang Auto-rejoin sa laro sa ibang server.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Isinara ng Roblox ang server para sa maintenance. Sasali ang Auto-rejoin sa laro sa ibang server.",
@@ -33985,7 +33985,7 @@ index bd7edb3..790718a 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Naglabas ang Roblox ng update. Hihintayin ng Auto-rejoin na ma-install ito, saka sasali ulit.",
    "The player left the game, so auto-rejoin leaves it.": "Umalis ang player sa laro, kaya hindi ito gagalawin ng Auto-rejoin.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Hindi pinapapasok ng server na ito ang account, halimbawa private server o age limit. Sumali na lang sa mga public server ng laro.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "Natulog ang PC nang {minutes} min. {relaunching} sa {n} client ang nire-relaunch.",
      "other": "Natulog ang PC nang {minutes} min. {relaunching} sa {n} client ang nire-relaunch."
    },
@@ -33999,7 +33999,7 @@ index bd7edb3..790718a 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Na-update ang Roblox sa {version}. Mga client na nasimulan ulit: {started} sa {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Isinara ng Roblox {version} ang isang client nang magsimula ang isa pa: maaaring hindi gumana ang multi-instance sa build na ito.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Hindi ma-update ang Roblox. Mga client na nasimulan ulit: {started} sa {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Hindi mabuksan ang Performance Options. Pindutin ang Win+R, patakbuhin ang SystemPropertiesPerformance, tapos Advanced › Virtual memory › Change.",
    "Type 2 to 50 characters to search for a game.": "Mag-type ng 2 hanggang 50 character para maghanap ng laro.",
    "Pick a time 1 minute to 7 days from now.": "Pumili ng oras na 1 minuto hanggang 7 araw mula ngayon.",
@@ -34027,7 +34027,7 @@ index bd7edb3..790718a 100644
    "Wait for the launches to finish first.": "Hintayin munang matapos ang mga pag-launch.",
    "Find my limit could not start.": "Hindi masimulan ang Hanapin ang limit ko.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Hayaan munang matutunan ng Tuner kung ano ang karaniwan para sa MAIN, mga 20 segundo.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Tapos na ang Hanapin ang limit ko. Mga alt na tumakbo habang maayos ang MAIN: {n}.",
    "{agent} used {action}": "Ginamit ng {agent} ang {action}",
    "Your QA sign-in ended. Sign in again.": "Natapos ang QA sign-in mo. Mag-sign in ulit.",
@@ -34055,7 +34055,7 @@ index bd7edb3..790718a 100644
    "The benchmark was stopped.": "Itinigil ang benchmark.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Masyadong maraming benchmark mula sa network na ito sa nakaraang oras. Subukan ulit mamaya.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Hindi maabot ang benchmark service. Patakbuhin nang walang upload, o subukan ulit mamaya.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "Hindi valid ang relay URL.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Dapat gumamit ang relay URL ng wss:// (o ws://localhost para sa lokal na pagsubok).",
    "A custom relay's URL must end in /ws/remote.": "Dapat magtapos sa /ws/remote ang URL ng sarili mong relay.",
@@ -34070,7 +34070,7 @@ index bd7edb3..790718a 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Hindi naka-install ang Sober. I-install ito mula sa Flathub (org.vinegarhq.Sober), buksan nang isang beses, saka subukan ulit.",
    "Open Sober once so it can download Roblox, then launch again.": "Buksan nang isang beses ang Sober para ma-download nito ang Roblox, saka mag-launch ulit.",
    "This account's last Sober window is still open. Close it, then launch again.": "Bukas pa ang huling Sober window ng account na ito. Isara ito, saka mag-launch ulit.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Isang window lang sa bawat pagkakataon ang pinapayagan ng Sober maliban kung may sariling network ang bawat isa, at hindi ito maibigay ng PC na ito. I-install ang {package} gamit ang package manager mo, saka mag-launch ulit.",
    "FFlags weren't applied: {why}": "Hindi na-apply ang FFlags: {why}",
    "Sober's config.json is damaged.": "Sira ang config.json ng Sober.",
@@ -34085,7 +34085,7 @@ index bd7edb3..790718a 100644
    "This key has no active Remote Plus subscription.": "Walang aktibong Remote Plus subscription ang key na ito.",
    "This key is already in use on as many PCs as it allows.": "Ginagamit na ang key na ito sa pinakamaraming PC na pinapayagan nito.",
    "Too many tries. Wait a minute and try again.": "Masyadong maraming subok. Maghintay ng isang minuto at subukan ulit.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "May {n} nakaplanong launch na ang PC na ito. Magkansela muna ng isa.",
    "This favourite has no accounts. Select accounts first.": "Walang account ang paboritong ito. Pumili muna ng mga account.",
    "Select the accounts to launch first.": "Piliin muna ang mga account na ila-launch.",
@@ -34115,7 +34115,7 @@ index bd7edb3..790718a 100644
    "Pick at least one favourite.": "Pumili ng kahit isang paborito.",
    "Pick a time.": "Pumili ng oras.",
 diff --git a/src-tauri/locales/fr.json b/src-tauri/locales/fr.json
-index db80a80..f5c3134 100644
+index db80a80..5b467a1 100644
 --- a/src-tauri/locales/fr.json
 +++ b/src-tauri/locales/fr.json
 @@ -1,15 +1,15 @@
@@ -34266,13 +34266,13 @@ index db80a80..f5c3134 100644
    "A server page holds 10, 25, 50 or 100 servers.": "Une page de serveurs contient 10, 25, 50 ou 100 serveurs.",
    "HTTP client unavailable: {why}": "Client HTTP indisponible : {why}",
    "Roblox's answer was too large.": "La réponse de Roblox était trop volumineuse.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "Inactif",
    "Playing {game}": "Joue à {game}",
    "Playing a Roblox game": "Joue à un jeu Roblox",
 -  "Get RoALT": "Obtenir RoALT",
+-  "Join Discord": "Rejoindre le Discord",
 +  "Get EvilRoAlt": "Obtenir EvilRoAlt",
-   "Join Discord": "Rejoindre le Discord",
    "GitHub's answer couldn't be read.": "La réponse de GitHub n'a pas pu être lue.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} est sorti, mais sans installateur signé. Récupère-le sur GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "L'installateur RoALT téléchargé n'a pas été lancé : sa signature n'est pas valide.",
@@ -34301,7 +34301,7 @@ index db80a80..f5c3134 100644
    "Favourite names need 1 to 60 characters.": "Le nom d'un favori doit faire de 1 à 60 caractères.",
    "Colour must look like #a1b2c3.": "La couleur doit ressembler à #a1b2c3.",
    "Alias can be at most {max} characters.": "L'alias ne peut pas dépasser {max} caractères.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "Un groupe nommé « {name} » existe déjà.",
    "Favourites": "Favoris",
    "No favourites": "Aucun favori",
@@ -34322,7 +34322,7 @@ index db80a80..f5c3134 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "« {name} » n'a pas été lancé : un autre client est en cours et le multi-instance est désactivé.",
    "Could not encode the backup.": "Impossible d'encoder la sauvegarde.",
    "Windows Hello is busy. Try again.": "Windows Hello est occupé. Réessaie.",
-@@ -336,13 +336,13 @@
+@@ -336,13 +335,13 @@
    "Windows Hello couldn't verify you.": "Windows Hello n'a pas pu te vérifier.",
    "Windows Hello failed: {why}": "Échec de Windows Hello : {why}",
    "Use at least {min} characters for the master password.": "Utilise au moins {min} caractères pour le mot de passe maître.",
@@ -34340,7 +34340,7 @@ index db80a80..f5c3134 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} client en cours · {ram} MB de RAM{cpu}.",
-@@ -356,17 +356,17 @@
+@@ -356,17 +355,17 @@
      "one": "Abandon après {n} reconnexion",
      "other": "Abandon après {n} reconnexions"
    },
@@ -34364,7 +34364,7 @@ index db80a80..f5c3134 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Aucun serveur n'avait de place pour {n} compte",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "Le mot de passe doit faire 1 à 256 caractères.",
    "That page isn't available in Browse.": "Cette page n'est pas disponible dans Parcourir.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Ce modpack est trop gros : 1 Go, 20 000 fichiers et 256 Mo par fichier au maximum.",
@@ -34389,7 +34389,7 @@ index db80a80..f5c3134 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows est verrouillé, donc l'Anti-AFK ne peut pas appuyer sur des touches : les clients en jeu seront déconnectés pour inactivité après 20 minutes. Déverrouille le PC pour les garder en jeu.",
    "Line {n}": "Ligne {n}",
    "0 clients running.": "0 client en cours d'exécution.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "a abandonné après {minutes} minutes : {why}",
    "its old client didn't close": "l'ancien client ne s'est pas fermé",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Pour chercher un jeu par nom, utilisez Parcourir les jeux. Pour rejoindre un joueur, mettez @ devant son nom d'utilisateur.",
@@ -34400,7 +34400,7 @@ index db80a80..f5c3134 100644
    "{version} — no mod files matched this Roblox version": "{version} — aucun fichier de mod ne correspond à cette version de Roblox",
    "Locked": "Verrouillé",
    "Every account of \"{name}\" is already running.": "Tous les comptes de « {name} » sont déjà lancés.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "one": "{version} ({n} fichier ne correspond pas à cette version de Roblox)",
      "other": "{version} ({n} fichiers ne correspondent pas à cette version de Roblox)"
    },
@@ -34421,7 +34421,7 @@ index db80a80..f5c3134 100644
    "There's no automatic backup in that folder yet.": "Ce dossier n'a encore aucune sauvegarde automatique.",
    "Close Browse and the Roblox sign-in window first.": "Ferme d'abord Parcourir et la fenêtre de connexion Roblox.",
    "Roblox banned this account until {date}": "Roblox a banni ce compte jusqu'au {date}",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox a signalé le client. La reconnexion auto attend plus longtemps avant de rejoindre. Ferme tout outil qui modifie le client Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "Le serveur a fermé. La reconnexion auto rejoint le jeu sur un autre serveur.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox a arrêté le serveur pour maintenance. La reconnexion auto rejoint le jeu sur un autre serveur.",
@@ -34430,7 +34430,7 @@ index db80a80..f5c3134 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox a publié une mise à jour. La reconnexion auto attend qu'elle s'installe, puis rejoint à nouveau.",
    "The player left the game, so auto-rejoin leaves it.": "Le joueur a quitté le jeu, donc la reconnexion auto le laisse.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Ce serveur ne laisse pas entrer ce compte, par exemple un serveur privé ou une limite d'âge. Rejoins plutôt les serveurs publics du jeu.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "Le PC a dormi {minutes} min. {relaunching} client sur {n} est en cours de relance.",
      "other": "Le PC a dormi {minutes} min. {relaunching} clients sur {n} sont en cours de relance."
    },
@@ -34444,7 +34444,7 @@ index db80a80..f5c3134 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox mis à jour vers {version}. Clients relancés : {started} sur {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} a fermé un client au démarrage d'un autre : le multi-instance ne fonctionne peut-être pas sur cette version.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox n'a pas pu être mis à jour. Clients relancés : {started} sur {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Impossible d'ouvrir Options de performances. Appuie sur Win+R, lance SystemPropertiesPerformance, puis Avancé › Mémoire virtuelle › Modifier.",
    "Type 2 to 50 characters to search for a game.": "Saisis de 2 à 50 caractères pour chercher un jeu.",
    "Pick a time 1 minute to 7 days from now.": "Choisis une heure entre 1 minute et 7 jours à partir de maintenant.",
@@ -34472,7 +34472,7 @@ index db80a80..f5c3134 100644
    "Wait for the launches to finish first.": "Attends d'abord la fin des lancements.",
    "Find my limit could not start.": "Trouver ma limite n'a pas pu démarrer.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Laisse d'abord le Régulateur apprendre ce qui est habituel pour MAIN, environ 20 secondes.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Trouver ma limite est terminé. Alts lancés avec un MAIN fluide : {n}.",
    "{agent} used {action}": "{agent} a utilisé {action}",
    "Your QA sign-in ended. Sign in again.": "Ta connexion QA a expiré. Reconnecte-toi.",
@@ -34500,7 +34500,7 @@ index db80a80..f5c3134 100644
    "The benchmark was stopped.": "Le benchmark a été arrêté.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Trop de benchmarks depuis ce réseau au cours de la dernière heure. Réessaie plus tard.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Le service de benchmark est injoignable. Lance sans envoyer, ou réessaie plus tard.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "URL de relais invalide.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "L'URL du relais doit utiliser wss:// (ou ws://localhost pour les tests locaux).",
    "A custom relay's URL must end in /ws/remote.": "L'URL d'un relais personnel doit se terminer par /ws/remote.",
@@ -34515,7 +34515,7 @@ index db80a80..f5c3134 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober n'est pas installé. Installe-le depuis Flathub (org.vinegarhq.Sober), ouvre-le une fois, puis réessaie.",
    "Open Sober once so it can download Roblox, then launch again.": "Ouvre Sober une fois pour qu'il télécharge Roblox, puis relance.",
    "This account's last Sober window is still open. Close it, then launch again.": "La dernière fenêtre Sober de ce compte est encore ouverte. Ferme-la, puis relance.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober n'autorise qu'une fenêtre à la fois, sauf si chacune a son propre réseau, et ce PC ne peut pas lui en donner un. Installe {package} avec ton gestionnaire de paquets, puis relance.",
    "FFlags weren't applied: {why}": "Les FFlags n'ont pas été appliqués : {why}",
    "Sober's config.json is damaged.": "Le config.json de Sober est endommagé.",
@@ -34530,7 +34530,7 @@ index db80a80..f5c3134 100644
    "This key has no active Remote Plus subscription.": "Cette clé n'a pas d'abonnement Remote Plus actif.",
    "This key is already in use on as many PCs as it allows.": "Cette clé est déjà utilisée sur autant de PC qu'elle le permet.",
    "Too many tries. Wait a minute and try again.": "Trop d'essais. Attendez une minute et réessayez.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Ce PC a déjà {n} lancements prévus. Annules-en un d'abord.",
    "This favourite has no accounts. Select accounts first.": "Ce favori n'a pas de comptes. Sélectionne d'abord des comptes.",
    "Select the accounts to launch first.": "Sélectionne d'abord les comptes à lancer.",
@@ -34560,7 +34560,7 @@ index db80a80..f5c3134 100644
    "Pick at least one favourite.": "Choisis au moins un favori.",
    "Pick a time.": "Choisis une heure.",
 diff --git a/src-tauri/locales/id.json b/src-tauri/locales/id.json
-index f457860..0e5e4c8 100644
+index f457860..2dcb394 100644
 --- a/src-tauri/locales/id.json
 +++ b/src-tauri/locales/id.json
 @@ -3,10 +3,10 @@
@@ -34688,13 +34688,13 @@ index f457860..0e5e4c8 100644
    "{why} Meanwhile the vault locked.": "{why} Sementara itu brankas terkunci.",
    "A server page holds 10, 25, 50 or 100 servers.": "Satu halaman server berisi 10, 25, 50, atau 100 server.",
    "HTTP client unavailable: {why}": "Klien HTTP tidak tersedia: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Menganggur",
    "Playing {game}": "Bermain {game}",
    "Playing a Roblox game": "Bermain game Roblox",
 -  "Get RoALT": "Dapatkan RoALT",
+-  "Join Discord": "Gabung Discord",
 +  "Get EvilRoAlt": "Dapatkan EvilRoAlt",
-   "Join Discord": "Gabung Discord",
    "GitHub's answer couldn't be read.": "Jawaban GitHub tidak dapat dibaca.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} sudah rilis, tetapi tanpa penginstal bertanda tangan. Unduh dari GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Penginstal RoALT yang diunduh tidak dijalankan: tanda tangannya tidak lolos pemeriksaan.",
@@ -34723,7 +34723,7 @@ index f457860..0e5e4c8 100644
    "Favourite names need 1 to 60 characters.": "Nama favorit harus 1 sampai 60 karakter.",
    "Colour must look like #a1b2c3.": "Warna harus seperti #a1b2c3.",
    "Alias can be at most {max} characters.": "Alias maksimal {max} karakter.",
-@@ -303,31 +303,31 @@
+@@ -303,31 +302,31 @@
    "A group called \"{name}\" already exists.": "Grup bernama \"{name}\" sudah ada.",
    "Favourites": "Favorit",
    "No favourites": "Tidak ada favorit",
@@ -34764,7 +34764,7 @@ index f457860..0e5e4c8 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "{n} klien berjalan · {ram} MB RAM{cpu}."
-@@ -338,14 +338,14 @@
+@@ -338,14 +337,14 @@
    "Gave up after {n} rejoins": {
      "other": "Menyerah setelah {n} kali gabung ulang"
    },
@@ -34783,7 +34783,7 @@ index f457860..0e5e4c8 100644
    },
    "No server had room for all {n} accounts": {
      "other": "Tidak ada server yang muat untuk semua {n} akun"
-@@ -367,12 +367,12 @@
+@@ -367,12 +366,12 @@
    "Gave up after {minutes} minutes of trying": "Menyerah setelah mencoba {minutes} menit",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name} tidak bergabung ulang setelah mencoba {minutes} menit: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name} tidak dimulai ulang setelah mencoba {minutes} menit: {why}",
@@ -34798,7 +34798,7 @@ index f457860..0e5e4c8 100644
    "Make friends takes up to {max} accounts at a time.": "Jadikan teman maksimal {max} akun sekali jalan.",
    "Pick Fit or Tiny to see where the windows go.": "Pilih Pas atau Mungil untuk melihat ke mana jendela akan ditempatkan.",
    "Pick accounts to see where their windows go.": "Pilih akun untuk melihat ke mana jendelanya akan ditempatkan.",
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "Kata sandi harus 1 sampai 256 karakter.",
    "That page isn't available in Browse.": "Halaman itu tidak tersedia di Jelajahi.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Modpack itu terlalu besar: maksimal 1 GB, 20.000 file, dan 256 MB per file.",
@@ -34823,7 +34823,7 @@ index f457860..0e5e4c8 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows terkunci, jadi Anti-AFK tidak bisa menekan tombol: klien dalam game akan diputus karena diam setelah 20 menit. Buka kunci PC agar mereka tetap di dalam game.",
    "Line {n}": "Baris {n}",
    "0 clients running.": "0 klien berjalan.",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "menyerah setelah {minutes} menit: {why}",
    "its old client didn't close": "klien lamanya tidak tertutup",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Untuk mencari game berdasarkan nama, gunakan Jelajahi game. Untuk bergabung dengan pemain, tambahkan @ sebelum nama penggunanya.",
@@ -34834,7 +34834,7 @@ index f457860..0e5e4c8 100644
    "{version} — no mod files matched this Roblox version": "{version} — tidak ada file mod yang cocok dengan versi Roblox ini",
    "Locked": "Terkunci",
    "Every account of \"{name}\" is already running.": "Semua akun dalam \"{name}\" sudah berjalan.",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version} ({n} file tidak cocok dengan versi Roblox ini)"
    },
@@ -34855,7 +34855,7 @@ index f457860..0e5e4c8 100644
    "There's no automatic backup in that folder yet.": "Belum ada cadangan otomatis di folder itu.",
    "Close Browse and the Roblox sign-in window first.": "Tutup dulu Jelajahi dan jendela login Roblox.",
    "Roblox banned this account until {date}": "Roblox memblokir akun ini sampai {date}",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox menandai klien ini. Gabung ulang otomatis menunggu lebih lama sebelum bergabung lagi. Tutup alat apa pun yang mengubah klien Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "Server ditutup. Gabung ulang otomatis masuk ke game di server lain.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox mematikan server untuk pemeliharaan. Gabung ulang otomatis masuk ke game di server lain.",
@@ -34864,7 +34864,7 @@ index f457860..0e5e4c8 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox merilis pembaruan. Gabung ulang otomatis menunggu pembaruan terpasang, lalu bergabung lagi.",
    "The player left the game, so auto-rejoin leaves it.": "Pemain keluar dari game, jadi gabung ulang otomatis membiarkannya.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Server ini tidak mengizinkan akun ini masuk, misalnya server privat atau batas usia. Gabung ke server publik game sebagai gantinya.",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "PC tidur selama {minutes} mnt. {relaunching} dari {n} klien sedang diluncurkan ulang."
    },
@@ -34878,7 +34878,7 @@ index f457860..0e5e4c8 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox diperbarui ke {version}. Klien yang dimulai lagi: {started} dari {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} menutup sebuah klien saat klien lain dimulai: multi-instance mungkin tidak berfungsi di build ini.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox tidak dapat diperbarui. Klien yang dimulai lagi: {started} dari {total}.",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Opsi Kinerja tidak bisa dibuka. Tekan Win+R, jalankan SystemPropertiesPerformance, lalu Tingkat Lanjut › Memori virtual › Ubah.",
    "Type 2 to 50 characters to search for a game.": "Ketik 2 sampai 50 karakter untuk mencari game.",
    "Pick a time 1 minute to 7 days from now.": "Pilih waktu 1 menit hingga 7 hari dari sekarang.",
@@ -34906,7 +34906,7 @@ index f457860..0e5e4c8 100644
    "Wait for the launches to finish first.": "Tunggu peluncuran selesai dulu.",
    "Find my limit could not start.": "Cari batasku tidak bisa dimulai.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Biarkan Penyetel mempelajari kondisi biasa MAIN dulu, sekitar 20 detik.",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Cari batasku selesai. Alt yang berjalan dengan MAIN tetap mulus: {n}.",
    "{agent} used {action}": "{agent} memakai {action}",
    "Your QA sign-in ended. Sign in again.": "Login QA kamu berakhir. Masuk lagi.",
@@ -34934,7 +34934,7 @@ index f457860..0e5e4c8 100644
    "The benchmark was stopped.": "Benchmark dihentikan.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Terlalu banyak benchmark dari jaringan ini dalam satu jam terakhir. Coba lagi nanti.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Layanan benchmark tidak dapat dijangkau. Jalankan tanpa mengunggah, atau coba lagi nanti.",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "URL relay tidak valid.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "URL relay harus memakai wss:// (atau ws://localhost untuk uji lokal).",
    "A custom relay's URL must end in /ws/remote.": "URL relay sendiri harus diakhiri /ws/remote.",
@@ -34949,7 +34949,7 @@ index f457860..0e5e4c8 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober belum terpasang. Pasang dari Flathub (org.vinegarhq.Sober), buka sekali, lalu coba lagi.",
    "Open Sober once so it can download Roblox, then launch again.": "Buka Sober sekali agar bisa mengunduh Roblox, lalu luncurkan lagi.",
    "This account's last Sober window is still open. Close it, then launch again.": "Jendela Sober terakhir akun ini masih terbuka. Tutup dulu, lalu luncurkan lagi.",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober hanya mengizinkan satu jendela pada satu waktu kecuali masing-masing punya jaringan sendiri, dan PC ini tidak bisa menyediakannya. Pasang {package} dengan manajer paket Anda, lalu luncurkan lagi.",
    "FFlags weren't applied: {why}": "FFlags tidak diterapkan: {why}",
    "Sober's config.json is damaged.": "File config.json Sober rusak.",
@@ -34964,7 +34964,7 @@ index f457860..0e5e4c8 100644
    "This key has no active Remote Plus subscription.": "Kunci ini tidak punya langganan Remote Plus yang aktif.",
    "This key is already in use on as many PCs as it allows.": "Kunci ini sudah dipakai di jumlah PC maksimal yang diizinkan.",
    "Too many tries. Wait a minute and try again.": "Terlalu banyak percobaan. Tunggu satu menit, lalu coba lagi.",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "PC ini sudah punya {n} peluncuran terjadwal. Batalkan satu dulu.",
    "This favourite has no accounts. Select accounts first.": "Favorit ini tidak punya akun. Pilih akun dulu.",
    "Select the accounts to launch first.": "Pilih dulu akun yang akan diluncurkan.",
@@ -34994,7 +34994,7 @@ index f457860..0e5e4c8 100644
    "Pick at least one favourite.": "Pilih setidaknya satu favorit.",
    "Pick a time.": "Pilih waktu.",
 diff --git a/src-tauri/locales/ja.json b/src-tauri/locales/ja.json
-index c7e2a57..cd3a5a0 100644
+index c7e2a57..b108b5e 100644
 --- a/src-tauri/locales/ja.json
 +++ b/src-tauri/locales/ja.json
 @@ -1,15 +1,15 @@
@@ -35145,13 +35145,13 @@ index c7e2a57..cd3a5a0 100644
    "A server page holds 10, 25, 50 or 100 servers.": "サーバーの 1 ページは 10、25、50、100 件のいずれかです。",
    "HTTP client unavailable: {why}": "HTTP クライアントを利用できません: {why}",
    "Roblox's answer was too large.": "Roblox の応答が大きすぎます。",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "待機中",
    "Playing {game}": "{game} をプレイ中",
    "Playing a Roblox game": "Roblox のゲームをプレイ中",
 -  "Get RoALT": "RoALT を入手",
+-  "Join Discord": "Discord に参加",
 +  "Get EvilRoAlt": "EvilRoAlt を入手",
-   "Join Discord": "Discord に参加",
    "GitHub's answer couldn't be read.": "GitHub の応答を読み取れませんでした。",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} が公開されましたが、署名付きインストーラーがありません。GitHub Releases から入手してください。",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "ダウンロードした RoALT のインストーラーは実行しませんでした: 署名を検証できませんでした。",
@@ -35180,7 +35180,7 @@ index c7e2a57..cd3a5a0 100644
    "Favourite names need 1 to 60 characters.": "お気に入りの名前は 1〜60 文字にしてください。",
    "Colour must look like #a1b2c3.": "色は #a1b2c3 の形式にしてください。",
    "Alias can be at most {max} characters.": "別名は最大 {max} 文字です。",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "「{name}」というグループはすでにあります。",
    "Favourites": "お気に入り",
    "No favourites": "お気に入りなし",
@@ -35201,7 +35201,7 @@ index c7e2a57..cd3a5a0 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "「{name}」は起動しませんでした: 別のクライアントが実行中で、マルチインスタンスがオフです。",
    "Could not encode the backup.": "バックアップをエンコードできませんでした。",
    "Windows Hello is busy. Try again.": "Windows Hello は使用中です。もう一度試してください。",
-@@ -336,12 +336,12 @@
+@@ -336,12 +335,12 @@
    "Windows Hello couldn't verify you.": "Windows Hello で確認できませんでした。",
    "Windows Hello failed: {why}": "Windows Hello が失敗しました: {why}",
    "Use at least {min} characters for the master password.": "マスターパスワードは {min} 文字以上にしてください。",
@@ -35217,7 +35217,7 @@ index c7e2a57..cd3a5a0 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "{n} 個のクライアントが実行中・{ram} MB RAM{cpu}。"
-@@ -352,14 +352,14 @@
+@@ -352,14 +351,14 @@
    "Gave up after {n} rejoins": {
      "other": "{n} 回再参加して中止しました"
    },
@@ -35236,7 +35236,7 @@ index c7e2a57..cd3a5a0 100644
    },
    "No server had room for all {n} accounts": {
      "other": "{n} 件のアカウントすべてが入れるサーバーはありませんでした"
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "パスワードは 1〜256 文字にしてください。",
    "That page isn't available in Browse.": "そのページは閲覧では開けません。",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "その MOD パックは大きすぎます。上限は合計 1 GB、20,000 ファイル、1 ファイルあたり 256 MB です。",
@@ -35261,7 +35261,7 @@ index c7e2a57..cd3a5a0 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows がロックされているため、Anti-AFK はキーを押せません。ゲーム中のクライアントは 20 分後に放置で切断されます。ゲームに残すには PC のロックを解除してください。",
    "Line {n}": "{n} 行目",
    "0 clients running.": "実行中のクライアントは 0 個です。",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "{minutes} 分後に断念しました: {why}",
    "its old client didn't close": "古いクライアントが閉じませんでした",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "ゲーム名で探すには「ゲームを探す」を使ってください。プレイヤーに参加するにはユーザー名の前に @ を付けてください。",
@@ -35272,7 +35272,7 @@ index c7e2a57..cd3a5a0 100644
    "{version} — no mod files matched this Roblox version": "{version} — この Roblox バージョンに一致する Mod ファイルがありません",
    "Locked": "ロック中",
    "Every account of \"{name}\" is already running.": "「{name}」のアカウントはすべてすでに起動しています。",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version}（{n} 件のファイルがこの Roblox バージョンに一致しませんでした）"
    },
@@ -35293,7 +35293,7 @@ index c7e2a57..cd3a5a0 100644
    "There's no automatic backup in that folder yet.": "そのフォルダーにはまだ自動バックアップがありません。",
    "Close Browse and the Roblox sign-in window first.": "先に閲覧と Roblox のサインインウィンドウを閉じてください。",
    "Roblox banned this account until {date}": "Roblox がこのアカウントを {date} まで BAN しました",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox がクライアントを不審と判定しました。自動再参加は長めに待ってから参加し直します。Roblox クライアントを変更するツールはすべて閉じてください。",
    "The server closed. Auto-rejoin joins the game on another server.": "サーバーが閉じました。自動再参加が別のサーバーでゲームに参加します。",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox がメンテナンスのためサーバーを終了しました。自動再参加が別のサーバーでゲームに参加します。",
@@ -35302,7 +35302,7 @@ index c7e2a57..cd3a5a0 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox がアップデートを公開しました。自動再参加はインストールを待ってから参加し直します。",
    "The player left the game, so auto-rejoin leaves it.": "プレイヤーがゲームから退出したため、自動再参加はそのままにします。",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "このサーバーはこのアカウントを入れません（プライベートサーバーや年齢制限など）。代わりにゲームの公開サーバーに参加してください。",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "PC は {minutes} 分間スリープしていました。{n} 個のクライアントのうち {relaunching} 個を再起動しています。"
    },
@@ -35316,7 +35316,7 @@ index c7e2a57..cd3a5a0 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox を {version} に更新しました。起動し直したクライアント: {total} 中 {started}。",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} は別のクライアントの起動時にクライアントを閉じました。このビルドではマルチインスタンスが動作しない可能性があります。",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox を更新できませんでした。起動し直したクライアント: {total} 中 {started}。",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "パフォーマンス オプションを開けませんでした。Win+R を押して SystemPropertiesPerformance を実行し、詳細設定 › 仮想メモリ › 変更 を開いてください。",
    "Type 2 to 50 characters to search for a game.": "ゲームを検索するには 2〜50 文字で入力してください。",
    "Pick a time 1 minute to 7 days from now.": "今から1分後〜7日後の時刻を選んでください。",
@@ -35344,7 +35344,7 @@ index c7e2a57..cd3a5a0 100644
    "Wait for the launches to finish first.": "先に起動が終わるまで待ってください。",
    "Find my limit could not start.": "上限を探すを開始できませんでした。",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "先にチューナーに MAIN のふだんの状態を覚えさせてください。約 20 秒です。",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "上限を探すが完了しました。MAIN が滑らかなまま動いたサブ垢: {n}。",
    "{agent} used {action}": "{agent} が {action} を使いました",
    "Your QA sign-in ended. Sign in again.": "QAのサインインが切れました。もう一度サインインしてください。",
@@ -35372,7 +35372,7 @@ index c7e2a57..cd3a5a0 100644
    "The benchmark was stopped.": "ベンチマークを停止しました。",
    "Too many benchmarks from this network in the last hour. Try again later.": "過去 1 時間にこのネットワークからのベンチマークが多すぎます。後でもう一度試してください。",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "ベンチマークサービスに接続できません。アップロードせずに実行するか、後でもう一度試してください。",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "リレーの URL が無効です。",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "リレーの URL は wss:// を使ってください（ローカルでのテストには ws://localhost）。",
    "A custom relay's URL must end in /ws/remote.": "自分のリレーの URL は /ws/remote で終わる必要があります。",
@@ -35387,7 +35387,7 @@ index c7e2a57..cd3a5a0 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober がインストールされていません。Flathub (org.vinegarhq.Sober) からインストールし、一度開いてからもう一度お試しください。",
    "Open Sober once so it can download Roblox, then launch again.": "Sober を一度開いて Roblox をダウンロードさせてから、もう一度起動してください。",
    "This account's last Sober window is still open. Close it, then launch again.": "このアカウントの前回の Sober ウィンドウがまだ開いています。閉じてからもう一度起動してください。",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober は、ウィンドウごとに専用のネットワークがない限り、同時に 1 つしか起動できません。この PC では専用のネットワークを用意できません。パッケージマネージャーで {package} をインストールしてから、もう一度起動してください。",
    "FFlags weren't applied: {why}": "FFlags は適用されませんでした: {why}",
    "Sober's config.json is damaged.": "Sober の config.json が破損しています。",
@@ -35402,7 +35402,7 @@ index c7e2a57..cd3a5a0 100644
    "This key has no active Remote Plus subscription.": "このキーには有効な Remote Plus サブスクリプションがありません。",
    "This key is already in use on as many PCs as it allows.": "このキーは、使える台数の上限まですでに使われています。",
    "Too many tries. Wait a minute and try again.": "試行回数が多すぎます。1 分待ってから、もう一度お試しください。",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "この PC にはすでに {n} 件の起動が予約されています。先に 1 件キャンセルしてください。",
    "This favourite has no accounts. Select accounts first.": "このお気に入りにはアカウントがありません。先にアカウントを選択してください。",
    "Select the accounts to launch first.": "先に起動するアカウントを選択してください。",
@@ -35432,7 +35432,7 @@ index c7e2a57..cd3a5a0 100644
    "Pick at least one favourite.": "お気に入りを 1 つ以上選択してください。",
    "Pick a time.": "時刻を選択してください。",
 diff --git a/src-tauri/locales/ko.json b/src-tauri/locales/ko.json
-index fc84bf3..414cd82 100644
+index fc84bf3..538fb6a 100644
 --- a/src-tauri/locales/ko.json
 +++ b/src-tauri/locales/ko.json
 @@ -1,15 +1,15 @@
@@ -35583,13 +35583,13 @@ index fc84bf3..414cd82 100644
    "A server page holds 10, 25, 50 or 100 servers.": "서버 페이지에는 서버 10, 25, 50, 100개가 들어가요.",
    "HTTP client unavailable: {why}": "HTTP 클라이언트를 사용할 수 없어요: {why}",
    "Roblox's answer was too large.": "Roblox 응답이 너무 커요.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "대기 중",
    "Playing {game}": "{game} 플레이 중",
    "Playing a Roblox game": "Roblox 게임 플레이 중",
 -  "Get RoALT": "RoALT 받기",
+-  "Join Discord": "Discord 참가",
 +  "Get EvilRoAlt": "EvilRoAlt 받기",
-   "Join Discord": "Discord 참가",
    "GitHub's answer couldn't be read.": "GitHub 응답을 읽을 수 없어요.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version}이(가) 나왔지만 서명된 설치 프로그램이 없어요. GitHub Releases에서 받으세요.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "다운로드한 RoALT 설치 프로그램을 실행하지 않았어요. 서명 확인에 실패했어요.",
@@ -35618,7 +35618,7 @@ index fc84bf3..414cd82 100644
    "Favourite names need 1 to 60 characters.": "즐겨찾기 이름은 1~60자여야 해요.",
    "Colour must look like #a1b2c3.": "색상은 #a1b2c3 형식이어야 해요.",
    "Alias can be at most {max} characters.": "별칭은 최대 {max}자까지 가능해요.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "\"{name}\" 그룹이 이미 있어요.",
    "Favourites": "즐겨찾기",
    "No favourites": "즐겨찾기 없음",
@@ -35639,7 +35639,7 @@ index fc84bf3..414cd82 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "\"{name}\"을(를) 시작하지 않았어요. 다른 클라이언트가 실행 중이고 다중 인스턴스가 꺼져 있어요.",
    "Could not encode the backup.": "백업을 인코딩할 수 없어요.",
    "Windows Hello is busy. Try again.": "Windows Hello가 사용 중이에요. 다시 시도하세요.",
-@@ -336,12 +336,12 @@
+@@ -336,12 +335,12 @@
    "Windows Hello couldn't verify you.": "Windows Hello가 본인을 확인하지 못했어요.",
    "Windows Hello failed: {why}": "Windows Hello 실패: {why}",
    "Use at least {min} characters for the master password.": "마스터 비밀번호는 최소 {min}자 이상으로 하세요.",
@@ -35655,7 +35655,7 @@ index fc84bf3..414cd82 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "클라이언트 {n}개 실행 중 · {ram} MB RAM{cpu}."
-@@ -352,14 +352,14 @@
+@@ -352,14 +351,14 @@
    "Gave up after {n} rejoins": {
      "other": "{n}번 재접속한 뒤 포기했어요"
    },
@@ -35674,7 +35674,7 @@ index fc84bf3..414cd82 100644
    },
    "No server had room for all {n} accounts": {
      "other": "계정 {n}개가 모두 들어갈 자리가 있는 서버가 없어요"
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "비밀번호는 1~256자여야 해요.",
    "That page isn't available in Browse.": "그 페이지는 둘러보기에서 열 수 없어요.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "모드팩이 너무 커요. 최대 1 GB, 파일 20,000개, 파일당 256 MB까지예요.",
@@ -35699,7 +35699,7 @@ index fc84bf3..414cd82 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows가 잠겨 있어서 잠수 방지가 키를 누를 수 없어요. 게임 중인 클라이언트는 20분 뒤 잠수로 연결이 끊겨요. 계속 접속해 두려면 PC 잠금을 해제하세요.",
    "Line {n}": "{n}번째 줄",
    "0 clients running.": "실행 중인 클라이언트 0개.",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "{minutes}분 후 포기함: {why}",
    "its old client didn't close": "이전 클라이언트가 닫히지 않았습니다",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "이름으로 게임을 찾으려면 게임 찾아보기를 사용하세요. 플레이어에 합류하려면 사용자 이름 앞에 @를 붙이세요.",
@@ -35710,7 +35710,7 @@ index fc84bf3..414cd82 100644
    "{version} — no mod files matched this Roblox version": "{version} — 이 Roblox 버전과 일치하는 모드 파일이 없습니다",
    "Locked": "잠김",
    "Every account of \"{name}\" is already running.": "\"{name}\"의 모든 계정이 이미 실행 중입니다.",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version} (파일 {n}개가 이 Roblox 버전과 일치하지 않음)"
    },
@@ -35731,7 +35731,7 @@ index fc84bf3..414cd82 100644
    "There's no automatic backup in that folder yet.": "그 폴더에는 아직 자동 백업이 없습니다.",
    "Close Browse and the Roblox sign-in window first.": "먼저 둘러보기와 Roblox 로그인 창을 닫으세요.",
    "Roblox banned this account until {date}": "Roblox가 이 계정을 {date}까지 정지했습니다",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox가 클라이언트를 의심스럽게 판단했습니다. 자동 재접속은 더 오래 기다린 뒤 다시 참가합니다. Roblox 클라이언트를 바꾸는 도구는 모두 닫으세요.",
    "The server closed. Auto-rejoin joins the game on another server.": "서버가 닫혔습니다. 자동 재접속이 다른 서버로 게임에 참가합니다.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox가 점검을 위해 서버를 종료했습니다. 자동 재접속이 다른 서버로 게임에 참가합니다.",
@@ -35740,7 +35740,7 @@ index fc84bf3..414cd82 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox 업데이트가 나왔습니다. 자동 재접속은 설치가 끝날 때까지 기다린 뒤 다시 참가합니다.",
    "The player left the game, so auto-rejoin leaves it.": "플레이어가 게임에서 나가서 자동 재접속이 그대로 둡니다.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "이 서버는 이 계정의 입장을 허용하지 않습니다(비공개 서버나 연령 제한 등). 대신 게임의 공개 서버에 참가하세요.",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "PC가 {minutes}분 동안 절전 상태였어요. 클라이언트 {n}개 중 {relaunching}개를 다시 실행하고 있어요."
    },
@@ -35754,7 +35754,7 @@ index fc84bf3..414cd82 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox를 {version}(으)로 업데이트했습니다. 다시 시작한 클라이언트: {total}개 중 {started}개.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version}이(가) 다른 클라이언트가 시작될 때 클라이언트를 닫았습니다. 이 빌드에서는 다중 인스턴스가 작동하지 않을 수 있습니다.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox를 업데이트할 수 없어요. 다시 시작한 클라이언트: {total}개 중 {started}개.",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "성능 옵션을 열 수 없습니다. Win+R을 누르고 SystemPropertiesPerformance를 실행한 뒤 고급 › 가상 메모리 › 변경으로 가세요.",
    "Type 2 to 50 characters to search for a game.": "게임을 검색하려면 2~50자를 입력하세요.",
    "Pick a time 1 minute to 7 days from now.": "지금부터 1분에서 7일 사이의 시간을 고르세요.",
@@ -35782,7 +35782,7 @@ index fc84bf3..414cd82 100644
    "Wait for the launches to finish first.": "먼저 실행이 끝날 때까지 기다려 주세요.",
    "Find my limit could not start.": "내 한계 찾기를 시작할 수 없어요.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "먼저 튜너가 MAIN의 평소 상태를 익히게 해 주세요. 약 20초 걸려요.",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "내 한계 찾기가 끝났어요. MAIN이 부드러운 채로 돌아간 부계정: {n}.",
    "{agent} used {action}": "{agent}이(가) {action}을(를) 사용했어요",
    "Your QA sign-in ended. Sign in again.": "QA 로그인이 만료되었습니다. 다시 로그인하세요.",
@@ -35810,7 +35810,7 @@ index fc84bf3..414cd82 100644
    "The benchmark was stopped.": "벤치마크를 중지했어요.",
    "Too many benchmarks from this network in the last hour. Try again later.": "최근 1시간 동안 이 네트워크에서 벤치마크가 너무 많았어요. 나중에 다시 시도하세요.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "벤치마크 서비스에 연결할 수 없어요. 업로드 없이 실행하거나 나중에 다시 시도하세요.",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "릴레이 URL이 올바르지 않습니다.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "릴레이 URL은 wss://를 써야 합니다(로컬 테스트는 ws://localhost).",
    "A custom relay's URL must end in /ws/remote.": "직접 운영하는 릴레이 URL은 /ws/remote로 끝나야 합니다.",
@@ -35825,7 +35825,7 @@ index fc84bf3..414cd82 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober가 설치되어 있지 않아요. Flathub(org.vinegarhq.Sober)에서 설치하고 한 번 연 다음 다시 시도하세요.",
    "Open Sober once so it can download Roblox, then launch again.": "Sober를 한 번 열어 Roblox를 다운로드하게 한 다음 다시 실행하세요.",
    "This account's last Sober window is still open. Close it, then launch again.": "이 계정의 이전 Sober 창이 아직 열려 있어요. 닫은 다음 다시 실행하세요.",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober는 창마다 자체 네트워크가 없으면 한 번에 창 하나만 실행할 수 있는데, 이 PC에서는 네트워크를 따로 줄 수 없어요. 패키지 관리자로 {package}을(를) 설치한 다음 다시 실행하세요.",
    "FFlags weren't applied: {why}": "FFlags가 적용되지 않았어요: {why}",
    "Sober's config.json is damaged.": "Sober의 config.json이 손상되었어요.",
@@ -35840,7 +35840,7 @@ index fc84bf3..414cd82 100644
    "This key has no active Remote Plus subscription.": "이 키에는 활성 Remote Plus 구독이 없습니다.",
    "This key is already in use on as many PCs as it allows.": "이 키는 이미 허용된 PC 수만큼 사용 중입니다.",
    "Too many tries. Wait a minute and try again.": "시도 횟수가 너무 많습니다. 1분 뒤에 다시 시도하세요.",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "이 PC에는 이미 예약된 실행이 {n}개 있어요. 먼저 하나를 취소하세요.",
    "This favourite has no accounts. Select accounts first.": "이 즐겨찾기에는 계정이 없어요. 먼저 계정을 선택하세요.",
    "Select the accounts to launch first.": "먼저 실행할 계정을 선택하세요.",
@@ -35870,7 +35870,7 @@ index fc84bf3..414cd82 100644
    "Pick at least one favourite.": "즐겨찾기를 하나 이상 고르세요.",
    "Pick a time.": "시간을 고르세요.",
 diff --git a/src-tauri/locales/pl.json b/src-tauri/locales/pl.json
-index 73e8c02..fe4fde1 100644
+index 73e8c02..f36cebd 100644
 --- a/src-tauri/locales/pl.json
 +++ b/src-tauri/locales/pl.json
 @@ -3,10 +3,10 @@
@@ -35998,13 +35998,13 @@ index 73e8c02..fe4fde1 100644
    "{why} Meanwhile the vault locked.": "{why} W międzyczasie sejf się zablokował.",
    "A server page holds 10, 25, 50 or 100 servers.": "Strona serwerów mieści 10, 25, 50 lub 100 serwerów.",
    "HTTP client unavailable: {why}": "Klient HTTP niedostępny: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Bezczynny",
    "Playing {game}": "Gra w {game}",
    "Playing a Roblox game": "Gra w grę Roblox",
 -  "Get RoALT": "Pobierz RoALT",
+-  "Join Discord": "Dołącz do Discorda",
 +  "Get EvilRoAlt": "Pobierz EvilRoAlt",
-   "Join Discord": "Dołącz do Discorda",
    "GitHub's answer couldn't be read.": "Nie udało się odczytać odpowiedzi GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Wyszedł RoALT {version}, ale bez podpisanego instalatora. Pobierz go z GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Pobrany instalator RoALT nie został uruchomiony: jego podpis nie przeszedł weryfikacji.",
@@ -36033,7 +36033,7 @@ index 73e8c02..fe4fde1 100644
    "Favourite names need 1 to 60 characters.": "Nazwa ulubionego musi mieć od 1 do 60 znaków.",
    "Colour must look like #a1b2c3.": "Kolor musi mieć postać #a1b2c3.",
    "Alias can be at most {max} characters.": "Alias może mieć maksymalnie {max} znaków.",
-@@ -303,33 +303,33 @@
+@@ -303,33 +302,33 @@
    "A group called \"{name}\" already exists.": "Grupa o nazwie „{name}” już istnieje.",
    "Favourites": "Ulubione",
    "No favourites": "Brak ulubionych",
@@ -36078,7 +36078,7 @@ index 73e8c02..fe4fde1 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "Działa {n} klient · {ram} MB RAM{cpu}.",
-@@ -346,20 +346,20 @@
+@@ -346,20 +345,20 @@
      "few": "Poddano się po {n} ponownych dołączeniach",
      "many": "Poddano się po {n} ponownych dołączeniach"
    },
@@ -36107,7 +36107,7 @@ index 73e8c02..fe4fde1 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Żaden serwer nie miał miejsca dla {n} konta",
-@@ -389,12 +389,12 @@
+@@ -389,12 +388,12 @@
    "Gave up after {minutes} minutes of trying": "Poddano się po {minutes} min prób",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name}: nie udało się ponownie dołączyć po {minutes} min prób: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name}: nie udało się uruchomić ponownie po {minutes} min prób: {why}",
@@ -36122,7 +36122,7 @@ index 73e8c02..fe4fde1 100644
    "Make friends takes up to {max} accounts at a time.": "Zaprzyjaźnianie obejmuje naraz najwyżej {max} kont.",
    "Pick Fit or Tiny to see where the windows go.": "Wybierz Dopasuj albo Mini, żeby zobaczyć, gdzie trafią okna.",
    "Pick accounts to see where their windows go.": "Wybierz konta, żeby zobaczyć, gdzie trafią ich okna.",
-@@ -410,19 +410,19 @@
+@@ -410,19 +409,19 @@
    "The password must be 1 to 256 characters.": "Hasło musi mieć od 1 do 256 znaków.",
    "That page isn't available in Browse.": "Ta strona nie jest dostępna w Przeglądaniu.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Ten modpack jest za duży: maksymalnie 1 GB, 20 000 plików i 256 MB na plik.",
@@ -36147,7 +36147,7 @@ index 73e8c02..fe4fde1 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows jest zablokowany, więc Anty-AFK nie może naciskać klawiszy: klienty w grze zostaną rozłączone za bezczynność po 20 minutach. Odblokuj komputer, aby zostały w grze.",
    "Line {n}": "Wiersz {n}",
    "0 clients running.": "0 uruchomionych klientów.",
-@@ -434,8 +434,8 @@
+@@ -434,8 +433,8 @@
    "gave up after {minutes} minutes: {why}": "poddano się po {minutes} min: {why}",
    "its old client didn't close": "stary klient się nie zamknął",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Aby wyszukać grę po nazwie, użyj Przeglądaj gry. Aby dołączyć do gracza, wpisz @ przed jego nazwą użytkownika.",
@@ -36158,7 +36158,7 @@ index 73e8c02..fe4fde1 100644
    "{version} — no mod files matched this Roblox version": "{version} — żaden plik moda nie pasuje do tej wersji Robloxa",
    "Locked": "Zablokowany",
    "Every account of \"{name}\" is already running.": "Wszystkie konta z „{name}” są już uruchomione.",
-@@ -445,16 +445,16 @@
+@@ -445,16 +444,16 @@
      "one": "{version} ({n} plik nie pasował do tej wersji Robloxa)",
      "few": "{version} ({n} pliki nie pasowały do tej wersji Robloxa)"
    },
@@ -36179,7 +36179,7 @@ index 73e8c02..fe4fde1 100644
    "There's no automatic backup in that folder yet.": "W tym folderze nie ma jeszcze automatycznej kopii.",
    "Close Browse and the Roblox sign-in window first.": "Najpierw zamknij Przeglądanie i okno logowania Roblox.",
    "Roblox banned this account until {date}": "Roblox zbanował to konto do {date}",
-@@ -483,7 +483,7 @@
+@@ -483,7 +482,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox oznaczył klienta. Automatyczne ponowne dołączanie czeka dłużej przed ponownym dołączeniem. Zamknij każde narzędzie, które zmienia klienta Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "Serwer został zamknięty. Automatyczne ponowne dołączanie dołącza do gry na innym serwerze.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox wyłączył serwer z powodu konserwacji. Automatyczne ponowne dołączanie dołącza do gry na innym serwerze.",
@@ -36188,7 +36188,7 @@ index 73e8c02..fe4fde1 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox wydał aktualizację. Automatyczne ponowne dołączanie czeka na jej instalację, a potem dołącza ponownie.",
    "The player left the game, so auto-rejoin leaves it.": "Gracz opuścił grę, więc automatyczne ponowne dołączanie ją pomija.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Ten serwer nie wpuszcza tego konta, np. serwer prywatny lub limit wieku. Zamiast tego dołącz do publicznych serwerów gry.",
-@@ -497,11 +497,11 @@
+@@ -497,11 +496,11 @@
      "few": "Komputer spał {minutes} min. Ponownie uruchamiane: {relaunching} z {n} klientów.",
      "many": "Komputer spał {minutes} min. Ponownie uruchamiane: {relaunching} z {n} klientów."
    },
@@ -36202,7 +36202,7 @@ index 73e8c02..fe4fde1 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox zaktualizowany do {version}. Ponownie uruchomione klienty: {started} z {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} zamknął klienta, gdy uruchomił się inny: wiele instancji może nie działać w tej wersji.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Nie udało się zaktualizować Roblox. Ponownie uruchomione klienty: {started} z {total}.",
-@@ -536,23 +536,23 @@
+@@ -536,23 +535,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Nie udało się otworzyć Opcji wydajności. Naciśnij Win+R, uruchom SystemPropertiesPerformance, potem Zaawansowane › Pamięć wirtualna › Zmień.",
    "Type 2 to 50 characters to search for a game.": "Wpisz od 2 do 50 znaków, aby wyszukać grę.",
    "Pick a time 1 minute to 7 days from now.": "Wybierz czas od 1 minuty do 7 dni od teraz.",
@@ -36230,7 +36230,7 @@ index 73e8c02..fe4fde1 100644
    "Wait for the launches to finish first.": "Najpierw poczekaj, aż uruchamianie się skończy.",
    "Find my limit could not start.": "Nie udało się uruchomić Znajdź mój limit.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Najpierw pozwól Tunerowi poznać, co jest typowe dla MAIN, około 20 sekund.",
-@@ -576,20 +576,20 @@
+@@ -576,20 +575,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Znajdź mój limit skończył. Alty, które działały przy płynnym MAIN: {n}.",
    "{agent} used {action}": "{agent} użył {action}",
    "Your QA sign-in ended. Sign in again.": "Twoje logowanie QA wygasło. Zaloguj się ponownie.",
@@ -36258,7 +36258,7 @@ index 73e8c02..fe4fde1 100644
    "The benchmark was stopped.": "Benchmark został zatrzymany.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Za dużo benchmarków z tej sieci w ciągu ostatniej godziny. Spróbuj ponownie później.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Nie można połączyć się z usługą benchmarku. Uruchom bez wysyłania albo spróbuj ponownie później.",
-@@ -604,10 +604,10 @@
+@@ -604,10 +603,10 @@
    "Invalid relay URL.": "Nieprawidłowy adres przekaźnika.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Adres przekaźnika musi używać wss:// (albo ws://localhost do testów lokalnych).",
    "A custom relay's URL must end in /ws/remote.": "Adres własnego przekaźnika musi kończyć się na /ws/remote.",
@@ -36273,7 +36273,7 @@ index 73e8c02..fe4fde1 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober nie jest zainstalowany. Zainstaluj go z Flathub (org.vinegarhq.Sober), otwórz raz i spróbuj ponownie.",
    "Open Sober once so it can download Roblox, then launch again.": "Otwórz Sober raz, aby pobrał Roblox, a potem uruchom ponownie.",
    "This account's last Sober window is still open. Close it, then launch again.": "Ostatnie okno Sober tego konta jest wciąż otwarte. Zamknij je i uruchom ponownie.",
-@@ -616,10 +616,10 @@
+@@ -616,10 +615,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober pozwala na jedno okno naraz, chyba że każde ma własną sieć, a ten komputer nie może mu jej dać. Zainstaluj {package} menedżerem pakietów i uruchom ponownie.",
    "FFlags weren't applied: {why}": "Nie zastosowano FFlags: {why}",
    "Sober's config.json is damaged.": "Plik config.json Sobera jest uszkodzony.",
@@ -36288,7 +36288,7 @@ index 73e8c02..fe4fde1 100644
    "This key has no active Remote Plus subscription.": "Ten klucz nie ma aktywnej subskrypcji Remote Plus.",
    "This key is already in use on as many PCs as it allows.": "Ten klucz jest już używany na tylu komputerach, na ilu może być.",
    "Too many tries. Wait a minute and try again.": "Za dużo prób. Poczekaj minutę i spróbuj ponownie.",
-@@ -633,22 +633,22 @@
+@@ -633,22 +632,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Ten komputer ma już {n} zaplanowanych uruchomień. Najpierw anuluj jedno.",
    "This favourite has no accounts. Select accounts first.": "Ta ulubiona pozycja nie ma kont. Najpierw wybierz konta.",
    "Select the accounts to launch first.": "Najpierw wybierz konta do uruchomienia.",
@@ -36318,7 +36318,7 @@ index 73e8c02..fe4fde1 100644
    "Pick at least one favourite.": "Wybierz co najmniej jedno ulubione.",
    "Pick a time.": "Wybierz godzinę.",
 diff --git a/src-tauri/locales/pt.json b/src-tauri/locales/pt.json
-index 00cbc7d..13a840d 100644
+index 00cbc7d..24fba7c 100644
 --- a/src-tauri/locales/pt.json
 +++ b/src-tauri/locales/pt.json
 @@ -1,15 +1,15 @@
@@ -36469,13 +36469,13 @@ index 00cbc7d..13a840d 100644
    "A server page holds 10, 25, 50 or 100 servers.": "Uma página de servidores tem 10, 25, 50 ou 100 servidores.",
    "HTTP client unavailable: {why}": "Cliente HTTP indisponível: {why}",
    "Roblox's answer was too large.": "A resposta do Roblox foi grande demais.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "Parado",
    "Playing {game}": "Jogando {game}",
    "Playing a Roblox game": "Jogando um jogo do Roblox",
 -  "Get RoALT": "Baixar RoALT",
+-  "Join Discord": "Entrar no Discord",
 +  "Get EvilRoAlt": "Baixar EvilRoAlt",
-   "Join Discord": "Entrar no Discord",
    "GitHub's answer couldn't be read.": "Não foi possível ler a resposta do GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "O RoALT {version} saiu, mas sem um instalador assinado. Baixe no GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "O instalador baixado do RoALT não foi executado: a assinatura não foi validada.",
@@ -36504,7 +36504,7 @@ index 00cbc7d..13a840d 100644
    "Favourite names need 1 to 60 characters.": "Nomes de favoritos precisam ter de 1 a 60 caracteres.",
    "Colour must look like #a1b2c3.": "A cor precisa ter o formato #a1b2c3.",
    "Alias can be at most {max} characters.": "O apelido pode ter no máximo {max} caracteres.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "Já existe um grupo chamado \"{name}\".",
    "Favourites": "Favoritos",
    "No favourites": "Nenhum favorito",
@@ -36525,7 +36525,7 @@ index 00cbc7d..13a840d 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "\"{name}\" não foi iniciado: outro cliente está rodando e as múltiplas instâncias estão desligadas.",
    "Could not encode the backup.": "Não foi possível codificar o backup.",
    "Windows Hello is busy. Try again.": "O Windows Hello está ocupado. Tente de novo.",
-@@ -336,13 +336,13 @@
+@@ -336,13 +335,13 @@
    "Windows Hello couldn't verify you.": "O Windows Hello não conseguiu verificar você.",
    "Windows Hello failed: {why}": "O Windows Hello falhou: {why}",
    "Use at least {min} characters for the master password.": "Use pelo menos {min} caracteres na senha mestra.",
@@ -36543,7 +36543,7 @@ index 00cbc7d..13a840d 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} cliente rodando · {ram} MB de RAM{cpu}.",
-@@ -356,17 +356,17 @@
+@@ -356,17 +355,17 @@
      "one": "Desistiu após {n} reentrada",
      "other": "Desistiu após {n} reentradas"
    },
@@ -36567,7 +36567,7 @@ index 00cbc7d..13a840d 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Nenhum servidor tinha vaga para {n} conta",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "A senha deve ter de 1 a 256 caracteres.",
    "That page isn't available in Browse.": "Essa página não está disponível em Navegar.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Esse modpack é grande demais: no máximo 1 GB, 20.000 arquivos e 256 MB por arquivo.",
@@ -36592,7 +36592,7 @@ index 00cbc7d..13a840d 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "O Windows está bloqueado, então o Anti-AFK não consegue apertar teclas: clientes em um jogo serão desconectados por inatividade após 20 minutos. Desbloqueie o PC para mantê-los no jogo.",
    "Line {n}": "Linha {n}",
    "0 clients running.": "0 clientes em execução.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "desistiu após {minutes} minutos: {why}",
    "its old client didn't close": "o cliente antigo não fechou",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Para procurar um jogo pelo nome, use Explorar jogos. Para entrar com um jogador, coloque @ antes do nome de usuário.",
@@ -36603,7 +36603,7 @@ index 00cbc7d..13a840d 100644
    "{version} — no mod files matched this Roblox version": "{version} — nenhum arquivo de mod correspondeu a esta versão do Roblox",
    "Locked": "Bloqueado",
    "Every account of \"{name}\" is already running.": "Todas as contas de \"{name}\" já estão em execução.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "one": "{version} ({n} arquivo não correspondeu a esta versão do Roblox)",
      "other": "{version} ({n} arquivos não corresponderam a esta versão do Roblox)"
    },
@@ -36624,7 +36624,7 @@ index 00cbc7d..13a840d 100644
    "There's no automatic backup in that folder yet.": "Ainda não há backup automático nessa pasta.",
    "Close Browse and the Roblox sign-in window first.": "Feche primeiro Navegar e a janela de login do Roblox.",
    "Roblox banned this account until {date}": "O Roblox baniu esta conta até {date}",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "O Roblox sinalizou o cliente. A reentrada automática espera mais antes de entrar de novo. Feche qualquer ferramenta que altere o cliente do Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "O servidor fechou. A reentrada automática entra no jogo em outro servidor.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "O Roblox encerrou o servidor para manutenção. A reentrada automática entra no jogo em outro servidor.",
@@ -36633,7 +36633,7 @@ index 00cbc7d..13a840d 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "O Roblox lançou uma atualização. A reentrada automática espera ela ser instalada e depois entra de novo.",
    "The player left the game, so auto-rejoin leaves it.": "O jogador saiu do jogo, então a reentrada automática o deixa de lado.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Este servidor não deixa esta conta entrar, por exemplo um servidor privado ou um limite de idade. Entre nos servidores públicos do jogo no lugar.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "O PC ficou suspenso por {minutes} min. {relaunching} de {n} cliente está sendo relançado.",
      "other": "O PC ficou suspenso por {minutes} min. {relaunching} de {n} clientes estão sendo relançados."
    },
@@ -36647,7 +36647,7 @@ index 00cbc7d..13a840d 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox atualizado para {version}. Clientes abertos de novo: {started} de {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "O Roblox {version} fechou um cliente quando outro foi iniciado: as múltiplas instâncias podem não funcionar nesta versão.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Não foi possível atualizar o Roblox. Clientes abertos de novo: {started} de {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Não foi possível abrir as Opções de Desempenho. Pressione Win+R, execute SystemPropertiesPerformance e depois Avançado › Memória virtual › Alterar.",
    "Type 2 to 50 characters to search for a game.": "Digite de 2 a 50 caracteres para buscar um jogo.",
    "Pick a time 1 minute to 7 days from now.": "Escolha um horário entre 1 minuto e 7 dias a partir de agora.",
@@ -36675,7 +36675,7 @@ index 00cbc7d..13a840d 100644
    "Wait for the launches to finish first.": "Espere os lançamentos terminarem primeiro.",
    "Find my limit could not start.": "Não foi possível iniciar Encontrar meu limite.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Deixe o Ajustador aprender primeiro o que é normal para o MAIN, cerca de 20 segundos.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Encontrar meu limite terminou. Alts que rodaram com o MAIN fluido: {n}.",
    "{agent} used {action}": "{agent} usou {action}",
    "Your QA sign-in ended. Sign in again.": "Seu login de QA expirou. Entre novamente.",
@@ -36703,7 +36703,7 @@ index 00cbc7d..13a840d 100644
    "The benchmark was stopped.": "O benchmark foi interrompido.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Benchmarks demais desta rede na última hora. Tente de novo mais tarde.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Não foi possível acessar o serviço de benchmark. Execute sem enviar ou tente de novo mais tarde.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "URL de relay inválida.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "A URL do relay precisa usar wss:// (ou ws://localhost para testes locais).",
    "A custom relay's URL must end in /ws/remote.": "A URL de um relay próprio precisa terminar em /ws/remote.",
@@ -36718,7 +36718,7 @@ index 00cbc7d..13a840d 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "O Sober não está instalado. Instale pelo Flathub (org.vinegarhq.Sober), abra uma vez e tente de novo.",
    "Open Sober once so it can download Roblox, then launch again.": "Abra o Sober uma vez para ele baixar o Roblox e inicie de novo.",
    "This account's last Sober window is still open. Close it, then launch again.": "A última janela do Sober desta conta ainda está aberta. Feche-a e inicie de novo.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "O Sober só permite uma janela por vez, a menos que cada uma tenha a própria rede, e este PC não consegue fornecer uma. Instale {package} com seu gerenciador de pacotes e inicie de novo.",
    "FFlags weren't applied: {why}": "Os FFlags não foram aplicados: {why}",
    "Sober's config.json is damaged.": "O config.json do Sober está danificado.",
@@ -36733,7 +36733,7 @@ index 00cbc7d..13a840d 100644
    "This key has no active Remote Plus subscription.": "Esta chave não tem uma assinatura ativa do Remote Plus.",
    "This key is already in use on as many PCs as it allows.": "Esta chave já está em uso em todos os PCs que ela permite.",
    "Too many tries. Wait a minute and try again.": "Tentativas demais. Espere um minuto e tente de novo.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Este PC já tem {n} lançamentos agendados. Cancele um primeiro.",
    "This favourite has no accounts. Select accounts first.": "Esta favorita não tem contas. Selecione as contas primeiro.",
    "Select the accounts to launch first.": "Selecione primeiro as contas que quer lançar.",
@@ -36763,7 +36763,7 @@ index 00cbc7d..13a840d 100644
    "Pick at least one favourite.": "Escolha pelo menos um favorito.",
    "Pick a time.": "Escolha um horário.",
 diff --git a/src-tauri/locales/ru.json b/src-tauri/locales/ru.json
-index 3e4983e..99fc985 100644
+index 3e4983e..6490026 100644
 --- a/src-tauri/locales/ru.json
 +++ b/src-tauri/locales/ru.json
 @@ -3,10 +3,10 @@
@@ -36891,13 +36891,13 @@ index 3e4983e..99fc985 100644
    "{why} Meanwhile the vault locked.": "{why} Тем временем хранилище заблокировано.",
    "A server page holds 10, 25, 50 or 100 servers.": "Страница серверов вмещает 10, 25, 50 или 100 серверов.",
    "HTTP client unavailable: {why}": "HTTP-клиент недоступен: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Бездействует",
    "Playing {game}": "Играет в {game}",
    "Playing a Roblox game": "Играет в игру Roblox",
 -  "Get RoALT": "Скачать RoALT",
+-  "Join Discord": "Зайти в Discord",
 +  "Get EvilRoAlt": "Скачать EvilRoAlt",
-   "Join Discord": "Зайти в Discord",
    "GitHub's answer couldn't be read.": "Не удалось прочитать ответ GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Вышел RoALT {version}, но без подписанного установщика. Скачайте его с GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Загруженный установщик RoALT не запущен: его подпись не прошла проверку.",
@@ -36926,7 +36926,7 @@ index 3e4983e..99fc985 100644
    "Favourite names need 1 to 60 characters.": "Название избранного — от 1 до 60 символов.",
    "Colour must look like #a1b2c3.": "Цвет должен быть вида #a1b2c3.",
    "Alias can be at most {max} characters.": "Псевдоним — не больше {max} символов.",
-@@ -303,33 +303,33 @@
+@@ -303,33 +302,33 @@
    "A group called \"{name}\" already exists.": "Группа \"{name}\" уже существует.",
    "Favourites": "Избранное",
    "No favourites": "Нет избранного",
@@ -36971,7 +36971,7 @@ index 3e4983e..99fc985 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "Запущен {n} клиент · {ram} MB RAM{cpu}.",
-@@ -346,20 +346,20 @@
+@@ -346,20 +345,20 @@
      "few": "Сдался после {n} перезаходов",
      "many": "Сдался после {n} перезаходов"
    },
@@ -37000,7 +37000,7 @@ index 3e4983e..99fc985 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Ни на одном сервере не было места для всех {n} аккаунта",
-@@ -389,12 +389,12 @@
+@@ -389,12 +388,12 @@
    "Gave up after {minutes} minutes of trying": "Сдался после {minutes} мин. попыток",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name}: перезаход не удался после {minutes} мин. попыток: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name}: перезапуск не удался после {minutes} мин. попыток: {why}",
@@ -37015,7 +37015,7 @@ index 3e4983e..99fc985 100644
    "Make friends takes up to {max} accounts at a time.": "«Подружить» берёт не больше {max} аккаунтов за раз.",
    "Pick Fit or Tiny to see where the windows go.": "Выберите «По размеру» или «Мини», чтобы увидеть, куда встанут окна.",
    "Pick accounts to see where their windows go.": "Выберите аккаунты, чтобы увидеть, куда встанут их окна.",
-@@ -410,19 +410,19 @@
+@@ -410,19 +409,19 @@
    "The password must be 1 to 256 characters.": "Пароль должен быть от 1 до 256 символов.",
    "That page isn't available in Browse.": "Эта страница недоступна в «Обзоре».",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Этот модпак слишком большой: максимум 1 GB, 20 000 файлов и 256 MB на файл.",
@@ -37040,7 +37040,7 @@ index 3e4983e..99fc985 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows заблокирована, поэтому Анти-AFK не может нажимать клавиши: клиенты в игре будут отключены за бездействие через 20 минут. Разблокируйте ПК, чтобы они остались в игре.",
    "Line {n}": "Строка {n}",
    "0 clients running.": "Запущено 0 клиентов.",
-@@ -434,8 +434,8 @@
+@@ -434,8 +433,8 @@
    "gave up after {minutes} minutes: {why}": "отказ через {minutes} мин: {why}",
    "its old client didn't close": "старый клиент не закрылся",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Чтобы найти игру по названию, откройте «Обзор игр». Чтобы присоединиться к игроку, поставьте @ перед его именем.",
@@ -37051,7 +37051,7 @@ index 3e4983e..99fc985 100644
    "{version} — no mod files matched this Roblox version": "{version} — ни один файл мода не подошёл к этой версии Roblox",
    "Locked": "Заблокировано",
    "Every account of \"{name}\" is already running.": "Все аккаунты из «{name}» уже запущены.",
-@@ -445,16 +445,16 @@
+@@ -445,16 +444,16 @@
      "one": "{version} ({n} файл не подошёл к этой версии Roblox)",
      "few": "{version} ({n} файла не подошли к этой версии Roblox)"
    },
@@ -37072,7 +37072,7 @@ index 3e4983e..99fc985 100644
    "There's no automatic backup in that folder yet.": "В этой папке пока нет автоматической копии.",
    "Close Browse and the Roblox sign-in window first.": "Сначала закройте «Обзор» и окно входа в Roblox.",
    "Roblox banned this account until {date}": "Roblox забанил этот аккаунт до {date}",
-@@ -483,7 +483,7 @@
+@@ -483,7 +482,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox пометил клиент. Автоперезаход ждёт дольше, прежде чем зайти снова. Закрой любые программы, которые меняют клиент Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "Сервер закрылся. Автоперезаход зайдёт в игру на другой сервер.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox выключил сервер на техобслуживание. Автоперезаход зайдёт в игру на другой сервер.",
@@ -37081,7 +37081,7 @@ index 3e4983e..99fc985 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Вышло обновление Roblox. Автоперезаход ждёт его установки, а потом заходит снова.",
    "The player left the game, so auto-rejoin leaves it.": "Игрок вышел из игры, поэтому автоперезаход его не трогает.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Этот сервер не пускает аккаунт, например приватный сервер или возрастное ограничение. Вместо этого зайдите на публичные серверы игры.",
-@@ -497,11 +497,11 @@
+@@ -497,11 +496,11 @@
      "few": "ПК спал {minutes} мин. Перезапускается {relaunching} из {n} клиентов.",
      "many": "ПК спал {minutes} мин. Перезапускается {relaunching} из {n} клиентов."
    },
@@ -37095,7 +37095,7 @@ index 3e4983e..99fc985 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox обновлён до {version}. Снова запущено клиентов: {started} из {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} закрыл клиент, когда запустился другой: мультиклиент может не работать в этой сборке.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Не удалось обновить Roblox. Снова запущено клиентов: {started} из {total}.",
-@@ -536,23 +536,23 @@
+@@ -536,23 +535,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Не удалось открыть «Параметры быстродействия». Нажмите Win+R, запустите SystemPropertiesPerformance, затем Дополнительно › Виртуальная память › Изменить.",
    "Type 2 to 50 characters to search for a game.": "Введите от 2 до 50 символов, чтобы найти игру.",
    "Pick a time 1 minute to 7 days from now.": "Выбери время от 1 минуты до 7 дней от текущего момента.",
@@ -37123,7 +37123,7 @@ index 3e4983e..99fc985 100644
    "Wait for the launches to finish first.": "Сначала дождись окончания запусков.",
    "Find my limit could not start.": "Не удалось запустить «Найти мой предел».",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Сначала дай Тюнеру узнать, что обычно для MAIN, около 20 секунд.",
-@@ -576,20 +576,20 @@
+@@ -576,20 +575,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "«Найти мой предел» закончил. Альтов, работавших при плавном MAIN: {n}.",
    "{agent} used {action}": "{agent} использовал {action}",
    "Your QA sign-in ended. Sign in again.": "Твой вход в QA истёк. Войди снова.",
@@ -37151,7 +37151,7 @@ index 3e4983e..99fc985 100644
    "The benchmark was stopped.": "Бенчмарк остановлен.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Слишком много бенчмарков из этой сети за последний час. Повторите позже.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Сервис бенчмарка недоступен. Запустите без загрузки или повторите позже.",
-@@ -604,10 +604,10 @@
+@@ -604,10 +603,10 @@
    "Invalid relay URL.": "Неверный адрес ретранслятора.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Адрес ретранслятора должен начинаться с wss:// (или ws://localhost для локальной проверки).",
    "A custom relay's URL must end in /ws/remote.": "Адрес своего ретранслятора должен заканчиваться на /ws/remote.",
@@ -37166,7 +37166,7 @@ index 3e4983e..99fc985 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober не установлен. Установите его с Flathub (org.vinegarhq.Sober), откройте один раз и попробуйте снова.",
    "Open Sober once so it can download Roblox, then launch again.": "Откройте Sober один раз, чтобы он скачал Roblox, затем запустите снова.",
    "This account's last Sober window is still open. Close it, then launch again.": "Прошлое окно Sober этого аккаунта ещё открыто. Закройте его и запустите снова.",
-@@ -616,10 +616,10 @@
+@@ -616,10 +615,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober разрешает только одно окно за раз, если у каждого нет своей сети, а этот компьютер не может её дать. Установите {package} через менеджер пакетов и запустите снова.",
    "FFlags weren't applied: {why}": "FFlags не применены: {why}",
    "Sober's config.json is damaged.": "Файл config.json от Sober повреждён.",
@@ -37181,7 +37181,7 @@ index 3e4983e..99fc985 100644
    "This key has no active Remote Plus subscription.": "У этого ключа нет активной подписки Remote Plus.",
    "This key is already in use on as many PCs as it allows.": "Этот ключ уже используется на максимальном числе ПК.",
    "Too many tries. Wait a minute and try again.": "Слишком много попыток. Подождите минуту и попробуйте снова.",
-@@ -633,22 +633,22 @@
+@@ -633,22 +632,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "На этом ПК уже запланировано запусков: {n}. Сначала отмените один.",
    "This favourite has no accounts. Select accounts first.": "В этом избранном нет аккаунтов. Сначала выберите аккаунты.",
    "Select the accounts to launch first.": "Сначала выберите аккаунты для запуска.",
@@ -37211,7 +37211,7 @@ index 3e4983e..99fc985 100644
    "Pick at least one favourite.": "Выберите хотя бы одно избранное.",
    "Pick a time.": "Выберите время.",
 diff --git a/src-tauri/locales/sv.json b/src-tauri/locales/sv.json
-index f136469..d7a9373 100644
+index f136469..d144127 100644
 --- a/src-tauri/locales/sv.json
 +++ b/src-tauri/locales/sv.json
 @@ -3,10 +3,10 @@
@@ -37339,13 +37339,13 @@ index f136469..d7a9373 100644
    "{why} Meanwhile the vault locked.": "{why} Under tiden låstes valvet.",
    "A server page holds 10, 25, 50 or 100 servers.": "En serversida rymmer 10, 25, 50 eller 100 servrar.",
    "HTTP client unavailable: {why}": "HTTP-klienten är inte tillgänglig: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Inaktiv",
    "Playing {game}": "Spelar {game}",
    "Playing a Roblox game": "Spelar ett Roblox-spel",
 -  "Get RoALT": "Skaffa RoALT",
+-  "Join Discord": "Gå med i Discord",
 +  "Get EvilRoAlt": "Skaffa EvilRoAlt",
-   "Join Discord": "Gå med i Discord",
    "GitHub's answer couldn't be read.": "GitHubs svar kunde inte läsas.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} har släppts, men utan ett signerat installationsprogram. Hämta det från GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Det nedladdade installationsprogrammet för RoALT kördes inte: dess signatur godkändes inte.",
@@ -37374,7 +37374,7 @@ index f136469..d7a9373 100644
    "Favourite names need 1 to 60 characters.": "Favoritnamn måste ha 1 till 60 tecken.",
    "Colour must look like #a1b2c3.": "Färgen måste se ut som #a1b2c3.",
    "Alias can be at most {max} characters.": "Alias får vara högst {max} tecken.",
-@@ -303,32 +303,32 @@
+@@ -303,32 +302,32 @@
    "A group called \"{name}\" already exists.": "Det finns redan en grupp som heter ”{name}”.",
    "Favourites": "Favoriter",
    "No favourites": "Inga favoriter",
@@ -37417,7 +37417,7 @@ index f136469..d7a9373 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} klient körs · {ram} MB RAM{cpu}.",
-@@ -342,17 +342,17 @@
+@@ -342,17 +341,17 @@
      "one": "Gav upp efter {n} återanslutning",
      "other": "Gav upp efter {n} återanslutningar"
    },
@@ -37441,7 +37441,7 @@ index f136469..d7a9373 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Ingen server hade plats för alla {n} konton",
-@@ -378,12 +378,12 @@
+@@ -378,12 +377,12 @@
    "Gave up after {minutes} minutes of trying": "Gav upp efter {minutes} minuters försök",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name} återanslöt inte efter {minutes} minuters försök: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name} startades inte om efter {minutes} minuters försök: {why}",
@@ -37456,7 +37456,7 @@ index f136469..d7a9373 100644
    "Make friends takes up to {max} accounts at a time.": "Bli vänner tar högst {max} konton åt gången.",
    "Pick Fit or Tiny to see where the windows go.": "Välj Anpassa eller Mini för att se var fönstren hamnar.",
    "Pick accounts to see where their windows go.": "Välj konton för att se var deras fönster hamnar.",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "Lösenordet måste vara 1 till 256 tecken.",
    "That page isn't available in Browse.": "Den sidan finns inte i Bläddra.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Det modpaketet är för stort: högst 1 GB, 20 000 filer och 256 MB per fil.",
@@ -37481,7 +37481,7 @@ index f136469..d7a9373 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows är låst, så Anti-AFK kan inte trycka på tangenter: klienter i ett spel kopplas från för inaktivitet efter 20 minuter. Lås upp datorn för att hålla dem kvar.",
    "Line {n}": "Rad {n}",
    "0 clients running.": "0 klienter körs.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "gav upp efter {minutes} minuter: {why}",
    "its old client didn't close": "den gamla klienten stängdes inte",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Använd Bläddra spel för att söka efter ett spel på namn. Sätt @ före användarnamnet för att gå med en spelare.",
@@ -37492,7 +37492,7 @@ index f136469..d7a9373 100644
    "{version} — no mod files matched this Roblox version": "{version} — inga moddfiler matchade den här Roblox-versionen",
    "Locked": "Låst",
    "Every account of \"{name}\" is already running.": "Alla konton i \"{name}\" körs redan.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "other": "{version} ({n} filer matchade inte den här Roblox-versionen)",
      "one": "{version} ({n} fil matchade inte den här Roblox-versionen)"
    },
@@ -37513,7 +37513,7 @@ index f136469..d7a9373 100644
    "There's no automatic backup in that folder yet.": "Det finns ingen automatisk säkerhetskopia i den mappen än.",
    "Close Browse and the Roblox sign-in window first.": "Stäng Bläddra och Roblox-inloggningsfönstret först.",
    "Roblox banned this account until {date}": "Roblox har bannlyst kontot till {date}",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox flaggade klienten. Automatisk återanslutning väntar längre innan den ansluter igen. Stäng alla verktyg som ändrar Roblox-klienten.",
    "The server closed. Auto-rejoin joins the game on another server.": "Servern stängdes. Automatisk återanslutning går med i spelet på en annan server.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox stängde servern för underhåll. Automatisk återanslutning går med i spelet på en annan server.",
@@ -37522,7 +37522,7 @@ index f136469..d7a9373 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox har släppt en uppdatering. Automatisk återanslutning väntar tills den är installerad och ansluter sedan igen.",
    "The player left the game, so auto-rejoin leaves it.": "Spelaren lämnade spelet, så automatisk återanslutning låter det vara.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Servern släpper inte in kontot, till exempel en privat server eller en åldersgräns. Gå med i spelets offentliga servrar i stället.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "Datorn sov i {minutes} min. {relaunching} av {n} klient startas om.",
      "other": "Datorn sov i {minutes} min. {relaunching} av {n} klienter startas om."
    },
@@ -37536,7 +37536,7 @@ index f136469..d7a9373 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox uppdaterat till {version}. Klienter startade igen: {started} av {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} stängde en klient när en annan startade: flera instanser kanske inte fungerar i den här versionen.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox kunde inte uppdateras. Klienter startade igen: {started} av {total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Prestandaalternativ gick inte att öppna. Tryck Win+R, kör SystemPropertiesPerformance och sedan Avancerat › Virtuellt minne › Ändra.",
    "Type 2 to 50 characters to search for a game.": "Skriv 2 till 50 tecken för att söka efter ett spel.",
    "Pick a time 1 minute to 7 days from now.": "Välj en tid 1 minut till 7 dagar från nu.",
@@ -37564,7 +37564,7 @@ index f136469..d7a9373 100644
    "Wait for the launches to finish first.": "Vänta tills starterna är klara först.",
    "Find my limit could not start.": "Hitta min gräns kunde inte starta.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Låt Tunern först lära sig vad som är vanligt för MAIN, ungefär 20 sekunder.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Hitta min gräns är klar. Alts som körde med jämn MAIN: {n}.",
    "{agent} used {action}": "{agent} använde {action}",
    "Your QA sign-in ended. Sign in again.": "Din QA-inloggning har gått ut. Logga in igen.",
@@ -37592,7 +37592,7 @@ index f136469..d7a9373 100644
    "The benchmark was stopped.": "Benchmarken stoppades.",
    "Too many benchmarks from this network in the last hour. Try again later.": "För många benchmarks från det här nätverket den senaste timmen. Försök igen senare.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Det går inte att nå benchmarktjänsten. Kör utan uppladdning eller försök igen senare.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "Ogiltig relä-URL.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Relä-URL:en måste använda wss:// (eller ws://localhost för lokala tester).",
    "A custom relay's URL must end in /ws/remote.": "URL:en till ett eget relä måste sluta på /ws/remote.",
@@ -37607,7 +37607,7 @@ index f136469..d7a9373 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober är inte installerat. Installera det från Flathub (org.vinegarhq.Sober), öppna det en gång och försök sedan igen.",
    "Open Sober once so it can download Roblox, then launch again.": "Öppna Sober en gång så att det kan ladda ner Roblox och starta sedan igen.",
    "This account's last Sober window is still open. Close it, then launch again.": "Kontots senaste Sober-fönster är fortfarande öppet. Stäng det och starta sedan igen.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober tillåter bara ett fönster i taget om inte varje fönster har ett eget nätverk, och den här datorn kan inte ge det något. Installera {package} med din pakethanterare och starta sedan igen.",
    "FFlags weren't applied: {why}": "FFlags tillämpades inte: {why}",
    "Sober's config.json is damaged.": "Sobers config.json är skadad.",
@@ -37622,7 +37622,7 @@ index f136469..d7a9373 100644
    "This key has no active Remote Plus subscription.": "Den här nyckeln har ingen aktiv Remote Plus-prenumeration.",
    "This key is already in use on as many PCs as it allows.": "Den här nyckeln används redan på så många datorer som den tillåter.",
    "Too many tries. Wait a minute and try again.": "För många försök. Vänta en minut och försök igen.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Den här datorn har redan {n} planerade starter. Avbryt en först.",
    "This favourite has no accounts. Select accounts first.": "Den här favoriten har inga konton. Välj konton först.",
    "Select the accounts to launch first.": "Välj först vilka konton som ska startas.",
@@ -37652,7 +37652,7 @@ index f136469..d7a9373 100644
    "Pick at least one favourite.": "Välj minst en favorit.",
    "Pick a time.": "Välj en tid.",
 diff --git a/src-tauri/locales/th.json b/src-tauri/locales/th.json
-index 4daf749..31ac81a 100644
+index 4daf749..ac10287 100644
 --- a/src-tauri/locales/th.json
 +++ b/src-tauri/locales/th.json
 @@ -1,15 +1,15 @@
@@ -37803,13 +37803,13 @@ index 4daf749..31ac81a 100644
    "A server page holds 10, 25, 50 or 100 servers.": "หน้าเซิร์ฟเวอร์มีได้ 10, 25, 50 หรือ 100 เซิร์ฟเวอร์",
    "HTTP client unavailable: {why}": "ไคลเอนต์ HTTP ใช้งานไม่ได้: {why}",
    "Roblox's answer was too large.": "การตอบกลับของ Roblox ใหญ่เกินไป",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "ว่างอยู่",
    "Playing {game}": "กำลังเล่น {game}",
    "Playing a Roblox game": "กำลังเล่นเกม Roblox",
 -  "Get RoALT": "รับ RoALT",
+-  "Join Discord": "เข้าร่วม Discord",
 +  "Get EvilRoAlt": "รับ EvilRoAlt",
-   "Join Discord": "เข้าร่วม Discord",
    "GitHub's answer couldn't be read.": "อ่านการตอบกลับของ GitHub ไม่ได้",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} ออกแล้ว แต่ไม่มีตัวติดตั้งที่ลงลายเซ็น ดาวน์โหลดจาก GitHub Releases",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "ไม่ได้เรียกใช้ตัวติดตั้ง RoALT ที่ดาวน์โหลด: ลายเซ็นตรวจสอบไม่ผ่าน",
@@ -37838,7 +37838,7 @@ index 4daf749..31ac81a 100644
    "Favourite names need 1 to 60 characters.": "ชื่อรายการโปรดต้องมี 1 ถึง 60 ตัวอักษร",
    "Colour must look like #a1b2c3.": "สีต้องเป็นรูปแบบ #a1b2c3",
    "Alias can be at most {max} characters.": "ชื่อแทนมีได้ไม่เกิน {max} ตัวอักษร",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "มีกลุ่มชื่อ \"{name}\" อยู่แล้ว",
    "Favourites": "รายการโปรด",
    "No favourites": "ไม่มีรายการโปรด",
@@ -37859,7 +37859,7 @@ index 4daf749..31ac81a 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "ไม่ได้เริ่ม \"{name}\": มีไคลเอนต์อื่นรันอยู่และหลายอินสแตนซ์ปิดอยู่",
    "Could not encode the backup.": "สร้างไฟล์สำรองไม่ได้",
    "Windows Hello is busy. Try again.": "Windows Hello ไม่ว่าง ลองอีกครั้ง",
-@@ -336,12 +336,12 @@
+@@ -336,12 +335,12 @@
    "Windows Hello couldn't verify you.": "Windows Hello ยืนยันตัวตนคุณไม่ได้",
    "Windows Hello failed: {why}": "Windows Hello ล้มเหลว: {why}",
    "Use at least {min} characters for the master password.": "รหัสผ่านหลักต้องมีอย่างน้อย {min} ตัวอักษร",
@@ -37875,7 +37875,7 @@ index 4daf749..31ac81a 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "ไคลเอนต์รันอยู่ {n} ตัว · {ram} MB RAM{cpu}"
-@@ -352,14 +352,14 @@
+@@ -352,14 +351,14 @@
    "Gave up after {n} rejoins": {
      "other": "เลิกพยายามหลังเข้าร่วมใหม่ {n} ครั้ง"
    },
@@ -37894,7 +37894,7 @@ index 4daf749..31ac81a 100644
    },
    "No server had room for all {n} accounts": {
      "other": "ไม่มีเซิร์ฟเวอร์ที่ว่างพอสำหรับทั้ง {n} บัญชี"
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "รหัสผ่านต้องมี 1 ถึง 256 ตัวอักษร",
    "That page isn't available in Browse.": "หน้านั้นไม่มีในการเรียกดู",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "ม็อดแพ็กนั้นใหญ่เกินไป: สูงสุด 1 GB, 20,000 ไฟล์ และ 256 MB ต่อไฟล์",
@@ -37919,7 +37919,7 @@ index 4daf749..31ac81a 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows ล็อกอยู่ กัน AFK จึงกดปุ่มไม่ได้: ไคลเอนต์ที่อยู่ในเกมจะถูกตัดการเชื่อมต่อเพราะไม่ได้ขยับหลังผ่านไป 20 นาที ปลดล็อกพีซีเพื่อให้ไคลเอนต์ยังอยู่ในเกม",
    "Line {n}": "บรรทัดที่ {n}",
    "0 clients running.": "ไม่มีไคลเอนต์กำลังทำงานอยู่",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "ยอมแพ้หลังผ่านไป {minutes} นาที: {why}",
    "its old client didn't close": "ไคลเอนต์เดิมไม่ยอมปิด",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "หากต้องการค้นหาเกมตามชื่อ ให้ใช้ เรียกดูเกม หากต้องการตามผู้เล่น ให้ใส่ @ หน้าชื่อผู้ใช้",
@@ -37930,7 +37930,7 @@ index 4daf749..31ac81a 100644
    "{version} — no mod files matched this Roblox version": "{version} — ไม่มีไฟล์ม็อดใดตรงกับ Roblox เวอร์ชันนี้",
    "Locked": "ล็อกอยู่",
    "Every account of \"{name}\" is already running.": "ทุกบัญชีของ \"{name}\" กำลังทำงานอยู่แล้ว",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version} ({n} ไฟล์ไม่ตรงกับ Roblox เวอร์ชันนี้)"
    },
@@ -37951,7 +37951,7 @@ index 4daf749..31ac81a 100644
    "There's no automatic backup in that folder yet.": "ยังไม่มีไฟล์สำรองอัตโนมัติในโฟลเดอร์นั้น",
    "Close Browse and the Roblox sign-in window first.": "ปิดการเรียกดูและหน้าต่างลงชื่อเข้าใช้ Roblox ก่อน",
    "Roblox banned this account until {date}": "Roblox แบนบัญชีนี้ถึง {date}",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox ตั้งข้อสงสัยกับไคลเอนต์ เข้าร่วมใหม่อัตโนมัติจะรอนานขึ้นก่อนเข้าร่วมอีกครั้ง ปิดเครื่องมือใด ๆ ที่แก้ไขไคลเอนต์ Roblox",
    "The server closed. Auto-rejoin joins the game on another server.": "เซิร์ฟเวอร์ปิดแล้ว เข้าร่วมใหม่อัตโนมัติจะเข้าเกมในเซิร์ฟเวอร์อื่น",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox ปิดเซิร์ฟเวอร์เพื่อปรับปรุง เข้าร่วมใหม่อัตโนมัติจะเข้าเกมในเซิร์ฟเวอร์อื่น",
@@ -37960,7 +37960,7 @@ index 4daf749..31ac81a 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox ออกอัปเดตใหม่ เข้าร่วมใหม่อัตโนมัติจะรอให้ติดตั้งเสร็จ แล้วเข้าร่วมอีกครั้ง",
    "The player left the game, so auto-rejoin leaves it.": "ผู้เล่นออกจากเกมเอง เข้าร่วมใหม่อัตโนมัติจึงปล่อยไว้",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "เซิร์ฟเวอร์นี้ไม่ให้บัญชีนี้เข้า เช่น เซิร์ฟเวอร์ส่วนตัวหรือจำกัดอายุ เข้าร่วมเซิร์ฟเวอร์สาธารณะของเกมแทน",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "พีซีสลีปไป {minutes} นาที กำลังเปิดไคลเอนต์ใหม่ {relaunching} จาก {n} ตัว"
    },
@@ -37974,7 +37974,7 @@ index 4daf749..31ac81a 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "อัปเดต Roblox เป็น {version} แล้ว ไคลเอนต์ที่เปิดใหม่: {started} จาก {total}",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} ปิดไคลเอนต์หนึ่งเมื่อมีอีกไคลเอนต์เริ่มทำงาน: หลายอินสแตนซ์อาจใช้ไม่ได้ในบิลด์นี้",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "อัปเดต Roblox ไม่ได้ ไคลเอนต์ที่เปิดใหม่: {started} จาก {total}",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "เปิด ตัวเลือกประสิทธิภาพ ไม่ได้ กด Win+R เรียกใช้ SystemPropertiesPerformance แล้วไปที่ ขั้นสูง › หน่วยความจำเสมือน › เปลี่ยน",
    "Type 2 to 50 characters to search for a game.": "พิมพ์ 2 ถึง 50 ตัวอักษรเพื่อค้นหาเกม",
    "Pick a time 1 minute to 7 days from now.": "เลือกเวลาตั้งแต่ 1 นาทีถึง 7 วันนับจากนี้",
@@ -38002,7 +38002,7 @@ index 4daf749..31ac81a 100644
    "Wait for the launches to finish first.": "รอให้การเปิดเสร็จก่อน",
    "Find my limit could not start.": "เริ่มหาขีดจำกัดของฉันไม่ได้",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "ให้ตัวปรับจูนเรียนรู้ค่าปกติของ MAIN ก่อน ประมาณ 20 วินาที",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "การหาขีดจำกัดของฉันเสร็จแล้ว บัญชีรองที่รันโดย MAIN ยังลื่น: {n}",
    "{agent} used {action}": "{agent} ใช้ {action}",
    "Your QA sign-in ended. Sign in again.": "การลงชื่อเข้าใช้ QA ของคุณหมดอายุแล้ว ลงชื่อเข้าใช้อีกครั้ง",
@@ -38030,7 +38030,7 @@ index 4daf749..31ac81a 100644
    "The benchmark was stopped.": "หยุดเบนช์มาร์กแล้ว",
    "Too many benchmarks from this network in the last hour. Try again later.": "มีเบนช์มาร์กจากเครือข่ายนี้มากเกินไปในชั่วโมงที่ผ่านมา ลองอีกครั้งภายหลัง",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "เชื่อมต่อบริการเบนช์มาร์กไม่ได้ เรียกใช้โดยไม่อัปโหลด หรือลองอีกครั้งภายหลัง",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "URL รีเลย์ไม่ถูกต้อง",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "URL รีเลย์ต้องใช้ wss:// (หรือ ws://localhost สำหรับทดสอบในเครื่อง)",
    "A custom relay's URL must end in /ws/remote.": "URL ของรีเลย์ของคุณเองต้องลงท้ายด้วย /ws/remote",
@@ -38045,7 +38045,7 @@ index 4daf749..31ac81a 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "ยังไม่ได้ติดตั้ง Sober ติดตั้งจาก Flathub (org.vinegarhq.Sober) เปิดหนึ่งครั้ง แล้วลองอีกครั้ง",
    "Open Sober once so it can download Roblox, then launch again.": "เปิด Sober หนึ่งครั้งเพื่อให้ดาวน์โหลด Roblox แล้วเปิดเล่นอีกครั้ง",
    "This account's last Sober window is still open. Close it, then launch again.": "หน้าต่าง Sober ล่าสุดของบัญชีนี้ยังเปิดอยู่ ปิดก่อน แล้วเปิดเล่นอีกครั้ง",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober ให้เปิดได้ครั้งละหนึ่งหน้าต่าง เว้นแต่แต่ละหน้าต่างจะมีเครือข่ายของตัวเอง และพีซีเครื่องนี้ให้ไม่ได้ ติดตั้ง {package} ด้วยตัวจัดการแพ็กเกจ แล้วเปิดเล่นอีกครั้ง",
    "FFlags weren't applied: {why}": "ไม่ได้ใช้ FFlags: {why}",
    "Sober's config.json is damaged.": "ไฟล์ config.json ของ Sober เสียหาย",
@@ -38060,7 +38060,7 @@ index 4daf749..31ac81a 100644
    "This key has no active Remote Plus subscription.": "คีย์นี้ไม่มีการสมัครสมาชิก Remote Plus ที่ใช้งานอยู่",
    "This key is already in use on as many PCs as it allows.": "คีย์นี้ถูกใช้บนพีซีครบจำนวนที่อนุญาตแล้ว",
    "Too many tries. Wait a minute and try again.": "ลองหลายครั้งเกินไป รอหนึ่งนาทีแล้วลองอีกครั้ง",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "พีซีเครื่องนี้มีการเปิดที่วางแผนไว้แล้ว {n} รายการ ยกเลิกหนึ่งรายการก่อน",
    "This favourite has no accounts. Select accounts first.": "รายการโปรดนี้ไม่มีบัญชี เลือกบัญชีก่อน",
    "Select the accounts to launch first.": "เลือกบัญชีที่จะเปิดก่อน",
@@ -38090,7 +38090,7 @@ index 4daf749..31ac81a 100644
    "Pick at least one favourite.": "เลือกอย่างน้อยหนึ่งรายการโปรด",
    "Pick a time.": "เลือกเวลา",
 diff --git a/src-tauri/locales/tr.json b/src-tauri/locales/tr.json
-index 8c67c79..7f3b41a 100644
+index 8c67c79..efacc6a 100644
 --- a/src-tauri/locales/tr.json
 +++ b/src-tauri/locales/tr.json
 @@ -3,10 +3,10 @@
@@ -38218,13 +38218,13 @@ index 8c67c79..7f3b41a 100644
    "{why} Meanwhile the vault locked.": "{why} Bu sırada kasa kilitlendi.",
    "A server page holds 10, 25, 50 or 100 servers.": "Bir sunucu sayfası 10, 25, 50 veya 100 sunucu içerir.",
    "HTTP client unavailable: {why}": "HTTP istemcisi kullanılamıyor: {why}",
-@@ -277,23 +277,23 @@
+@@ -277,23 +277,22 @@
    "Idling": "Boşta",
    "Playing {game}": "{game} oynuyor",
    "Playing a Roblox game": "Bir Roblox oyunu oynuyor",
 -  "Get RoALT": "RoALT'ı edin",
+-  "Join Discord": "Discord'a katıl",
 +  "Get EvilRoAlt": "EvilRoAlt'ı edin",
-   "Join Discord": "Discord'a katıl",
    "GitHub's answer couldn't be read.": "GitHub'ın yanıtı okunamadı.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} çıktı, ancak imzalı bir yükleyicisi yok. GitHub Releases'tan edinin.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "İndirilen RoALT yükleyicisi çalıştırılmadı: imzası doğrulanamadı.",
@@ -38253,7 +38253,7 @@ index 8c67c79..7f3b41a 100644
    "Favourite names need 1 to 60 characters.": "Favori adları 1 ile 60 karakter arasında olmalı.",
    "Colour must look like #a1b2c3.": "Renk #a1b2c3 biçiminde olmalı.",
    "Alias can be at most {max} characters.": "Takma ad en fazla {max} karakter olabilir.",
-@@ -303,32 +303,32 @@
+@@ -303,32 +302,32 @@
    "A group called \"{name}\" already exists.": "\"{name}\" adında bir grup zaten var.",
    "Favourites": "Favoriler",
    "No favourites": "Favori yok",
@@ -38296,7 +38296,7 @@ index 8c67c79..7f3b41a 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "one": "{n} istemci çalışıyor · {ram} MB RAM{cpu}.",
-@@ -342,17 +342,17 @@
+@@ -342,17 +341,17 @@
      "one": "{n} yeniden katılmadan sonra vazgeçildi",
      "other": "{n} yeniden katılmadan sonra vazgeçildi"
    },
@@ -38320,7 +38320,7 @@ index 8c67c79..7f3b41a 100644
    },
    "No server had room for all {n} accounts": {
      "one": "Hiçbir sunucuda {n} hesabın tümü için yer yoktu",
-@@ -378,12 +378,12 @@
+@@ -378,12 +377,12 @@
    "Gave up after {minutes} minutes of trying": "{minutes} dakika denedikten sonra vazgeçildi",
    "{name} wasn't rejoined after {minutes} minutes of trying: {why}": "{name}, {minutes} dakika denemeye rağmen yeniden katılamadı: {why}",
    "{name} wasn't restarted after {minutes} minutes of trying: {why}": "{name}, {minutes} dakika denemeye rağmen yeniden başlatılamadı: {why}",
@@ -38335,7 +38335,7 @@ index 8c67c79..7f3b41a 100644
    "Make friends takes up to {max} accounts at a time.": "Arkadaş yap tek seferde en fazla {max} hesap alır.",
    "Pick Fit or Tiny to see where the windows go.": "Pencerelerin nereye geleceğini görmek için Sığdır ya da Minik'i seç.",
    "Pick accounts to see where their windows go.": "Pencerelerinin nereye geleceğini görmek için hesap seç.",
-@@ -399,19 +399,19 @@
+@@ -399,19 +398,19 @@
    "The password must be 1 to 256 characters.": "Şifre 1 ile 256 karakter olmalı.",
    "That page isn't available in Browse.": "Bu sayfa Gezin'de kullanılamaz.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Bu mod paketi çok büyük: en fazla 1 GB, 20.000 dosya ve dosya başına 256 MB.",
@@ -38360,7 +38360,7 @@ index 8c67c79..7f3b41a 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows kilitli, bu yüzden Anti-AFK tuşa basamıyor: oyundaki istemcilerin bağlantısı boşta kaldıkları için 20 dakika sonra kesilecek. Oyunda kalmaları için bilgisayarın kilidini açın.",
    "Line {n}": "Satır {n}",
    "0 clients running.": "0 istemci çalışıyor.",
-@@ -423,8 +423,8 @@
+@@ -423,8 +422,8 @@
    "gave up after {minutes} minutes: {why}": "{minutes} dakika sonra vazgeçildi: {why}",
    "its old client didn't close": "eski istemcisi kapanmadı",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Ada göre oyun aramak için Oyunlara göz at'ı kullanın. Bir oyuncuya katılmak için kullanıcı adının önüne @ koyun.",
@@ -38371,7 +38371,7 @@ index 8c67c79..7f3b41a 100644
    "{version} — no mod files matched this Roblox version": "{version} — bu Roblox sürümüyle eşleşen mod dosyası yok",
    "Locked": "Kilitli",
    "Every account of \"{name}\" is already running.": "\"{name}\" içindeki tüm hesaplar zaten çalışıyor.",
-@@ -433,16 +433,16 @@
+@@ -433,16 +432,16 @@
      "other": "{version} ({n} dosya bu Roblox sürümüyle eşleşmedi)",
      "one": "{version} ({n} dosya bu Roblox sürümüyle eşleşmedi)"
    },
@@ -38392,7 +38392,7 @@ index 8c67c79..7f3b41a 100644
    "There's no automatic backup in that folder yet.": "O klasörde henüz otomatik yedek yok.",
    "Close Browse and the Roblox sign-in window first.": "Önce Gezin'i ve Roblox oturum açma penceresini kapatın.",
    "Roblox banned this account until {date}": "Roblox bu hesabı {date} tarihine kadar yasakladı",
-@@ -471,7 +471,7 @@
+@@ -471,7 +470,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox istemciyi işaretledi. Otomatik yeniden katılma tekrar katılmadan önce daha uzun bekler. Roblox istemcisini değiştiren tüm araçları kapat.",
    "The server closed. Auto-rejoin joins the game on another server.": "Sunucu kapandı. Otomatik yeniden katılma oyuna başka bir sunucuda katılır.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox sunucuyu bakım için kapattı. Otomatik yeniden katılma oyuna başka bir sunucuda katılır.",
@@ -38401,7 +38401,7 @@ index 8c67c79..7f3b41a 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox bir güncelleme yayınladı. Otomatik yeniden katılma kurulmasını bekler, sonra tekrar katılır.",
    "The player left the game, so auto-rejoin leaves it.": "Oyuncu oyundan ayrıldı, bu yüzden otomatik yeniden katılma ona dokunmaz.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Bu sunucu hesabı içeri almıyor, örneğin özel sunucu veya yaş sınırı. Bunun yerine oyunun herkese açık sunucularına katıl.",
-@@ -484,11 +484,11 @@
+@@ -484,11 +483,11 @@
      "one": "Bilgisayar {minutes} dk uyudu. {n} istemciden {relaunching} tanesi yeniden başlatılıyor.",
      "other": "Bilgisayar {minutes} dk uyudu. {n} istemciden {relaunching} tanesi yeniden başlatılıyor."
    },
@@ -38415,7 +38415,7 @@ index 8c67c79..7f3b41a 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox {version} sürümüne güncellendi. Yeniden başlatılan istemciler: {started}/{total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version}, başka bir istemci başlarken bir istemciyi kapattı: çoklu örnek bu sürümde çalışmayabilir.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox güncellenemedi. Yeniden başlatılan istemciler: {started}/{total}.",
-@@ -519,23 +519,23 @@
+@@ -519,23 +518,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Performans Seçenekleri açılamadı. Win+R'ye bas, SystemPropertiesPerformance'ı çalıştır, sonra Gelişmiş › Sanal bellek › Değiştir.",
    "Type 2 to 50 characters to search for a game.": "Bir oyun aramak için 2 ile 50 arasında karakter yaz.",
    "Pick a time 1 minute to 7 days from now.": "Şu andan itibaren 1 dakika ile 7 gün arasında bir zaman seç.",
@@ -38443,7 +38443,7 @@ index 8c67c79..7f3b41a 100644
    "Wait for the launches to finish first.": "Önce başlatmaların bitmesini bekle.",
    "Find my limit could not start.": "Sınırımı bul başlatılamadı.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Önce Ayarlayıcı'nın MAIN için olağan durumu öğrenmesine izin ver, yaklaşık 20 saniye.",
-@@ -559,20 +559,20 @@
+@@ -559,20 +558,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Sınırımı bul bitti. MAIN akıcıyken çalışan altlar: {n}.",
    "{agent} used {action}": "{agent}, {action} kullandı",
    "Your QA sign-in ended. Sign in again.": "QA oturumun sona erdi. Tekrar giriş yap.",
@@ -38471,7 +38471,7 @@ index 8c67c79..7f3b41a 100644
    "The benchmark was stopped.": "Benchmark durduruldu.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Son bir saatte bu ağdan çok fazla benchmark yapıldı. Daha sonra tekrar deneyin.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Benchmark hizmetine ulaşılamıyor. Yüklemeden çalıştırın veya daha sonra tekrar deneyin.",
-@@ -587,10 +587,10 @@
+@@ -587,10 +586,10 @@
    "Invalid relay URL.": "Geçersiz aktarıcı URL'si.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "Aktarıcı URL'si wss:// kullanmalı (yerel test için ws://localhost).",
    "A custom relay's URL must end in /ws/remote.": "Kendi aktarıcının URL'si /ws/remote ile bitmeli.",
@@ -38486,7 +38486,7 @@ index 8c67c79..7f3b41a 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Sober yüklü değil. Flathub'dan (org.vinegarhq.Sober) yükleyin, bir kez açın, sonra yeniden deneyin.",
    "Open Sober once so it can download Roblox, then launch again.": "Roblox'u indirebilmesi için Sober'ı bir kez açın, sonra yeniden başlatın.",
    "This account's last Sober window is still open. Close it, then launch again.": "Bu hesabın son Sober penceresi hâlâ açık. Kapatın, sonra yeniden başlatın.",
-@@ -599,10 +599,10 @@
+@@ -599,10 +598,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober, her pencerenin kendi ağı olmadıkça aynı anda yalnızca bir pencereye izin verir ve bu bilgisayar ona ağ sağlayamıyor. Paket yöneticinizle {package} yükleyin, sonra yeniden başlatın.",
    "FFlags weren't applied: {why}": "FFlags uygulanmadı: {why}",
    "Sober's config.json is damaged.": "Sober'ın config.json dosyası bozuk.",
@@ -38501,7 +38501,7 @@ index 8c67c79..7f3b41a 100644
    "This key has no active Remote Plus subscription.": "Bu anahtarın etkin bir Remote Plus aboneliği yok.",
    "This key is already in use on as many PCs as it allows.": "Bu anahtar zaten izin verdiği sayıda PC'de kullanılıyor.",
    "Too many tries. Wait a minute and try again.": "Çok fazla deneme. Bir dakika bekleyip yeniden dene.",
-@@ -616,22 +616,22 @@
+@@ -616,22 +615,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "Bu PC'de zaten {n} planlanan başlatma var. Önce birini iptal edin.",
    "This favourite has no accounts. Select accounts first.": "Bu favoride hesap yok. Önce hesapları seçin.",
    "Select the accounts to launch first.": "Önce başlatılacak hesapları seçin.",
@@ -38531,7 +38531,7 @@ index 8c67c79..7f3b41a 100644
    "Pick at least one favourite.": "En az bir favori seçin.",
    "Pick a time.": "Bir saat seçin.",
 diff --git a/src-tauri/locales/vi.json b/src-tauri/locales/vi.json
-index b169ed9..152c018 100644
+index b169ed9..179c218 100644
 --- a/src-tauri/locales/vi.json
 +++ b/src-tauri/locales/vi.json
 @@ -1,15 +1,15 @@
@@ -38682,13 +38682,13 @@ index b169ed9..152c018 100644
    "A server page holds 10, 25, 50 or 100 servers.": "Một trang server chứa 10, 25, 50 hoặc 100 server.",
    "HTTP client unavailable: {why}": "HTTP client không khả dụng: {why}",
    "Roblox's answer was too large.": "Phản hồi của Roblox quá lớn.",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "Đang rảnh",
    "Playing {game}": "Đang chơi {game}",
    "Playing a Roblox game": "Đang chơi game Roblox",
 -  "Get RoALT": "Tải RoALT",
+-  "Join Discord": "Vào Discord",
 +  "Get EvilRoAlt": "Tải EvilRoAlt",
-   "Join Discord": "Vào Discord",
    "GitHub's answer couldn't be read.": "Không đọc được phản hồi của GitHub.",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "Đã có RoALT {version}, nhưng không có trình cài đặt được ký. Hãy tải từ GitHub Releases.",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "Trình cài đặt RoALT đã tải không được chạy: chữ ký không hợp lệ.",
@@ -38717,7 +38717,7 @@ index b169ed9..152c018 100644
    "Favourite names need 1 to 60 characters.": "Tên mục yêu thích cần từ 1 đến 60 ký tự.",
    "Colour must look like #a1b2c3.": "Màu phải có dạng #a1b2c3.",
    "Alias can be at most {max} characters.": "Biệt danh tối đa {max} ký tự.",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "Đã có nhóm tên \"{name}\".",
    "Favourites": "Yêu thích",
    "No favourites": "Không có mục yêu thích",
@@ -38738,7 +38738,7 @@ index b169ed9..152c018 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "\"{name}\" không được khởi động: có client khác đang chạy và Nhiều instance đang tắt.",
    "Could not encode the backup.": "Không thể đóng gói bản sao lưu.",
    "Windows Hello is busy. Try again.": "Windows Hello đang bận. Hãy thử lại.",
-@@ -336,12 +336,12 @@
+@@ -336,12 +335,12 @@
    "Windows Hello couldn't verify you.": "Windows Hello không xác minh được bạn.",
    "Windows Hello failed: {why}": "Windows Hello thất bại: {why}",
    "Use at least {min} characters for the master password.": "Mật khẩu chính cần ít nhất {min} ký tự.",
@@ -38754,7 +38754,7 @@ index b169ed9..152c018 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "{n} client đang chạy · {ram} MB RAM{cpu}."
-@@ -352,14 +352,14 @@
+@@ -352,14 +351,14 @@
    "Gave up after {n} rejoins": {
      "other": "Đã bỏ cuộc sau {n} lần vào lại"
    },
@@ -38773,7 +38773,7 @@ index b169ed9..152c018 100644
    },
    "No server had room for all {n} accounts": {
      "other": "Không có server nào đủ chỗ cho cả {n} tài khoản"
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "Mật khẩu phải có 1 đến 256 ký tự.",
    "That page isn't available in Browse.": "Trang đó không có trong Duyệt.",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "Modpack đó quá lớn: tối đa 1 GB, 20.000 tệp và 256 MB mỗi tệp.",
@@ -38798,7 +38798,7 @@ index b169ed9..152c018 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows đang khóa, nên Anti-AFK không thể nhấn phím: các client trong game sẽ bị ngắt kết nối vì treo máy sau 20 phút. Mở khóa PC để giữ chúng trong game.",
    "Line {n}": "Dòng {n}",
    "0 clients running.": "0 ứng dụng đang chạy.",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "đã bỏ cuộc sau {minutes} phút: {why}",
    "its old client didn't close": "ứng dụng cũ của nó không đóng",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "Để tìm trò chơi theo tên, hãy dùng Duyệt trò chơi. Để tham gia người chơi, hãy thêm @ trước tên người dùng của họ.",
@@ -38809,7 +38809,7 @@ index b169ed9..152c018 100644
    "{version} — no mod files matched this Roblox version": "{version} — không có tệp mod nào khớp với phiên bản Roblox này",
    "Locked": "Đã khóa",
    "Every account of \"{name}\" is already running.": "Mọi tài khoản của \"{name}\" đều đang chạy rồi.",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version} ({n} tệp không khớp với phiên bản Roblox này)"
    },
@@ -38830,7 +38830,7 @@ index b169ed9..152c018 100644
    "There's no automatic backup in that folder yet.": "Chưa có bản sao lưu tự động nào trong thư mục đó.",
    "Close Browse and the Roblox sign-in window first.": "Hãy đóng Duyệt và cửa sổ đăng nhập Roblox trước.",
    "Roblox banned this account until {date}": "Roblox đã cấm tài khoản này đến {date}",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox đã gắn cờ client. Tự vào lại sẽ chờ lâu hơn trước khi vào lại. Hãy đóng mọi công cụ can thiệp vào client Roblox.",
    "The server closed. Auto-rejoin joins the game on another server.": "Máy chủ đã đóng. Tự vào lại sẽ vào game ở máy chủ khác.",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox đã tắt máy chủ để bảo trì. Tự vào lại sẽ vào game ở máy chủ khác.",
@@ -38839,7 +38839,7 @@ index b169ed9..152c018 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox đã phát hành bản cập nhật. Tự vào lại sẽ chờ cài xong rồi vào lại.",
    "The player left the game, so auto-rejoin leaves it.": "Người chơi đã rời game, nên Tự vào lại để yên.",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "Máy chủ này không cho tài khoản vào, ví dụ máy chủ riêng hoặc giới hạn tuổi. Hãy vào các máy chủ công khai của game thay thế.",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "PC đã ngủ {minutes} phút. Đang mở lại {relaunching} trên {n} client."
    },
@@ -38853,7 +38853,7 @@ index b169ed9..152c018 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Đã cập nhật Roblox lên {version}. Client đã mở lại: {started} trên {total}.",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} đã đóng một client khi client khác khởi động: Nhiều instance có thể không hoạt động trên bản dựng này.",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Không cập nhật được Roblox. Client đã mở lại: {started} trên {total}.",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "Không mở được Tùy chọn Hiệu suất. Nhấn Win+R, chạy SystemPropertiesPerformance, rồi vào Nâng cao › Bộ nhớ ảo › Thay đổi.",
    "Type 2 to 50 characters to search for a game.": "Nhập từ 2 đến 50 ký tự để tìm trò chơi.",
    "Pick a time 1 minute to 7 days from now.": "Chọn thời điểm từ 1 phút đến 7 ngày kể từ bây giờ.",
@@ -38881,7 +38881,7 @@ index b169ed9..152c018 100644
    "Wait for the launches to finish first.": "Hãy chờ các lượt mở xong trước.",
    "Find my limit could not start.": "Không thể bắt đầu Tìm giới hạn của tôi.",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "Hãy để Bộ tinh chỉnh học trạng thái bình thường của MAIN trước, khoảng 20 giây.",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "Tìm giới hạn của tôi đã xong. Số acc phụ chạy mà MAIN vẫn mượt: {n}.",
    "{agent} used {action}": "{agent} đã dùng {action}",
    "Your QA sign-in ended. Sign in again.": "Phiên đăng nhập QA của bạn đã hết. Hãy đăng nhập lại.",
@@ -38909,7 +38909,7 @@ index b169ed9..152c018 100644
    "The benchmark was stopped.": "Đã dừng benchmark.",
    "Too many benchmarks from this network in the last hour. Try again later.": "Có quá nhiều benchmark từ mạng này trong một giờ qua. Thử lại sau.",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "Không kết nối được dịch vụ benchmark. Hãy chạy không tải lên, hoặc thử lại sau.",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "URL máy chuyển tiếp không hợp lệ.",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "URL máy chuyển tiếp phải dùng wss:// (hoặc ws://localhost để thử cục bộ).",
    "A custom relay's URL must end in /ws/remote.": "URL của máy chuyển tiếp riêng phải kết thúc bằng /ws/remote.",
@@ -38924,7 +38924,7 @@ index b169ed9..152c018 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "Chưa cài Sober. Hãy cài từ Flathub (org.vinegarhq.Sober), mở một lần rồi thử lại.",
    "Open Sober once so it can download Roblox, then launch again.": "Mở Sober một lần để nó tải Roblox, rồi khởi chạy lại.",
    "This account's last Sober window is still open. Close it, then launch again.": "Cửa sổ Sober gần nhất của tài khoản này vẫn đang mở. Hãy đóng nó rồi khởi chạy lại.",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "Sober chỉ cho chạy một cửa sổ mỗi lần trừ khi mỗi cửa sổ có mạng riêng, và PC này không cấp được. Hãy cài {package} bằng trình quản lý gói rồi khởi chạy lại.",
    "FFlags weren't applied: {why}": "FFlags chưa được áp dụng: {why}",
    "Sober's config.json is damaged.": "Tệp config.json của Sober bị hỏng.",
@@ -38939,7 +38939,7 @@ index b169ed9..152c018 100644
    "This key has no active Remote Plus subscription.": "Khóa này không có gói đăng ký Remote Plus nào đang hoạt động.",
    "This key is already in use on as many PCs as it allows.": "Khóa này đã được dùng trên số PC tối đa cho phép.",
    "Too many tries. Wait a minute and try again.": "Thử quá nhiều lần. Hãy đợi một phút rồi thử lại.",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "PC này đã có {n} lần khởi chạy được lên lịch. Hãy hủy bớt một lần trước.",
    "This favourite has no accounts. Select accounts first.": "Mục yêu thích này không có tài khoản. Hãy chọn tài khoản trước.",
    "Select the accounts to launch first.": "Hãy chọn các tài khoản cần khởi chạy trước.",
@@ -38969,7 +38969,7 @@ index b169ed9..152c018 100644
    "Pick at least one favourite.": "Chọn ít nhất một mục yêu thích.",
    "Pick a time.": "Chọn giờ.",
 diff --git a/src-tauri/locales/zh.json b/src-tauri/locales/zh.json
-index e2f4b2c..223ed8e 100644
+index e2f4b2c..99f64d6 100644
 --- a/src-tauri/locales/zh.json
 +++ b/src-tauri/locales/zh.json
 @@ -1,15 +1,15 @@
@@ -39120,13 +39120,13 @@ index e2f4b2c..223ed8e 100644
    "A server page holds 10, 25, 50 or 100 servers.": "每页服务器数可为 10、25、50 或 100。",
    "HTTP client unavailable: {why}": "HTTP 客户端不可用：{why}",
    "Roblox's answer was too large.": "Roblox 的响应太大。",
-@@ -293,23 +293,23 @@
+@@ -293,23 +293,22 @@
    "Idling": "闲置中",
    "Playing {game}": "正在玩 {game}",
    "Playing a Roblox game": "正在玩 Roblox 游戏",
 -  "Get RoALT": "获取 RoALT",
+-  "Join Discord": "加入 Discord",
 +  "Get EvilRoAlt": "获取 EvilRoAlt",
-   "Join Discord": "加入 Discord",
    "GitHub's answer couldn't be read.": "无法读取 GitHub 的响应。",
 -  "RoALT {version} is out, but without a signed installer. Get it from GitHub Releases.": "RoALT {version} 已发布，但没有已签名的安装程序。请从 GitHub Releases 获取。",
 -  "The downloaded RoALT installer was not run: its signature didn't check out.": "下载的 RoALT 安装程序未运行：签名校验未通过。",
@@ -39155,7 +39155,7 @@ index e2f4b2c..223ed8e 100644
    "Favourite names need 1 to 60 characters.": "收藏名称需要 1 到 60 个字符。",
    "Colour must look like #a1b2c3.": "颜色格式应类似 #a1b2c3。",
    "Alias can be at most {max} characters.": "别名最多 {max} 个字符。",
-@@ -319,16 +319,16 @@
+@@ -319,16 +318,16 @@
    "A group called \"{name}\" already exists.": "已存在名为“{name}”的分组。",
    "Favourites": "收藏",
    "No favourites": "没有收藏",
@@ -39176,7 +39176,7 @@ index e2f4b2c..223ed8e 100644
    "\"{name}\" wasn't started: another client is running and multi-instance is off.": "“{name}”未启动：有其他客户端在运行且多开已关闭。",
    "Could not encode the backup.": "无法编码备份。",
    "Windows Hello is busy. Try again.": "Windows Hello 正忙。请重试。",
-@@ -336,12 +336,12 @@
+@@ -336,12 +335,12 @@
    "Windows Hello couldn't verify you.": "Windows Hello 无法验证你的身份。",
    "Windows Hello failed: {why}": "Windows Hello 失败：{why}",
    "Use at least {min} characters for the master password.": "主密码至少需要 {min} 个字符。",
@@ -39192,7 +39192,7 @@ index e2f4b2c..223ed8e 100644
    },
    "{n} clients running · {ram} MB RAM{cpu}.": {
      "other": "{n} 个客户端运行中 · {ram} MB RAM{cpu}。"
-@@ -352,14 +352,14 @@
+@@ -352,14 +351,14 @@
    "Gave up after {n} rejoins": {
      "other": "重新加入 {n} 次后已放弃"
    },
@@ -39211,7 +39211,7 @@ index e2f4b2c..223ed8e 100644
    },
    "No server had room for all {n} accounts": {
      "other": "没有服务器能容纳全部 {n} 个账号"
-@@ -388,19 +388,19 @@
+@@ -388,19 +387,19 @@
    "The password must be 1 to 256 characters.": "密码必须为 1 到 256 个字符。",
    "That page isn't available in Browse.": "浏览中无法打开该页面。",
    "That modpack is too big: at most 1 GB, 20,000 files and 256 MB per file.": "该模组包太大：总计最多 1 GB、20,000 个文件，单个文件最多 256 MB。",
@@ -39236,7 +39236,7 @@ index e2f4b2c..223ed8e 100644
    "Windows is locked, so anti-AFK can't press keys: clients in a game will be disconnected for idling after 20 minutes. Unlock the PC to keep them in.": "Windows 已锁定，防 AFK 无法按键：游戏中的客户端会在 20 分钟后因闲置被断开。解锁电脑才能让它们留在游戏中。",
    "Line {n}": "第 {n} 行",
    "0 clients running.": "当前有 0 个客户端运行。",
-@@ -412,8 +412,8 @@
+@@ -412,8 +411,8 @@
    "gave up after {minutes} minutes: {why}": "尝试 {minutes} 分钟后放弃：{why}",
    "its old client didn't close": "旧客户端未能关闭",
    "To search for a game by name, use Browse games. To join a player, put @ before their username.": "要按名称搜索游戏，请使用“浏览游戏”。要加入玩家，请在用户名前加 @。",
@@ -39247,7 +39247,7 @@ index e2f4b2c..223ed8e 100644
    "{version} — no mod files matched this Roblox version": "{version} — 没有任何模组文件匹配此 Roblox 版本",
    "Locked": "已锁定",
    "Every account of \"{name}\" is already running.": "“{name}”中的所有账号均已在运行。",
-@@ -421,16 +421,16 @@
+@@ -421,16 +420,16 @@
    "{version} ({n} files didn't match this Roblox version)": {
      "other": "{version}（{n} 个文件与此 Roblox 版本不匹配）"
    },
@@ -39268,7 +39268,7 @@ index e2f4b2c..223ed8e 100644
    "There's no automatic backup in that folder yet.": "该文件夹中还没有自动备份。",
    "Close Browse and the Roblox sign-in window first.": "请先关闭浏览和 Roblox 登录窗口。",
    "Roblox banned this account until {date}": "Roblox 已封禁此账号至 {date}",
-@@ -459,7 +459,7 @@
+@@ -459,7 +458,7 @@
    "Roblox flagged the client. Auto-rejoin waits longer before it joins again. Close any tool that changes the Roblox client.": "Roblox 标记了这个客户端。自动重新加入会等待更久再加入。请关闭任何修改 Roblox 客户端的工具。",
    "The server closed. Auto-rejoin joins the game on another server.": "服务器关闭了。自动重新加入会在另一个服务器加入游戏。",
    "Roblox shut the server down for maintenance. Auto-rejoin joins the game on another server.": "Roblox 因维护关闭了服务器。自动重新加入会在另一个服务器加入游戏。",
@@ -39277,7 +39277,7 @@ index e2f4b2c..223ed8e 100644
    "Roblox released an update. Auto-rejoin waits for it to install, then joins again.": "Roblox 发布了更新。自动重新加入会等它安装完成后再次加入。",
    "The player left the game, so auto-rejoin leaves it.": "玩家自己离开了游戏，所以自动重新加入不再处理它。",
    "This server doesn't let this account in, for example a private server or an age limit. Join the game's public servers instead.": "这个服务器不让此账号进入，比如私人服务器或年龄限制。请改为加入游戏的公开服务器。",
-@@ -471,11 +471,11 @@
+@@ -471,11 +470,11 @@
    "The PC slept for {minutes} min. {relaunching} of {n} clients are being relaunched.": {
      "other": "电脑睡眠了 {minutes} 分钟。{n} 个客户端中有 {relaunching} 个正在重新启动。"
    },
@@ -39291,7 +39291,7 @@ index e2f4b2c..223ed8e 100644
    "Roblox updated to {version}. Clients started again: {started} of {total}.": "Roblox 已更新到 {version}。已重新启动的客户端：{started}/{total}。",
    "Roblox {version} closed a client when another one started: multi-instance may not work on this build.": "Roblox {version} 在另一个客户端启动时关闭了一个客户端：多开在此版本上可能无法使用。",
    "Roblox couldn't be updated. Clients started again: {started} of {total}.": "Roblox 无法更新。已重新启动的客户端：{started}/{total}。",
-@@ -502,23 +502,23 @@
+@@ -502,23 +501,23 @@
    "Couldn't open Performance Options. Press Win+R, run SystemPropertiesPerformance, then Advanced › Virtual memory › Change.": "无法打开“性能选项”。按 Win+R，运行 SystemPropertiesPerformance，然后进入 高级 › 虚拟内存 › 更改。",
    "Type 2 to 50 characters to search for a game.": "输入 2 到 50 个字符来搜索游戏。",
    "Pick a time 1 minute to 7 days from now.": "请选择从现在起 1 分钟到 7 天之内的时间。",
@@ -39319,7 +39319,7 @@ index e2f4b2c..223ed8e 100644
    "Wait for the launches to finish first.": "请先等启动完成。",
    "Find my limit could not start.": "无法开始“找出我的上限”。",
    "Let the Tuner learn what is usual for MAIN first, about 20 seconds.": "请先让调节器了解 MAIN 的常态，大约 20 秒。",
-@@ -542,20 +542,20 @@
+@@ -542,20 +541,20 @@
    "Find my limit is done. Alts that ran with MAIN smooth: {n}.": "“找出我的上限”已完成。MAIN 保持流畅时运行的小号：{n}。",
    "{agent} used {action}": "{agent} 使用了 {action}",
    "Your QA sign-in ended. Sign in again.": "你的 QA 登录已失效。请重新登录。",
@@ -39347,7 +39347,7 @@ index e2f4b2c..223ed8e 100644
    "The benchmark was stopped.": "基准测试已停止。",
    "Too many benchmarks from this network in the last hour. Try again later.": "过去一小时内来自此网络的基准测试过多。请稍后重试。",
    "The benchmark service can't be reached. Run without uploading, or try again later.": "无法连接基准测试服务。请不上传运行，或稍后重试。",
-@@ -570,10 +570,10 @@
+@@ -570,10 +569,10 @@
    "Invalid relay URL.": "中继 URL 无效。",
    "Relay URL must use wss:// (or ws://localhost for local testing).": "中继 URL 必须使用 wss://（本地测试可用 ws://localhost）。",
    "A custom relay's URL must end in /ws/remote.": "自建中继的 URL 必须以 /ws/remote 结尾。",
@@ -39362,7 +39362,7 @@ index e2f4b2c..223ed8e 100644
    "Sober isn't installed. Install it from Flathub (org.vinegarhq.Sober), open it once, then try again.": "未安装 Sober。请从 Flathub (org.vinegarhq.Sober) 安装，打开一次，然后重试。",
    "Open Sober once so it can download Roblox, then launch again.": "请先打开一次 Sober，让它下载 Roblox，然后重新启动。",
    "This account's last Sober window is still open. Close it, then launch again.": "此账号上次的 Sober 窗口仍然开着。请关闭它，然后重新启动。",
-@@ -582,10 +582,10 @@
+@@ -582,10 +581,10 @@
    "Sober only lets one window run at a time unless each has its own network, and this PC can't give it one. Install {package} with your package manager, then launch again.": "除非每个窗口都有自己的网络，否则 Sober 一次只允许运行一个窗口，而这台电脑无法提供。请用包管理器安装 {package}，然后重新启动。",
    "FFlags weren't applied: {why}": "未应用 FFlags：{why}",
    "Sober's config.json is damaged.": "Sober 的 config.json 已损坏。",
@@ -39377,7 +39377,7 @@ index e2f4b2c..223ed8e 100644
    "This key has no active Remote Plus subscription.": "此密钥没有有效的 Remote Plus 订阅。",
    "This key is already in use on as many PCs as it allows.": "此密钥使用的电脑数量已达上限。",
    "Too many tries. Wait a minute and try again.": "尝试次数过多。请等一分钟后重试。",
-@@ -599,22 +599,22 @@
+@@ -599,22 +598,22 @@
    "This PC already has {n} planned launches. Cancel one first.": "此电脑已有 {n} 个计划的启动。请先取消一个。",
    "This favourite has no accounts. Select accounts first.": "此收藏没有账号。请先选择账号。",
    "Select the accounts to launch first.": "请先选择要启动的账号。",
@@ -39887,10 +39887,41 @@ index 88abcd8..aad2c80 100644
  
  pub(crate) fn shown_name(a: &AccountSummary, streamer: bool) -> String {
 diff --git a/src-tauri/src/launcher/card.rs b/src-tauri/src/launcher/card.rs
-index 431e6ab..47c1fd2 100644
+index 431e6ab..e9f740c 100644
 --- a/src-tauri/src/launcher/card.rs
 +++ b/src-tauri/src/launcher/card.rs
-@@ -112,7 +112,7 @@ fn wait_for_home_page(f: &aerozine::Follow, pid: u32, exited: impl Fn() -> bool)
+@@ -1,7 +1,7 @@
+ use std::sync::Arc;
+ use std::time::{Duration, Instant, SystemTime};
+ 
+-use aerozine::brand::{Layer, Pt, Shape};
++use aerozine::brand::{Layer, Shape};
+ use aerozine::model::{Account, Failure, LaunchEvent, Server};
+ use aerozine::{Brand, Events, Found, Look};
+ use tauri::{AppHandle, Manager};
+@@ -13,14 +13,16 @@ use crate::model::{LaunchInfo, LaunchTarget, Launcher, LookBase, Settings, Theme
+ const HEADSHOT_FRESH: Duration = Duration::from_secs(24 * 60 * 60);
+ 
+ const MARK: &[Layer] = &[
+-    Layer { shapes: &[Shape::Rect { x: 1.0, y: 1.0, w: 9.0, h: 9.0, r: 1.6 }], color: 0xf5f5f5, turn: None },
++    Layer { shapes: &[Shape::Rect { x: 0.0, y: 0.0, w: 18.0, h: 18.0, r: 4.0 }], color: 0x050405, turn: None },
+     Layer {
+         shapes: &[
+-            Shape::Rect { x: 7.5, y: 7.5, w: 8.0, h: 8.0, r: 1.6 },
+-            Shape::Rect { x: 10.3, y: 10.3, w: 2.4, h: 2.4, r: 0.5 },
++            Shape::Circle { cx: 4.45, cy: 5.27, r: 0.88 },
++            Shape::Circle { cx: 8.40, cy: 4.78, r: 0.88 },
++            Shape::Path("M2.37 6.06 L4.04 7.03 L5.80 7.38 L7.56 7.12 L10.02 5.98 L9.14 7.03 L7.73 8.09 L7.21 9.14 L6.77 8.26 L6.33 10.55 L5.89 8.44 L5.27 9.49 L4.83 8.17 L4.04 8.79 L3.69 7.73 L3.08 7.56 Z"),
++            Shape::Path("M9.51 9.19 L10.90 9.19 L9.40 11.90 L10.28 13.39 L12.96 9.19 L14.27 9.19 L15.77 11.88 L14.41 14.55 L12.94 14.55 L14.38 11.90 L13.59 10.37 L10.97 14.55 L9.54 14.55 L8.09 11.90 Z"),
+         ],
+-        color: 0x949494,
+-        turn: Some((15.0, Pt(11.5, 11.5))),
++        color: 0xff0814,
++        turn: None,
+     },
+ ];
+ 
+@@ -112,7 +114,7 @@ fn wait_for_home_page(f: &aerozine::Follow, pid: u32, exited: impl Fn() -> bool)
  
  fn brand(app: &AppHandle) -> Brand {
      let app = app.clone();
@@ -39899,7 +39930,7 @@ index 431e6ab..47c1fd2 100644
  }
  
  fn look(v: &Settings) -> Look {
-@@ -200,7 +200,7 @@ fn friend(app: &AppHandle, user_id: i64, tx: Events) {
+@@ -200,7 +202,7 @@ fn friend(app: &AppHandle, user_id: i64, tx: Events) {
  fn account(app: &AppHandle, account_id: i64, tx: &Events) {
      let s = app.state::<App>();
      let Ok(a) = s.db.account(account_id) else { return };
@@ -40761,10 +40792,32 @@ index d874d79..5bc578c 100644
      }
  }
 diff --git a/src-tauri/src/rpc.rs b/src-tauri/src/rpc.rs
-index 8e2a29d..9a1a2ee 100644
+index 8e2a29d..ba793f0 100644
 --- a/src-tauri/src/rpc.rs
 +++ b/src-tauri/src/rpc.rs
-@@ -310,7 +310,7 @@ fn status(
+@@ -34,7 +34,11 @@ type Pipe = File;
+ #[cfg(not(windows))]
+ type Pipe = UnixStream;
+ 
+-const CLIENT_ID: &str = "1565066775752741165";
++// Our own Discord application, set at build time. Discord takes the shown name and art from it.
++const CLIENT_ID: &str = match option_env!("DISCORD_APP_ID") {
++    Some(id) => id,
++    None => "",
++};
+ const DOWNLOAD: &str = "https://github.com/inspectsoftware/RoALT/releases/latest";
+ const INVITE: &str = "https://discord.gg/roaltdev";
+ const TICK: Duration = Duration::from_secs(5);
+@@ -302,7 +306,7 @@ fn status(
+     let details = line(&cfg.idle_details, &cfg.custom_details).unwrap_or(auto_details);
+     let state = line(&cfg.idle_state, &cfg.custom_state).or(auto_state);
+ 
+-    let logo = || "roalt".to_owned();
++    let logo = || "evilroalt".to_owned();
+     let image = match cfg.image {
+         RpcImage::Logo => Some(logo()),
+         RpcImage::Game => Some(icon.unwrap_or_else(logo)),
+@@ -310,7 +314,7 @@ fn status(
          RpcImage::None => None,
      };
      let image_text = if cfg.image_text.trim().is_empty() {
@@ -40773,12 +40826,12 @@ index 8e2a29d..9a1a2ee 100644
      } else {
          render(&cfg.image_text, &vars)
      };
-@@ -322,7 +322,7 @@ fn status(
+@@ -322,7 +326,7 @@ fn status(
      let buttons = match (cfg.show_buttons, own.is_empty()) {
          (false, _) => Vec::new(),
          (true, false) => own,
 -        (true, true) => vec![(tr!("Get RoALT"), DOWNLOAD.to_owned()), (tr!("Join Discord"), INVITE.to_owned())],
-+        (true, true) => vec![(tr!("Get EvilRoAlt"), DOWNLOAD.to_owned()), (tr!("Join Discord"), INVITE.to_owned())],
++        (true, true) => vec![(tr!("Get EvilRoAlt"), "https://github.com/ihateschool101-tech/ROALT-pick-install-add-on/releases".to_owned())],
      };
      Some(Presence {
          activity: cfg.activity,
@@ -41906,6 +41959,19 @@ index 402c36d..796b7b2 100644
    settings: [remoteQuery, dataDirQuery, autoBackupQuery, gameRulesQuery, timetableQuery, selfHashQuery],
  };
  
+diff --git a/src/dev/mock/discordCommands.ts b/src/dev/mock/discordCommands.ts
+index f891147..319b88d 100644
+--- a/src/dev/mock/discordCommands.ts
++++ b/src/dev/mock/discordCommands.ts
+@@ -46,7 +46,7 @@ export async function handleDiscord(cmd: string, args: Args, next: NextHandler):
+         .filter(([l, u]) => l.trim() && u.startsWith("https://"))
+         .map(([l]) => l);
+       const image =
+-        r.image === "none" ? null : r.image === "custom" && r.imageUrl.startsWith("https://") ? r.imageUrl : "roalt";
++        r.image === "none" ? null : r.image === "custom" && r.imageUrl.startsWith("https://") ? r.imageUrl : "evilroalt";
+       return {
+         shown,
+         activity: r.activity,
 diff --git a/src/dev/mock/robloxInstall.ts b/src/dev/mock/robloxInstall.ts
 index baeea0f..7d71957 100644
 --- a/src/dev/mock/robloxInstall.ts
@@ -42196,7 +42262,7 @@ index a2835fe..35b3fa2 100644
        });
        if (!path) return;
 diff --git a/src/features/discord/DiscordView.tsx b/src/features/discord/DiscordView.tsx
-index 268b4b8..d10ff5f 100644
+index 268b4b8..9a7de82 100644
 --- a/src/features/discord/DiscordView.tsx
 +++ b/src/features/discord/DiscordView.tsx
 @@ -225,7 +225,7 @@ function RpcPreviewRow() {
@@ -42208,6 +42274,15 @@ index 268b4b8..d10ff5f 100644
                      <p className="truncate">{p.details}</p>
                      {p.state && <p className="truncate">{p.state}</p>}
                      {p.elapsed && <p className="text-fg-2 text-xs">{t("discord.rpc.elapsedSample")}</p>}
+@@ -247,7 +247,7 @@ function RpcPreviewRow() {
+ }
+ 
+ function RpcPicture({ src, text }: { src: string; text: string }) {
+-  if (src === "roalt")
++  if (src === "evilroalt")
+     return (
+       <span className="dc-card-img" title={text}>
+         <Logo />
 diff --git a/src/features/launch/launchQueue.ts b/src/features/launch/launchQueue.ts
 index 5bda95f..de09173 100644
 --- a/src/features/launch/launchQueue.ts
