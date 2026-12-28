@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: inspectsoftware/RoALT
-          ref: 100fe9da9de4633665b0af3a7c1268ab4cd8b864
+          ref: d9ced3b23868736ec7527b0b33e441e3d02c8cfa
           path: RoALT
       - uses: actions/setup-node@v4
         with:
