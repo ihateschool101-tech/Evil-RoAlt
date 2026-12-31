@@ -11,6 +11,30 @@ index ddd917c..4561c25 100644
      <style>@layer tokens, theme, base, components, views, utilities, a11y;</style>
    </head>
    <body>
+diff --git a/src-tauri/Info.plist b/src-tauri/Info.plist
+index 36d5457..1905cd3 100644
+--- a/src-tauri/Info.plist
++++ b/src-tauri/Info.plist
+@@ -6,7 +6,7 @@
+   <array>
+     <dict>
+       <key>CFBundleURLName</key>
+-      <string>RoALT link</string>
++      <string>EvilRoAlt link</string>
+       <key>CFBundleURLSchemes</key>
+       <array>
+         <string>roalt</string>
+@@ -14,8 +14,8 @@
+     </dict>
+   </array>
+   <key>NSScreenCaptureUsageDescription</key>
+-  <string>RoALT uses Screen Recording to capture live previews of your Roblox windows for the dashboard and Remote Dashboard.</string>
++  <string>EvilRoAlt uses Screen Recording to capture live previews of your Roblox windows for the dashboard and Remote Dashboard.</string>
+   <key>NSAppleEventsUsageDescription</key>
+-  <string>RoALT uses Apple Events only if you schedule an automatic Mac shutdown from Settings.</string>
++  <string>EvilRoAlt uses Apple Events only if you schedule an automatic Mac shutdown from Settings.</string>
+ </dict>
+ </plist>
 diff --git a/src-tauri/icons/icon.icns b/src-tauri/icons/icon.icns
 index e7fe510259ebb2e8c16bdc6e71e0197460799dd4..36a71f9cca757db5462302ce88190c0cf76b8632 100644
 GIT binary patch
@@ -40251,6 +40275,32 @@ index e81dfdc..7b2380c 100644
      }
  
      pub fn channel() -> Option<String> {
+diff --git a/src-tauri/src/launcher/client/linux_impl.rs b/src-tauri/src/launcher/client/linux_impl.rs
+index 85c118b..4003c92 100644
+--- a/src-tauri/src/launcher/client/linux_impl.rs
++++ b/src-tauri/src/launcher/client/linux_impl.rs
+@@ -197,7 +197,7 @@ pub fn handler() -> Option<PathBuf> {
+         return None;
+     }
+     if desktop.eq_ignore_ascii_case("roalt.desktop") || desktop.to_ascii_lowercase().contains("roalt") {
+-        return crate::platform::self_exe().ok().or_else(|| Some(PathBuf::from("/usr/bin/roalt")));
++        return crate::platform::self_exe().ok().or_else(|| Some(PathBuf::from("/usr/bin/EvilRoAlt")));
+     }
+     if desktop.eq_ignore_ascii_case("org.vinegarhq.Sober.desktop") {
+         return Some(PathBuf::from(SOBER_SENTINEL));
+@@ -211,7 +211,11 @@ pub fn handler() -> Option<PathBuf> {
+ pub fn is_roalt(path: &Path) -> bool {
+     path.file_name()
+         .and_then(|n| n.to_str())
+-        .is_some_and(|n| n.eq_ignore_ascii_case("roalt") || n.to_ascii_lowercase().starts_with("roalt-"))
++        .map(str::to_ascii_lowercase)
++        .is_some_and(|n| {
++            let n = n.strip_prefix("evil").unwrap_or(&n);
++            n == "roalt" || n.starts_with("roalt-")
++        })
+ }
+ 
+ pub fn managed_by_bootstrapper(_exe: &ClientExe) -> bool {
 diff --git a/src-tauri/src/launcher/update.rs b/src-tauri/src/launcher/update.rs
 index 13627f8..cadcd30 100644
 --- a/src-tauri/src/launcher/update.rs
