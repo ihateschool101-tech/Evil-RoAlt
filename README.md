@@ -31,6 +31,12 @@ Never share passwords, cookies or personal info in chat.
 
 Many games ban macros. Check a game's rules first; identical inputs across accounts can get all of them flagged.
 
+**From user suggestions**
+- "Restart clients every (minutes)" in Settings, 10 to 720 minutes.
+- Launch delay can be up to 600 seconds.
+- Option on Accounts to add warned or banned accounts to a "Flagged" group.
+- "Reset all characters" macro (Esc, R, Enter in each Roblox window).
+
 **Other changes**
 - Your accounts show their username instead of display name (a nickname you set still wins).
 - Installs with `install.exe`.
