@@ -115,7 +115,7 @@ jobs:
 
   publish:
     needs: [linux, macos]
-    if: ${{ inputs.tag != '' }}
+    if: ${{ !cancelled() && inputs.tag != '' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
