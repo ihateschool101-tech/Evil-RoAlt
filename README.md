@@ -37,6 +37,21 @@ Many games ban macros. Check a game's rules first; identical inputs across accou
 - Option on Accounts to add warned or banned accounts to a "Flagged" group.
 - "Reset all characters" macro (Esc, R, Enter in each Roblox window).
 
+**Toolbox** (More tools, Toolbox)
+- **Quick launch:** launch random accounts from a group, join a random server, or "Surprise me" with a random favorite.
+- **Checkup:** see which accounts need signing in, are warned, or haven't been played; copy usernames, IDs, profile links or a CSV.
+- **Daily:** a per-account checklist that resets at midnight.
+- **Timers:** named countdowns that ring on any page.
+- **Extras:** notepad and Robux tax calculator.
+
+**More macro tools**
+- Rename, duplicate, speed (0.5x to 3x), pause between rounds, and hold-key macros.
+- Copy a macro to share it, or import one. Only import macros from people you trust.
+
+**More chat tools**
+- Click a name to mention them; messages that mention you are highlighted.
+- Emoji buttons, muted words, and hidden users stay hidden until you show them again.
+
 **Other changes**
 - Your accounts show their username instead of display name (a nickname you set still wins).
 - Installs with `install.exe`.
